@@ -1,0 +1,12 @@
+Commands:
+ - gadgetsmenu.*
+ - gadgetsmenu.*
+ - gadgetsmenu.*
+ - gadgetsmenu.*
+ - gadgetsmenu.*
+ - gadgetsmenu.*
+ - gadgetsmenu.*
+ - gadgetsmenu.*
+
+Hats:
+ - gadgetsmenu.*
