@@ -36,10 +36,10 @@ Give a player GadgetsMenu.
 
 /menu hat
 Bring up Hats Menu.
-[/LEFT]
+
 /menu help <page>
 Prints GadgetsMenu help message.
-[LEFT]
+
 /menu link
 Get GadgetsMenu helpful link.
 
