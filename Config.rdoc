@@ -23,7 +23,6 @@ Coin System:
   Enabled Cosmetics:
     Hats: true
     Particles: true
-    Wardrobe: true
     DiscoArmor: true
     Gadgets: true
     Pets: true
@@ -63,8 +62,6 @@ Disabled Cosmetics:
   Pets: false
   Morphs: false
   Banners: false
-Quit Game:
-  ClearInventory: false
 CloseInventory:
   No Permission: true
   Select: true
