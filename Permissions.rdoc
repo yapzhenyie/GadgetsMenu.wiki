@@ -1,12 +1,38 @@
 Commands:
  - gadgetsmenu.*
- - gadgetsmenu.*
- - gadgetsmenu.*
- - gadgetsmenu.*
- - gadgetsmenu.*
- - gadgetsmenu.*
- - gadgetsmenu.*
- - gadgetsmenu.*
+ - gadgetsmenu.help
+ - gadgetsmenu.reload
+ - gadgetsmenu.version
+ - gadgetsmenu.givemenu
+ - gadgetsmenu.checkupdate
+ - gadgetsmenu.hats.*
+ - gadgetsmenu.particles.*
+ - gadgetsmenu.pets.*
+ - gadgetsmenu.morphs.*
+ - gadgetsmenu.banners.*
+ - gadgetsmenu.cooldown.bypass
+ - gadgetsmenu.link
+
+Gadgets:
+ - gadgetsmenu.gadgets.*
+ - gadgetsmenu.gadgets.paintballgun
+ - gadgetsmenu.gadgets.explosivebow
+ - gadgetsmenu.gadgets.batlauncher
+ - gadgetsmenu.gadgets.letitsnow
+ - gadgetsmenu.gadgets.firetrail
+ - gadgetsmenu.gadgets.partypopper
+ - gadgetsmenu.gadgets.tntfountain
+ - gadgetsmenu.gadgets.teleportstick
+ - gadgetsmenu.gadgets.melonlauncher
+ - gadgetsmenu.gadgets.painttrail
+ - gadgetsmenu.gadgets.explodingsheep
+ - gadgetsmenu.gadgets.creeperastronaut
+ - gadgetsmenu.gadgets.ghosts
+ - gadgetsmenu.gadgets.poopbomb
+ - gadgetsmenu.gadgets.parachute
+ - gadgetsmenu.gadgets.discoball
+ - gadgetsmenu.gadgets.rocket
+ - gadgetsmenu.gadgets.goldfountain
 
 Hats:
  - gadgetsmenu.*
