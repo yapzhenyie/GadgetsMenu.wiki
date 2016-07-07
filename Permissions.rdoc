@@ -13,6 +13,12 @@ Commands:
  - gadgetsmenu.cooldown.bypass
  - gadgetsmenu.link
 
+Credits:
+ - gadgetsmenu.credits.*
+ - gadgetsmenu.credits.add
+ - gadgetsmenu.credits.current
+ - gadgetsmenu.credits.set
+
 Gadgets:
  - gadgetsmenu.gadgets.*
  - gadgetsmenu.gadgets.paintballgun
@@ -34,5 +40,88 @@ Gadgets:
  - gadgetsmenu.gadgets.rocket
  - gadgetsmenu.gadgets.goldfountain
 
-Hats:
- - gadgetsmenu.*
+Wardrobe:
+ - gadgetsmenu.wardrobe.*
+ - gadgetsmenu.wardrobe.aqua.helmet
+ - gadgetsmenu.wardrobe.black.helmet
+ - gadgetsmenu.wardrobe.blue.helmet
+ - gadgetsmenu.wardrobe.fuchsia.helmet
+ - gadgetsmenu.wardrobe.gray.helmet
+ - gadgetsmenu.wardrobe.green.helmet
+ - gadgetsmenu.wardrobe.lime.helmet
+ - gadgetsmenu.wardrobe.maroon.helmet
+ - gadgetsmenu.wardrobe.navy.helmet
+ - gadgetsmenu.wardrobe.olive.helmet
+ - gadgetsmenu.wardrobe.orange.helmet
+ - gadgetsmenu.wardrobe.purple.helmet
+ - gadgetsmenu.wardrobe.red.helmet
+ - gadgetsmenu.wardrobe.silver.helmet
+ - gadgetsmenu.wardrobe.teal.helmet
+ - gadgetsmenu.wardrobe.white.helmet
+ - gadgetsmenu.wardrobe.yellow.helmet
+ - gadgetsmenu.wardrobe.aqua.chestplate
+ - gadgetsmenu.wardrobe.black.chestplate
+ - gadgetsmenu.wardrobe.blue.chestplate
+ - gadgetsmenu.wardrobe.fuchsia.chestplate
+ - gadgetsmenu.wardrobe.gray.chestplate
+ - gadgetsmenu.wardrobe.green.chestplate
+ - gadgetsmenu.wardrobe.lime.chestplate
+ - gadgetsmenu.wardrobe.maroon.chestplate
+ - gadgetsmenu.wardrobe.navy.chestplate
+ - gadgetsmenu.wardrobe.olive.chestplate
+ - gadgetsmenu.wardrobe.orange.chestplate
+ - gadgetsmenu.wardrobe.purple.chestplate
+ - gadgetsmenu.wardrobe.red.chestplate
+ - gadgetsmenu.wardrobe.silver.chestplate
+ - gadgetsmenu.wardrobe.teal.chestplate
+ - gadgetsmenu.wardrobe.white.chestplate
+ - gadgetsmenu.wardrobe.yellow.chestplate
+ - gadgetsmenu.wardrobe.aqua.leggings
+ - gadgetsmenu.wardrobe.black.leggings
+ - gadgetsmenu.wardrobe.blue.leggings
+ - gadgetsmenu.wardrobe.fuchsia.leggings
+ - gadgetsmenu.wardrobe.gray.leggings
+ - gadgetsmenu.wardrobe.green.leggings
+ - gadgetsmenu.wardrobe.lime.leggings
+ - gadgetsmenu.wardrobe.maroon.leggings
+ - gadgetsmenu.wardrobe.navy.leggings
+ - gadgetsmenu.wardrobe.olive.leggings
+ - gadgetsmenu.wardrobe.orange.leggings
+ - gadgetsmenu.wardrobe.purple.leggings
+ - gadgetsmenu.wardrobe.red.leggings
+ - gadgetsmenu.wardrobe.silver.leggings
+ - gadgetsmenu.wardrobe.teal.leggings
+ - gadgetsmenu.wardrobe.white.leggings
+ - gadgetsmenu.wardrobe.yellow.leggings
+ - gadgetsmenu.wardrobe.aqua.boots
+ - gadgetsmenu.wardrobe.black.boots
+ - gadgetsmenu.wardrobe.blue.boots
+ - gadgetsmenu.wardrobe.fuchsia.boots
+ - gadgetsmenu.wardrobe.gray.boots
+ - gadgetsmenu.wardrobe.green.boots
+ - gadgetsmenu.wardrobe.lime.boots
+ - gadgetsmenu.wardrobe.maroon.boots
+ - gadgetsmenu.wardrobe.navy.boots
+ - gadgetsmenu.wardrobe.olive.boots
+ - gadgetsmenu.wardrobe.orange.boots
+ - gadgetsmenu.wardrobe.purple.boots
+ - gadgetsmenu.wardrobe.red.boots
+ - gadgetsmenu.wardrobe.silver.boots
+ - gadgetsmenu.wardrobe.teal.boots
+ - gadgetsmenu.wardrobe.white.boots
+ - gadgetsmenu.wardrobe.yellow.boots
+
+Disco Armor:
+ - gadgetsmenu.discoarmor.*
+ - gadgetsmenu.discoarmor.helmet
+ - gadgetsmenu.discoarmor.chestplate
+ - gadgetsmenu.discoarmor.leggings
+ - gadgetsmenu.discoarmor.boots
+
+Sign:
+ - gadgetsmenu.sign.*
+ - gadgetsmenu.sign.create
+ - gadgetsmenu.sign.break
+
+Hats/Particles/Morphs/Banners:
+ - Please check your Hats.yml ,Particles.yml, Morphs.yml and Banners.yml config.
