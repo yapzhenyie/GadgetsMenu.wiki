@@ -5,15 +5,8 @@
  gadgetsmenu.version
  gadgetsmenu.givemenu
  gadgetsmenu.checkupdate
- gadgetsmenu.hats.*
- gadgetsmenu.particles.*
- gadgetsmenu.pets.*
- gadgetsmenu.morphs.*
- gadgetsmenu.banners.*
  gadgetsmenu.cooldown.bypass
  gadgetsmenu.link
-
-=== Credits:
  gadgetsmenu.credits.*
  gadgetsmenu.credits.add
  gadgetsmenu.credits.current
