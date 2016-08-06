@@ -3,7 +3,7 @@
 * /menu checkupdate : Check latest GadgetsMenu version.
 * /menu creditsadd <player> <amount> : Add credits.
 * /menu creditscheck <player> : Check current credits.
-* /menu creditspay <player> <amount> : pay credits to another player.
+* /menu creditspay <player> <amount> : Pay credits to another player.
 * /menu creditsremove <player> <amount> : Remove credits.
 * /menu creditsset <player> <amount> : Set credits.
 * /menu discoarmor : Bring up Disco Armor Menu.
