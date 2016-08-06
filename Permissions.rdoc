@@ -186,6 +186,3 @@ PS:Only for version 3.5.0 or higher (Coming Soon)
  gadgetsmenu.emotes.smile
  gadgetsmenu.emotes.cool
  gadgetsmenu.emotes.wink
-
-Hats/Particles/Morphs/Banners:
- Please check your Hats.yml ,Particles.yml, Morphs.yml and Banners.yml config.
