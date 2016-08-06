@@ -1,16 +1,34 @@
+PS:Only for version 3.5.0 or higher (Coming Soon)
+=== GadgetsMenu:
+ gadgetsmenu.*:
+ gadgetsmenu.commands.*
+ gadgetsmenu.hats.*
+ gadgetsmenu.particles.*
+ gadgetsmenu.wardrobe.*
+ gadgetsmenu.discoarmor.*
+ gadgetsmenu.gadgets.*
+ gadgetsmenu.emotes.*
+ gadgetsmenu.banners.*
+ gadgetsmenu.morphs.*
+ gadgetsmenu.pets.*
+
 === Commands:
- gadgetsmenu.*
- gadgetsmenu.help
- gadgetsmenu.reload
- gadgetsmenu.version
- gadgetsmenu.givemenu
- gadgetsmenu.checkupdate
+ gadgetsmenu.commands.*
+ gadgetsmenu.commands.admin
+ gadgetsmenu.commands.checkupdate
+ gadgetsmenu.commands.addcredits
+ gadgetsmenu.commands.checkcredits
+ gadgetsmenu.commands.paycredits
+ gadgetsmenu.commands.removecredits
+ gadgetsmenu.commands.setcredits
+ gadgetsmenu.commands.givemenu
+ gadgetsmenu.commands.help
+ gadgetsmenu.commands.info
+ gadgetsmenu.commands.namepet
+ gadgetsmenu.commands.permission
+ gadgetsmenu.commands.reload
  gadgetsmenu.cooldown.bypass
- gadgetsmenu.link
- gadgetsmenu.credits.*
- gadgetsmenu.credits.add
- gadgetsmenu.credits.current
- gadgetsmenu.credits.set
+  gadgetsmenu.link
 
 === Particles:
  gadgetsmenu.particles.*
