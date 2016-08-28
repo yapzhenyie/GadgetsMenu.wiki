@@ -1,6 +1,6 @@
 Get Permissions: /menu permissions <command|cosmetic>
 
-More Permissions:
+
 === Wardrobe:
  gadgetsmenu.wardrobe.*
  gadgetsmenu.wardrobe.aqua.helmet
