@@ -1,3 +1,4 @@
+* /menu about : About the plugin.
 * /menu admin : Manage GadgetsMenu settings.
 * /menu banners : Bring up Banners Menu.
 * /menu checkupdate : Check latest GadgetsMenu version.
@@ -12,11 +13,10 @@
 * /menu givemenu <player> : Give player GadgetsMenu selector.
 * /menu hats <page> : Bring up Hats Menu.
 * /menu help <page> : Prints GadgetsMenu help message.
-* /menu info : Get GadgetsMenu info.
 * /menu morphs : Bring up Morphs Menu.
 * /menu namepet <name> : Name your pet.
 * /menu particles : Bring up Particles Menu.
-* /menu permission <cosmetics|commands> <page> : Reload configuration.
-* /menu pets <page> : Bring up Pets Menu.
+* /menu permission <cosmetics|commands> <page> : Get permissions.
+* /menu pets <type> <page> : Bring up Pets Menu.
 * /menu reload : Reload configuration.
 * /menu wardrobe <page> : Bring up Wardrobe Menu.
