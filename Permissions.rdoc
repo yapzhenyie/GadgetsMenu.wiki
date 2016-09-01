@@ -1,7 +1,6 @@
 Get Permissions: /menu permissions <command|cosmetic>
 
-=== GadgetsMenu:
- gadgetsmenu.*
+=== GadgetsMenu (gadgetsmenu.*)
  gadgetsmenu.commands.*
  gadgetsmenu.hats.*
  gadgetsmenu.particles.*
@@ -14,8 +13,7 @@ Get Permissions: /menu permissions <command|cosmetic>
  gadgetsmenu.banners.*
  gadgetsmenu.emotes.*
  
-=== Cosmetics:
- gadgetsmenu.cosmetics.*
+=== Cosmetics (gadgetsmenu.cosmetics.*)
  gadgetsmenu.hats.*
  gadgetsmenu.particles.*
  gadgetsmenu.particletypes.*
@@ -27,8 +25,7 @@ Get Permissions: /menu permissions <command|cosmetic>
  gadgetsmenu.banners.*
  gadgetsmenu.emotes.*
  
-=== Commands:
- gadgetsmenu.commands.*
+=== Commands (gadgetsmenu.commands.*)
  gadgetsmenu.commands.about
  gadgetsmenu.commands.admin
  gadgetsmenu.commands.checkupdate
@@ -44,8 +41,7 @@ Get Permissions: /menu permissions <command|cosmetic>
  gadgetsmenu.commands.reload
  gadgetsmenu.cooldown.bypass
  
-=== Hats:
- gadgetsmenu.hats.*
+=== Hats (gadgetsmenu.hats.*)
  gadgetsmenu.hats.hamburger
  gadgetsmenu.hats.chocolatedonut
  gadgetsmenu.hats.sandwich
@@ -178,8 +174,7 @@ Get Permissions: /menu permissions <command|cosmetic>
  gadgetsmenu.hats.snowman
  gadgetsmenu.hats.reindeer
  
-=== Particles:
- gadgetsmenu.particles.*
+=== Particles (gadgetsmenu.particles.*)
  gadgetsmenu.particles.watersplash
  gadgetsmenu.particles.dripwater
  gadgetsmenu.particles.driplava
@@ -210,8 +205,7 @@ Get Permissions: /menu permissions <command|cosmetic>
  gadgetsmenu.particletypes.helix
  gadgetsmenu.particletypes.wings
 
-=== Wardrobe:
- gadgetsmenu.wardrobe.*
+=== Wardrobe (gadgetsmenu.wardrobe.*)
  gadgetsmenu.wardrobe.aqua.helmet
  gadgetsmenu.wardrobe.black.helmet
  gadgetsmenu.wardrobe.blue.helmet
@@ -281,15 +275,13 @@ Get Permissions: /menu permissions <command|cosmetic>
  gadgetsmenu.wardrobe.white.boots
  gadgetsmenu.wardrobe.yellow.boots
 
-=== Disco Armor:
- gadgetsmenu.discoarmor.*
+=== Disco Armor (gadgetsmenu.discoarmor.*)
  gadgetsmenu.discoarmor.helmet
  gadgetsmenu.discoarmor.chestplate
  gadgetsmenu.discoarmor.leggings
  gadgetsmenu.discoarmor.boots
 
-=== Gadgets:
- gadgetsmenu.gadgets.*
+=== Gadgets (gadgetsmenu.gadgets.*)
  gadgetsmenu.gadgets.paintballgun
  gadgetsmenu.gadgets.explosivebow
  gadgetsmenu.gadgets.batlauncher
@@ -314,8 +306,7 @@ Get Permissions: /menu permissions <command|cosmetic>
  gadgetsmenu.gadgets.diamondshower
  gadgetsmenu.gadgets.dracula
  
-=== Pets:
- gadgetsmenu.pets.*
+=== Pets (gadgetsmenu.pets.*)
  gadgetsmenu.pets.cow
  gadgetsmenu.pets.babycow
  gadgetsmenu.pets.mushroomcow
@@ -432,8 +423,7 @@ Get Permissions: /menu permissions <command|cosmetic>
  gadgetsmenu.morphs.snowman
  gadgetsmenu.morphs.guardian
  
-=== Banners:
- gadgetsmenu.banners.*
+=== Banners (gadgetsmenu.banners.*)
  gadgetsmenu.banners.snowbunny
  gadgetsmenu.banners.reindeer
  gadgetsmenu.banners.holidaytree
@@ -445,8 +435,7 @@ Get Permissions: /menu permissions <command|cosmetic>
  gadgetsmenu.banners.redpool
  gadgetsmenu.banners.pengu
  
-=== Emotes:
- gadgetsmenu.emotes.*
+=== Emotes (gadgetsmenu.emotes.*)
  gadgetsmenu.emotes.smile
  gadgetsmenu.emotes.cool
  gadgetsmenu.emotes.wink
