@@ -1,0 +1,15 @@
+Player can purchase items.
+
+Coin System:
+  # Set to true to enable player purchase items.
+  Enabled: true
+  Enabled Cosmetics:
+    Hats: true
+    Particles: true
+    Gadgets: true
+    Pets: true
+    Morphs: true
+    Banners: true
+    Emotes: true
+    Cloaks: true
+    Suits: true
