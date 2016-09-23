@@ -1,5 +1,4 @@
 * /menu about : About the plugin.
-* /menu admin : Manage GadgetsMenu settings.
 * /menu banners : Bring up Banners Menu.
 * /menu checkupdate : Check latest GadgetsMenu version.
 * /menu creditsadd <player> <amount> : Add credits.
@@ -10,7 +9,6 @@
 * /menu discoarmor : Bring up Disco Armor Menu.
 * /menu emotes : Bring up Emotes Menu.
 * /menu gadgets : Bring up Gadgets Menu.
-* /menu givemenu <player> : Give player GadgetsMenu selector.
 * /menu hats <page> : Bring up Hats Menu.
 * /menu help <page> : Prints GadgetsMenu help message.
 * /menu morphs : Bring up Morphs Menu.
