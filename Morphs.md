@@ -6,14 +6,18 @@ To enable Morphs, you need to install Lib's Disguises and ProtocolLib plugin! If
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.81/)
  - ProtocolLib: [LINK](https://www.spigotmc.org/resources/protocollib.1997/)
 
+## 1.11:
+ - Lib's Disguises: haven't release
+ - ProtocolLib: [LINK](http://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/)
+
 ## 1.10:
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.81/download?version=102223)
- - ProtocolLib: [LINK](http://ci.dmulloy2.net/job/ProtocolLib/318/artifact/modules/ProtocolLib/target/ProtocolLib.jar)
+ - ProtocolLib: [LINK](https://www.spigotmc.org/resources/protocollib.1997/download?version=115233)
 
 ## 1.9:
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.81/download?version=89393)
- - ProtocolLib: [LINK](http://ci.dmulloy2.net/job/ProtocolLib/318/artifact/modules/ProtocolLib/target/ProtocolLib.jar)
+ - ProtocolLib: [LINK](https://www.spigotmc.org/resources/protocollib.1997/download?version=115233)
 
 ## 1.8: (Not Supported)
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.81/download?version=69816)
- - ProtocolLib: [LINK](http://ci.dmulloy2.net/job/ProtocolLib/318/artifact/modules/ProtocolLib/target/ProtocolLib.jar)
+ - ProtocolLib: [LINK](https://www.spigotmc.org/resources/protocollib.1997/download?version=115233)
