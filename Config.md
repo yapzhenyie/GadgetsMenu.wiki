@@ -82,7 +82,9 @@ Coin System:
     Banners: true
     Emotes: true
 
-  # What command should be used to give the player permissions for the cosmetic after the item is crafted with credits?
+  # What command should be used to give the player 
+  # permissions for the cosmetic after the 
+  # item is crafted with credits?
   Run Command: pex user {PLAYER} add {PERMISSION}
 
   #How many credits should you get on your first join?
@@ -96,14 +98,17 @@ Coin System:
     - ''
     - '&eClick to craft for &b{CREDITS} &eCredits!'
 
-    # Lore if the player doesn't have enough credits to 'craft' the cosmetic
+    # Lore if the player doesn't have 
+    # enough credits to 'craft' the cosmetic
     Not Enough Credits:
     - '&cYou need &b{SURPLUSCREDITS} &cmore credits!'
 
 # Global settings for GadgetsMenu 
 Menu:
 
-  # Should an item been given, which the player can right click to open the main Gadgets menu.
+  # Should an item been given, 
+  # which the player can right 
+  # click to open the main Gadgets menu.
   Give Item: true
 
   # What should be the material of the join item?
@@ -157,7 +162,8 @@ Permission:
   # Should the permission be displayed in the lore of the item
   Show in Lore: true
 
-  # What should happen if the player doesn't have permission for a cosmetic
+  # What should happen if the player 
+  # doesn't have permission for a cosmetic
   No Permission:
 
     # What should the item be, if the player hasn't permission to use it
