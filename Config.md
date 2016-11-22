@@ -1,6 +1,10 @@
-## GadgetsMenu Config
+## GadgetsMenu Configuration
 
 Here you can find the default config for GadgetsMenu. Note the version at the bottom of the config, we will try to update this page with newer configs as the come out.
+- [Versions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#make-sure-you-have-the-latest-version)
+- [Sample Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#gadgets-menu-sample-config)
+- [Cosmetics settings](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#how-to-use-cosmetics-yml-files-cosmetics-folder)
+- [Colored item names](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#how-can-i-use-colored-item-names)
 
 
 ### Make sure you have the latest version.
@@ -203,4 +207,32 @@ Check Update: true
 Config Version: 7
 ```
 
+### How to use Cosmetics yml files (Cosmetics folder)
 
+In this sample I used the 'Hamburger Hat'
+```
+  # Don't change this!
+  Hamburger:
+    
+    # What is the name of the cosmetic in it's menu
+    Name: '&aHamburger Hat'
+
+    # How much credits does it cost to craft it
+    Credits: 12
+
+    # Is it enabled
+    Enabled: true
+    
+    # What is the lore of the item in it's menu
+    Lore:
+    - 'This is a hat with'
+    - 'A Hamburger texture'
+```
+
+### How can I use colored item names?
+```
+    # Instead of just 'GadgetsMenu', put it between '' and enter your colorcode
+    MainMenu: '&7GadgetsMenu'
+```
+
+Go to the [top](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#gadgetsmenu-configuration) of the page
