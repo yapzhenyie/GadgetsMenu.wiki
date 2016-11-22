@@ -1,10 +1,10 @@
 ## GadgetsMenu Configuration
 
 Here you can find the default config for GadgetsMenu. Note the version at the bottom of the config, we will try to update this page with newer configs as the come out.
-- [Versions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#make-sure-you-have-the-latest-version)
-- [Sample Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#gadgets-menu-sample-config)
-- [Cosmetics settings](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#how-to-use-cosmetics-yml-files-cosmetics-folder)
-- [Colored item names](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#how-can-i-use-colored-item-names)
+- [Versions](#make-sure-you-have-the-latest-version)
+- [Sample Config](#gadgets-menu-sample-config)
+- [Cosmetics settings](#how-to-use-cosmetics-yml-files-cosmetics-folder)
+- [Colored item names](#how-can-i-use-colored-item-names)
 
 
 ### Make sure you have the latest version.
@@ -235,4 +235,4 @@ In this sample I used the 'Hamburger Hat'
     MainMenu: '&7GadgetsMenu'
 ```
 
-Go to the [top](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config/_edit#gadgetsmenu-configuration) of the page
+Go to the [top](#gadgetsmenu-configuration) of the page
