@@ -1,4 +1,4 @@
-## Multiverse 2 Core Sample Config
+## LOL
 ```
 GadgetsMenu:
   Prefix: '&3GadgetsMenu &6» '
