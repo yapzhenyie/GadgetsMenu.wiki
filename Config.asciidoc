@@ -1,0 +1,15 @@
+## GadgetsMenu Config
+
+Here you can find the default config for GadgetsMenu. Note the version at the bottom of the config, we will try to update this page with newer configs as the come out.
+
+
+### Make sure you have the latest version.
+You can check the plugin version by using the command /gmenu about.
+
+A message will pop up, with multiple content, but only one thing is important for you:
+Plugin Version: 3.5.17 (Up to date).
+
+When an older version is installed it will say (Out of date)
+
+Or check if an update is found with /gmenu checkupdate.
+
