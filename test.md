@@ -1,5 +1,5 @@
 ## Multiverse 2 Core Sample Config
-``
+```
 GadgetsMenu:
   Prefix: '&3GadgetsMenu &6» '
   GUI:
@@ -151,4 +151,4 @@ Mystery Box:
     Rare: 15
     Epic: 10
     Legendary: 5
-``
+```
