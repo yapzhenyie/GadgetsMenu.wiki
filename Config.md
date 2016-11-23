@@ -203,7 +203,7 @@ Permission:
 # Should the plugin check for updates
 Check Update: true
 
-# Config version
+# Config version, don't change this!
 Config Version: 7
 ```
 
