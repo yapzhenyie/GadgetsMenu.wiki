@@ -29,5 +29,3 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 - FREE
 - More coming soon!
 - Do you think we're missing something? Suggest a new feature [here](https://github.com/OnlyNoobDied/GadgetsMenu/issues).
-
-***
