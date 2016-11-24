@@ -1,7 +1,0 @@
-Welcome to the GadgetsMenu wiki!
-
-supported Spigot 1.8/1.9/1.10.
-
-Required plugins to enable Morphs
- - Lib's Disguises
- - ProtocolLib
