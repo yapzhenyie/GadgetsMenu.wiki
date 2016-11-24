@@ -5,6 +5,7 @@ Here you can find the default config for GadgetsMenu. Note the version at the bo
 - [Sample Config](#gadgets-menu-sample-config)
 - [Cosmetics settings](#how-to-use-cosmetics-yml-files-cosmetics-folder)
 - [Colored item names](#how-can-i-use-colored-item-names)
+- [Sounds](#sounds)
 
 
 ### Make sure you have the latest version.
@@ -234,5 +235,13 @@ In this sample I used the 'Hamburger Hat'
     # Instead of just 'GadgetsMenu', put it between '' and enter your colorcode
     MainMenu: '&7GadgetsMenu'
 ```
+
+### Sounds
+You can find a list with all the sound names [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
+```
+Play Sound:
+      Enabled: true
+      Sound: ENTITY_ENDERMEN_TELEPORT
+``` 
 
 Go to the [top](#gadgetsmenu-configuration) of the page
