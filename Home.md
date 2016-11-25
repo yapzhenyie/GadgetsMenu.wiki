@@ -6,11 +6,11 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 
 ##
 
-### GadgetsMenu Features (3.5.17)
+### GadgetsMenu Features (3.5.18)
 - 131 Hats
 - 20 Particles (with different types)
 - 17 Wardrobe types
-- Disco armour
+- Disco armor
 - 23 Gadgets
 - 98 Pets
 - 14 Morphs (read [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs))
