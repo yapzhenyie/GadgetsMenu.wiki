@@ -22,6 +22,5 @@ In the list below you can check all the commands and it's permissions. We will t
  /gmenu particles 								Bring up Particles Menu.
  /gmenu permission <cosmetics|commands> <page> 	Get permissions.						gadgetsmenu.commands.permission
  /gmenu pets <type> <page> 						Bring up Pets Menu.
- /gmenu reload 									Reload configuration.					gadgetsmenu.commands.reload
  /gmenu wardrobe <page> 						Bring up Wardrobe Menu.
 ```
