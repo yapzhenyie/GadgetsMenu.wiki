@@ -9,7 +9,6 @@ Here is a detailed walkthrough on how to set it up and use it.
 
 ### Config
 ```
-# This is the default config, as it just has been loaded up.
 Coin System:
 
   # Enable or disable the Coin system
