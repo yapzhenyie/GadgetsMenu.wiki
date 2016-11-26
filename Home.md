@@ -2,7 +2,8 @@
 Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 
 ***
-
+- [Features](#gadgetsmenu-features-3518)
+- [Screenshots](#screenshots)
 
 ##
 
@@ -29,3 +30,36 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 - FREE
 - More coming soon!
 - Do you think we're missing something? Suggest a new feature [here](https://github.com/OnlyNoobDied/GadgetsMenu/issues).
+
+### Screenshots
+Main Page:
+![Main Page](http://i.imgur.com/oa8VjbC.jpg)
+
+Hats:
+![Hats](http://i.imgur.com/sGheoKd.jpg)
+
+Particles:
+![Particles](http://i.imgur.com/ZP8f85n.jpg)
+
+Wardrobe:
+![Wardrobe](http://i.imgur.com/ShMNDmt.jpg)
+
+Disco Armor:
+![Disco Armor](http://i.imgur.com/TCIzaac.jpg)
+
+Gadgets:
+![Gadgets](http://i.imgur.com/HMl9b3k.jpg)
+
+Pets:
+![Pets](http://i.imgur.com/3HFAcN1.jpg)
+
+Morphs:
+![Morphs](http://i.imgur.com/t6mLxSj.jpg)
+
+Banners:
+![Banners](http://i.imgur.com/cEcxEL9.jpg)
+
+Emotes:
+![Emotes](http://i.imgur.com/yIc7gMQ.jpg)
+
+Go to the [top](#gadgetsmenu-wiki) of this page.
