@@ -49,8 +49,8 @@ Step 3 (Accept buying or Cancel buying):
 ![Step 3](http://i.imgur.com/4WdoEjf.jpg)
 
 
-Step 5 (Wear your new Cosmetic):
+Step 4 (Wear your new Cosmetic):
 
-![Step 5](http://i.imgur.com/OEf2yDl.jpg)
+![Step 4](http://i.imgur.com/OEf2yDl.jpg)
 
 Go to the [top](#coin-system-credits) of the page.
