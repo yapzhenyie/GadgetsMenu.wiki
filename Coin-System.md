@@ -43,7 +43,7 @@ Step 2 (Select a Cosmetic):
 ![Step 2](http://i.imgur.com/HLasOLU.jpg)
 
 
-Step 3 (Accept buying or Cancel buying):
+Step 3 (Accept or Cancel Buying):
 
 ![Step 3](http://i.imgur.com/pgwA8DN.jpg)
 ![Step 3](http://i.imgur.com/4WdoEjf.jpg)
