@@ -58,4 +58,4 @@ Step 5 (Wear your new Cosmetic):
 
 ![Step 5](http://i.imgur.com/OEf2yDl.jpg)
 
-Go to the [top](#coin_system_(credtis)) of the page.
+Go to the [top](#coin-system-credits) of the page.
