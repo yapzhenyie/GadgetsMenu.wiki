@@ -1,0 +1,15 @@
+## GadgetsMenu
+  - 3.5.11
+  - 3.5.11
+  - 3.5.17
+  - 3.5.16
+  - 3.5.15
+  - 3.5.14
+  - 3.5.13
+  - 3.5.12
+  - 3.5.11
+  - 3.5.10
+    - Fixed block gadget will no longer change the lit redstone lamp.
+    - Fixed duplicated give player items.
+    - Fixed emotes bug.
+    - Fixed Gadget would not remove when player leave the server/server reload.
