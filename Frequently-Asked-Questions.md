@@ -2,4 +2,4 @@
 ```
 Unsupported major.minor version 52.0
 ```
-  A: You may have using 1.7 java or below, please download 1.8 java.
+ - You may have using 1.7 java or below, please download 1.8 java.
