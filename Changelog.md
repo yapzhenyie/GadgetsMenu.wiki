@@ -1,13 +1,35 @@
 ## GadgetsMenu
-  - 3.5.11
-  - 3.5.11
+  - 3.6.0
+    - Fixed command /menu namepet
+    - Fixed Chicken pet will spawn eggs.
+    - Fixed Paintball Gun block able to break.
+    - Fixed Fire Trail Gadget bug.
+    - Fixed pet will spawn wrongly when changing worlds.
+    - Fixed mystery dust can be negative amount.
+    - Fixed player can put off the fire.(Fire Trail Gadget)
+    - Fixed Miner hat same as white wizard hat.
+    - Fixed Cowboy Gadget not working when using 1.9 spigot and above.
+  - 3.5.19
+    - Fixed MySQL problem.
+  - 3.5.18
+    - Fixed 1.11 glow item not working.
+    - Fixed 1.11 Spawn Egg not working.
   - 3.5.17
+    - Fixed 1.11 sounds.
   - 3.5.16
+    - Added 1.11 support.
   - 3.5.15
+    - Fixed listeners when it's not the same world.
   - 3.5.14
+    - Fixed melon(Melon Launcher Gadget) able to pick up.
+    - Fixed database cannot be enable.
   - 3.5.13
+    - Fixed 1.8 Pet.
+    - Fixed player cannot tame horse and wear item on horse.
   - 3.5.12
+    - Fixed Cowboy Gadget Circular entity riding.
   - 3.5.11
+    - Fixed Paintball Gun Gadget and Paint Trail Gadget.
   - 3.5.10
     - Fixed block gadget will no longer change the lit redstone lamp.
     - Fixed duplicated give player items.
