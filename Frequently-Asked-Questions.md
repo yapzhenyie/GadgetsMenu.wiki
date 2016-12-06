@@ -2,7 +2,7 @@
 ```
 Unsupported major.minor version 52.0
 ```
- - You may have using 1.7 java or below, please download 1.8 java.
+ - You may have using 1.7 java or below, please install 1.8 java.
 
 ### Q: Morphs is not working?
  - Morphs only support 1.9~1.11 spigot.
@@ -15,7 +15,7 @@ Unsupported major.minor version 52.0
  - Permissions [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)
  - Check permissions in-game by using command /gmenu permissions <commands|cosmetics>
 
-### How to enable MySQL database?
+### Q: How to enable MySQL database?
 ```
 Player-Data:
   MySQL:
@@ -28,12 +28,28 @@ Player-Data:
 ```
  - If you connected to database, you will receive this message.
 ```
+Successful connect to database.
 ```
  - If you failed to connected to database, you will receive this message.
+```
+Failed to connect to the database!
+```
 
-### How can I hook Mystery Dust to Vault/PlayerPoints/File or Database?
+### Q: How can I hook Mystery Dust to Vault/PlayerPoints/File or MySQL database?
+```
+Purchase System:
+  Storage: file/mysql/vault/playerpoints
+```
+ - Set the storage what you want to hook.
 
-### What is purchase system?
+ - If you hooked Mystery Dust, you will receive this message.
+```
+[MysteryDust] MySQL database hooked.
+```
+
+### Q: What is purchase system?
+
+### Q: How can I use placeholders?
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
