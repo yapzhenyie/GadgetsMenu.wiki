@@ -3,7 +3,7 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
 - [GadgetsMenu](#gadgetsmenu)
 - [Cosmetics](#cosmetics)
-- [Commands](#commands (gadgetsmenu.commands.*))
+- [Commands](#commands-(gadgetsmenu.commands.*))
 - [Hats](#Hats-(gadgetsmenu.hats.*))
 - [Particles](#Particles-(gadgetsmenu.particles.*))
 - [Suits](#Suits-(gadgetsmenu.suits.*))
