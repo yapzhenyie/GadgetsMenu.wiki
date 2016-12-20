@@ -2,17 +2,17 @@
 Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
 - [GadgetsMenu](#gadgetsmenu-gadgetsmenu-top)
-- [Cosmetics](#cosmetics-gadgetsmenucosmetics)
-- [Commands](#commands-gadgetsmenucommands)
-- [Hats](#hats-gadgetsmenuhats)
-- [Particles](#particles-gadgetsmenuparticles)
-- [Suits](#suits-gadgetsmenusuits)
-- [Gadgets](#gadgets-gadgetsmenugadgets)
-- [Pets](#pets-gadgetsmenupets)
-- [Morphs](#morphs-gadgetsmenumorphs)
-- [Banners](#banners-gadgetsmenubanners)
-- [Emotes](#emotes-gadgetsmenuemotes)
-- [Cloaks](#cloaks-gadgetsmenucloaks)
+- [Cosmetics](#cosmetics-gadgetsmenucosmetics-top)
+- [Commands](#commands-gadgetsmenucommands-top)
+- [Hats](#hats-gadgetsmenuhats-top)
+- [Particles](#particles-gadgetsmenuparticles-top)
+- [Suits](#suits-gadgetsmenusuits-top)
+- [Gadgets](#gadgets-gadgetsmenugadgets-top)
+- [Pets](#pets-gadgetsmenupets-top)
+- [Morphs](#morphs-gadgetsmenumorphs-top)
+- [Banners](#banners-gadgetsmenubanners-top)
+- [Emotes](#emotes-gadgetsmenuemotes-top)
+- [Cloaks](#cloaks-gadgetsmenucloaks-top)
 
 ----
 
