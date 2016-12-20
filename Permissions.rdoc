@@ -1,17 +1,8 @@
-Get Permissions: /menu permissions <command|cosmetic>
+Check permission in-game by using command /menu permissions <command|cosmetic>
 
 === GadgetsMenu (gadgetsmenu.*)
+ gadgetsmenu.cosmetics.*
  gadgetsmenu.commands.*
- gadgetsmenu.hats.*
- gadgetsmenu.particles.*
- gadgetsmenu.particletypes.*
- gadgetsmenu.wardrobe.*
- gadgetsmenu.discoarmor.*
- gadgetsmenu.gadgets.*
- gadgetsmenu.pets.*
- gadgetsmenu.morphs.*
- gadgetsmenu.banners.*
- gadgetsmenu.emotes.*
  
 === Cosmetics (gadgetsmenu.cosmetics.*)
  gadgetsmenu.hats.*
