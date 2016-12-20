@@ -1,8 +1,8 @@
 ## Permissions i
 Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
-- [GadgetsMenu](#gadgetsmenu-(gadgetsmenu.*))
-- [Cosmetics](#Cosmetics (gadgetsmenu.cosmetics.*))
+- [GadgetsMenu](#gadgetsmenu)
+- [Cosmetics](#cosmetics)
 - [Commands](#Commands-(gadgetsmenu.commands.*))
 - [Hats](#Hats-(gadgetsmenu.hats.*))
 - [Particles](#Particles-(gadgetsmenu.particles.*))
@@ -16,8 +16,10 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
 ----
 
-### GadgetsMenu (gadgetsmenu.*) [top](#Permissions-i)
+### GadgetsMenu
+(gadgetsmenu.cosmetics.*)
 ```
+ gadgetsmenu.*
  gadgetsmenu.cosmetics.*
  gadgetsmenu.commands.*
 ```
