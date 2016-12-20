@@ -2,7 +2,7 @@
 Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
 - [GadgetsMenu](#gadgetsmenu)
-- [Cosmetics](#cosmetics)
+- [Cosmetics](#cosmetics(gadgetsmenu.cosmetics.*))
 - [Commands](#commands-(gadgetsmenu.commands.*))
 - [Hats](#hats-(gadgetsmenu.hats.*))
 - [Particles](#particles (gadgetsmenu.particles.*))
@@ -16,15 +16,14 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
 ----
 
-### GadgetsMenu
-(gadgetsmenu.cosmetics.*)
+### GadgetsMenu(gadgetsmenu.cosmetics.*)
 ```
  gadgetsmenu.*
  gadgetsmenu.cosmetics.*
  gadgetsmenu.commands.*
 ```
 
-### Cosmetics (gadgetsmenu.cosmetics.*)
+### Cosmetics(gadgetsmenu.cosmetics.*)
 ```
  gadgetsmenu.hats.*
  gadgetsmenu.particles.*
