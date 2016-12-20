@@ -23,7 +23,7 @@ Or check if an update is found with /gmenu checkupdate.
 
 
 
-### Gadgets Menu Sample Config
+### GadgetsMenu Sample Config
 ```
 GadgetsMenu:
   # This is the text displayed in front of the messages after you type an command
