@@ -7,29 +7,31 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 === Cosmetics (gadgetsmenu.cosmetics.*)
  gadgetsmenu.hats.*
  gadgetsmenu.particles.*
- gadgetsmenu.particletypes.*
- gadgetsmenu.wardrobe.*
- gadgetsmenu.discoarmor.*
+ gadgetsmenu.suits.*
  gadgetsmenu.gadgets.*
  gadgetsmenu.pets.*
  gadgetsmenu.morphs.*
  gadgetsmenu.banners.*
  gadgetsmenu.emotes.*
+ gadgetsmenu.cloaks.*
  
 === Commands (gadgetsmenu.commands.*)
  gadgetsmenu.commands.about
  gadgetsmenu.commands.admin
  gadgetsmenu.commands.checkupdate
- gadgetsmenu.commands.addcredits
- gadgetsmenu.commands.checkcredits
- gadgetsmenu.commands.paycredits
- gadgetsmenu.commands.removecredits
- gadgetsmenu.commands.setcredits
- gadgetsmenu.commands.givemenu
  gadgetsmenu.commands.help
  gadgetsmenu.commands.namepet
  gadgetsmenu.commands.permission
  gadgetsmenu.commands.reload
+ gadgetsmenu.commands.reset
+ gadgetsmenu.mysterydust.add
+ gadgetsmenu.mysterydust.check
+ gadgetsmenu.mysterydust.pay
+ gadgetsmenu.mysterydust.remove
+ gadgetsmenu.mysterydust.set
+ gadgetsmenu.mysterybox.give
+ gadgetsmenu.mysterybox.giveall
+ gadgetsmenu.mysterybox.mode
  gadgetsmenu.cooldown.bypass
  
 === Hats (gadgetsmenu.hats.*)
@@ -102,6 +104,8 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.hats.number_7
  gadgetsmenu.hats.number_8
  gadgetsmenu.hats.number_9
+ gadgetsmenu.hats.symbol_plus
+ gadgetsmenu.hats.symbol_poundkey
  gadgetsmenu.hats.symbol_question
  gadgetsmenu.hats.symbol_exclamation
  gadgetsmenu.hats.blaze
@@ -140,7 +144,6 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.hats.penguin
  gadgetsmenu.hats.elephant
  gadgetsmenu.hats.astronaut
- gadgetsmenu.hats.clown
  gadgetsmenu.hats.otter
  gadgetsmenu.hats.mummy
  gadgetsmenu.hats.orc
@@ -164,7 +167,8 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.hats.gorilla
  gadgetsmenu.hats.snowman
  gadgetsmenu.hats.reindeer
- 
+ gadgetsmenu.hats.shulker
+
 === Particles (gadgetsmenu.particles.*)
  gadgetsmenu.particles.watersplash
  gadgetsmenu.particles.dripwater
@@ -186,91 +190,31 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.particles.heart
  gadgetsmenu.particles.fireworkspark
  gadgetsmenu.particles.smoke
- 
- gadgetsmenu.particletypes.*
- gadgetsmenu.particletypes.halo
- gadgetsmenu.particletypes.random
- gadgetsmenu.particletypes.feet
- gadgetsmenu.particletypes.circle
- gadgetsmenu.particletypes.star
- gadgetsmenu.particletypes.helix
- gadgetsmenu.particletypes.wings
 
-=== Wardrobe (gadgetsmenu.wardrobe.*)
- gadgetsmenu.wardrobe.aqua.helmet
- gadgetsmenu.wardrobe.black.helmet
- gadgetsmenu.wardrobe.blue.helmet
- gadgetsmenu.wardrobe.fuchsia.helmet
- gadgetsmenu.wardrobe.gray.helmet
- gadgetsmenu.wardrobe.green.helmet
- gadgetsmenu.wardrobe.lime.helmet
- gadgetsmenu.wardrobe.maroon.helmet
- gadgetsmenu.wardrobe.navy.helmet
- gadgetsmenu.wardrobe.olive.helmet
- gadgetsmenu.wardrobe.orange.helmet
- gadgetsmenu.wardrobe.purple.helmet
- gadgetsmenu.wardrobe.red.helmet
- gadgetsmenu.wardrobe.silver.helmet
- gadgetsmenu.wardrobe.teal.helmet
- gadgetsmenu.wardrobe.white.helmet
- gadgetsmenu.wardrobe.yellow.helmet
- gadgetsmenu.wardrobe.aqua.chestplate
- gadgetsmenu.wardrobe.black.chestplate
- gadgetsmenu.wardrobe.blue.chestplate
- gadgetsmenu.wardrobe.fuchsia.chestplate
- gadgetsmenu.wardrobe.gray.chestplate
- gadgetsmenu.wardrobe.green.chestplate
- gadgetsmenu.wardrobe.lime.chestplate
- gadgetsmenu.wardrobe.maroon.chestplate
- gadgetsmenu.wardrobe.navy.chestplate
- gadgetsmenu.wardrobe.olive.chestplate
- gadgetsmenu.wardrobe.orange.chestplate
- gadgetsmenu.wardrobe.purple.chestplate
- gadgetsmenu.wardrobe.red.chestplate
- gadgetsmenu.wardrobe.silver.chestplate
- gadgetsmenu.wardrobe.teal.chestplate
- gadgetsmenu.wardrobe.white.chestplate
- gadgetsmenu.wardrobe.yellow.chestplate
- gadgetsmenu.wardrobe.aqua.leggings
- gadgetsmenu.wardrobe.black.leggings
- gadgetsmenu.wardrobe.blue.leggings
- gadgetsmenu.wardrobe.fuchsia.leggings
- gadgetsmenu.wardrobe.gray.leggings
- gadgetsmenu.wardrobe.green.leggings
- gadgetsmenu.wardrobe.lime.leggings
- gadgetsmenu.wardrobe.maroon.leggings
- gadgetsmenu.wardrobe.navy.leggings
- gadgetsmenu.wardrobe.olive.leggings
- gadgetsmenu.wardrobe.orange.leggings
- gadgetsmenu.wardrobe.purple.leggings
- gadgetsmenu.wardrobe.red.leggings
- gadgetsmenu.wardrobe.silver.leggings
- gadgetsmenu.wardrobe.teal.leggings
- gadgetsmenu.wardrobe.white.leggings
- gadgetsmenu.wardrobe.yellow.leggings
- gadgetsmenu.wardrobe.aqua.boots
- gadgetsmenu.wardrobe.black.boots
- gadgetsmenu.wardrobe.blue.boots
- gadgetsmenu.wardrobe.fuchsia.boots
- gadgetsmenu.wardrobe.gray.boots
- gadgetsmenu.wardrobe.green.boots
- gadgetsmenu.wardrobe.lime.boots
- gadgetsmenu.wardrobe.maroon.boots
- gadgetsmenu.wardrobe.navy.boots
- gadgetsmenu.wardrobe.olive.boots
- gadgetsmenu.wardrobe.orange.boots
- gadgetsmenu.wardrobe.purple.boots
- gadgetsmenu.wardrobe.red.boots
- gadgetsmenu.wardrobe.silver.boots
- gadgetsmenu.wardrobe.teal.boots
- gadgetsmenu.wardrobe.white.boots
- gadgetsmenu.wardrobe.yellow.boots
+=== Suits (gadgetsmenu.suits.*)
+ gadgetsmenu.suits.frog.*
+   gadgetsmenu.suits.frog.helmet
+   gadgetsmenu.suits.frog.chestplate
+   gadgetsmenu.suits.frog.leggings
+   gadgetsmenu.suits.frog.boots
 
-=== Disco Armor (gadgetsmenu.discoarmor.*)
- gadgetsmenu.discoarmor.helmet
- gadgetsmenu.discoarmor.chestplate
- gadgetsmenu.discoarmor.leggings
- gadgetsmenu.discoarmor.boots
+ gadgetsmenu.suits.speedster.*
+   gadgetsmenu.suits.speedster.helmet
+   gadgetsmenu.suits.speedster.chestplate
+   gadgetsmenu.suits.speedster.leggings
+   gadgetsmenu.suits.speedster.boots
+
+ gadgetsmenu.suits.ghostly.*
+   gadgetsmenu.suits.ghostly.helmet
+   gadgetsmenu.suits.ghostly.chestplate
+   gadgetsmenu.suits.ghostly.leggings
+   gadgetsmenu.suits.ghostly.boots
+
+ gadgetsmenu.suits.disco.*
+   gadgetsmenu.suits.disco.helmet
+   gadgetsmenu.suits.disco.chestplate
+   gadgetsmenu.suits.disco.leggings
+   gadgetsmenu.suits.disco.boots
 
 === Gadgets (gadgetsmenu.gadgets.*)
  gadgetsmenu.gadgets.paintballgun
@@ -296,109 +240,157 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.gadgets.crytube
  gadgetsmenu.gadgets.diamondshower
  gadgetsmenu.gadgets.dracula
- 
+ gadgetsmenu.gadgets.trampoline
+
 === Pets (gadgetsmenu.pets.*)
- gadgetsmenu.pets.cow
- gadgetsmenu.pets.babycow
- gadgetsmenu.pets.mushroomcow
- gadgetsmenu.pets.babymushroomcow
- gadgetsmenu.pets.chicken
- gadgetsmenu.pets.babychicken
- gadgetsmenu.pets.wolf
- gadgetsmenu.pets.babywolf
- gadgetsmenu.pets.pig
- gadgetsmenu.pets.babypig
- gadgetsmenu.pets.pigzombie
- gadgetsmenu.pets.babypigzombie
- gadgetsmenu.pets.silverfish
- gadgetsmenu.pets.zombie
- gadgetsmenu.pets.babyzombie
- gadgetsmenu.pets.blackcat
- gadgetsmenu.pets.babyblackcat
- gadgetsmenu.pets.redcat
- gadgetsmenu.pets.babyredcat
- gadgetsmenu.pets.siamesecat
- gadgetsmenu.pets.babysiamesecat
- gadgetsmenu.pets.wildocelot
- gadgetsmenu.pets.babywildocelot
- gadgetsmenu.pets.blacksheep
- gadgetsmenu.pets.babyblacksheep
- gadgetsmenu.pets.bluesheep
- gadgetsmenu.pets.babybluesheep
- gadgetsmenu.pets.brownsheep
- gadgetsmenu.pets.babybrownsheep
- gadgetsmenu.pets.cyansheep
- gadgetsmenu.pets.babycyansheep
- gadgetsmenu.pets.graysheep
- gadgetsmenu.pets.babygraysheep
- gadgetsmenu.pets.greensheep
- gadgetsmenu.pets.babygreensheep
- gadgetsmenu.pets.lightbluesheep
- gadgetsmenu.pets.babylightbluesheep
- gadgetsmenu.pets.limesheep
- gadgetsmenu.pets.babylimesheep
- gadgetsmenu.pets.magentasheep
- gadgetsmenu.pets.babymagentasheep
- gadgetsmenu.pets.orangesheep
- gadgetsmenu.pets.babyorangesheep
- gadgetsmenu.pets.pinksheep
- gadgetsmenu.pets.babypinksheep
- gadgetsmenu.pets.purplesheep
- gadgetsmenu.pets.babypurplesheep
- gadgetsmenu.pets.redsheep
- gadgetsmenu.pets.babyredsheep
- gadgetsmenu.pets.silversheep
- gadgetsmenu.pets.babysilversheep
- gadgetsmenu.pets.whitesheep
- gadgetsmenu.pets.babywhitesheep
- gadgetsmenu.pets.yellowsheep
- gadgetsmenu.pets.babyyellowsheep
- gadgetsmenu.pets.blackhorse
- gadgetsmenu.pets.babyblackhorse
- gadgetsmenu.pets.brownhorse
- gadgetsmenu.pets.babybrownhorse
- gadgetsmenu.pets.chestnuthorse
- gadgetsmenu.pets.babychestnuthorse
- gadgetsmenu.pets.creamyhorse
- gadgetsmenu.pets.babycreamyhorse
- gadgetsmenu.pets.darkbrownhorse
- gadgetsmenu.pets.babydarkbrownhorse
- gadgetsmenu.pets.grayhorse
- gadgetsmenu.pets.babygrayhorse
- gadgetsmenu.pets.whitehorse
- gadgetsmenu.pets.babywhitehorse
- gadgetsmenu.pets.donkey
- gadgetsmenu.pets.babydonkey
- gadgetsmenu.pets.mule
- gadgetsmenu.pets.babymule
- gadgetsmenu.pets.skeletonhorse
- gadgetsmenu.pets.babyskeletonhorse
- gadgetsmenu.pets.undeadhorse
- gadgetsmenu.pets.babyundeadhorse
- gadgetsmenu.pets.blacksmithvillager
- gadgetsmenu.pets.babyblacksmithvillager
- gadgetsmenu.pets.butchervillager
- gadgetsmenu.pets.babybutchervillager
- gadgetsmenu.pets.farmervillager
- gadgetsmenu.pets.babyfarmervillager
- gadgetsmenu.pets.librarianvillager
- gadgetsmenu.pets.babylibrarianvillager
- gadgetsmenu.pets.priestvillager
- gadgetsmenu.pets.babypriestvillager
- gadgetsmenu.pets.zombievillager
- gadgetsmenu.pets.babyzombievillager
- gadgetsmenu.pets.witch
- gadgetsmenu.pets.spider
- gadgetsmenu.pets.cavespider
- gadgetsmenu.pets.skeleton
- gadgetsmenu.pets.witherskeleton
- gadgetsmenu.pets.blaze
- gadgetsmenu.pets.creeper
- gadgetsmenu.pets.poweredcreeper
- gadgetsmenu.pets.golem
+ gadgetsmenu.pets.cow.*
+   gadgetsmenu.pets.cow
+   gadgetsmenu.pets.babycow
+   gadgetsmenu.pets.mushroomcow
+   gadgetsmenu.pets.babymushroomcow
+
+ gadgetsmenu.pets.chicken.*
+   gadgetsmenu.pets.chicken
+   gadgetsmenu.pets.babychicken
+
+ gadgetsmenu.pets.wolf.*
+   gadgetsmenu.pets.wolf
+   gadgetsmenu.pets.babywolf
+
+ gadgetsmenu.pets.pig.*
+   gadgetsmenu.pets.pig
+   gadgetsmenu.pets.babypig
+   gadgetsmenu.pets.pigzombie
+   gadgetsmenu.pets.babypigzombie
+
+ gadgetsmenu.pets.silverfish.*
+   gadgetsmenu.pets.silverfish
+
+ gadgetsmenu.pets.endermite.*
+   gadgetsmenu.pets.endermite
+
+ gadgetsmenu.pets.zombie.*
+   gadgetsmenu.pets.zombie
+   gadgetsmenu.pets.babyzombie
+   gadgetsmenu.pets.redlittlehelper
+   gadgetsmenu.pets.greenlittlehelper
+
+ gadgetsmenu.pets.cat.*
+   gadgetsmenu.pets.blackcat
+   gadgetsmenu.pets.babyblackcat
+   gadgetsmenu.pets.redcat
+   gadgetsmenu.pets.babyredcat
+   gadgetsmenu.pets.siamesecat
+   gadgetsmenu.pets.babysiamesecat
+   gadgetsmenu.pets.wildocelot
+   gadgetsmenu.pets.babywildocelot
+
+ gadgetsmenu.pets.rabbit.*
+   gadgetsmenu.pets.blackrabbit
+   gadgetsmenu.pets.babyblackrabbit
+   gadgetsmenu.pets.blackandwhiterabbit
+   gadgetsmenu.pets.babyblackandwhiterabbit
+   gadgetsmenu.pets.brownrabbit
+   gadgetsmenu.pets.babybrownrabbit
+   gadgetsmenu.pets.goldrabbit
+   gadgetsmenu.pets.babygoldrabbit
+   gadgetsmenu.pets.saltandpepperrabbit
+   gadgetsmenu.pets.babysaltandpepperrabbit
+   gadgetsmenu.pets.whiterabbit
+   gadgetsmenu.pets.babywhiterabbit
+
+ gadgetsmenu.pets.sheep.*
+   gadgetsmenu.pets.blacksheep
+   gadgetsmenu.pets.babyblacksheep
+   gadgetsmenu.pets.bluesheep
+   gadgetsmenu.pets.babybluesheep
+   gadgetsmenu.pets.brownsheep
+   gadgetsmenu.pets.babybrownsheep
+   gadgetsmenu.pets.cyansheep
+   gadgetsmenu.pets.babycyansheep
+   gadgetsmenu.pets.graysheep
+   gadgetsmenu.pets.babygraysheep
+   gadgetsmenu.pets.greensheep
+   gadgetsmenu.pets.babygreensheep
+   gadgetsmenu.pets.lightbluesheep
+   gadgetsmenu.pets.babylightbluesheep
+   gadgetsmenu.pets.limesheep
+   gadgetsmenu.pets.babylimesheep
+   gadgetsmenu.pets.magentasheep
+   gadgetsmenu.pets.babymagentasheep
+   gadgetsmenu.pets.orangesheep
+   gadgetsmenu.pets.babyorangesheep
+   gadgetsmenu.pets.pinksheep
+   gadgetsmenu.pets.babypinksheep
+   gadgetsmenu.pets.purplesheep
+   gadgetsmenu.pets.babypurplesheep
+   gadgetsmenu.pets.redsheep
+   gadgetsmenu.pets.babyredsheep
+   gadgetsmenu.pets.silversheep
+   gadgetsmenu.pets.babysilversheep
+   gadgetsmenu.pets.whitesheep
+   gadgetsmenu.pets.babywhitesheep
+   gadgetsmenu.pets.yellowsheep
+   gadgetsmenu.pets.babyyellowsheep
+
+ gadgetsmenu.pets.horse.*
+   gadgetsmenu.pets.blackhorse
+   gadgetsmenu.pets.babyblackhorse
+   gadgetsmenu.pets.brownhorse
+   gadgetsmenu.pets.babybrownhorse
+   gadgetsmenu.pets.chestnuthorse
+   gadgetsmenu.pets.babychestnuthorse
+   gadgetsmenu.pets.creamyhorse
+   gadgetsmenu.pets.babycreamyhorse
+   gadgetsmenu.pets.darkbrownhorse
+   gadgetsmenu.pets.babydarkbrownhorse
+   gadgetsmenu.pets.grayhorse
+   gadgetsmenu.pets.babygrayhorse
+   gadgetsmenu.pets.whitehorse
+   gadgetsmenu.pets.babywhitehorse
+   gadgetsmenu.pets.donkey
+   gadgetsmenu.pets.babydonkey
+   gadgetsmenu.pets.mule
+   gadgetsmenu.pets.babymule
+   gadgetsmenu.pets.skeletonhorse
+   gadgetsmenu.pets.babyskeletonhorse
+   gadgetsmenu.pets.undeadhorse
+   gadgetsmenu.pets.babyundeadhorse
+
+ gadgetsmenu.pets.villager.*
+   gadgetsmenu.pets.blacksmithvillager
+   gadgetsmenu.pets.babyblacksmithvillager
+   gadgetsmenu.pets.butchervillager
+   gadgetsmenu.pets.babybutchervillager
+   gadgetsmenu.pets.farmervillager
+   gadgetsmenu.pets.babyfarmervillager
+   gadgetsmenu.pets.librarianvillager
+   gadgetsmenu.pets.babylibrarianvillager
+   gadgetsmenu.pets.priestvillager
+   gadgetsmenu.pets.babypriestvillager
+   gadgetsmenu.pets.zombievillager
+   gadgetsmenu.pets.babyzombievillager
+   gadgetsmenu.pets.witch
+
+ gadgetsmenu.pets.spider.*
+   gadgetsmenu.pets.spider
+   gadgetsmenu.pets.cavespider
+   
+ gadgetsmenu.pets.skeleton.*
+   gadgetsmenu.pets.skeleton
+   gadgetsmenu.pets.witherskeleton
+
+ gadgetsmenu.pets.blaze.*
+   gadgetsmenu.pets.blaze
+
+ gadgetsmenu.pets.creeper.*
+   gadgetsmenu.pets.creeper
+   gadgetsmenu.pets.poweredcreeper
+
+ gadgetsmenu.pets.golem.*
+   gadgetsmenu.pets.golem
  
-=== Morphs:
- gadgetsmenu.morphs.*
+=== Morphs (gadgetsmenu.morphs.*)
  gadgetsmenu.morphs.pig
  gadgetsmenu.morphs.cow
  gadgetsmenu.morphs.enderman
@@ -425,7 +417,9 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.banners.dino
  gadgetsmenu.banners.redpool
  gadgetsmenu.banners.pengu
- 
+ gadgetsmenu.banners.pug
+ gadgetsmenu.banners.skullking
+
 === Emotes (gadgetsmenu.emotes.*)
  gadgetsmenu.emotes.smile
  gadgetsmenu.emotes.cool
@@ -433,3 +427,12 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.emotes.grin
  gadgetsmenu.emotes.surprised
  gadgetsmenu.emotes.cry
+
+=== Cloaks (gadgetsmenu.cloaks.*)
+ gadgetsmenu.cloaks.superhero
+ gadgetsmenu.cloaks.mystical
+ gadgetsmenu.cloaks.firewings
+ gadgetsmenu.cloaks.vampirewings
+ gadgetsmenu.cloaks.icewings
+ gadgetsmenu.cloaks.shaman
+ gadgetsmenu.cloaks.firerings
