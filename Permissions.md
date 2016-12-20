@@ -16,7 +16,7 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
 ----
 
-### GadgetsMenu(gadgetsmenu.cosmetics.*)
+### GadgetsMenu (gadgetsmenu.cosmetics.*)
 ```
  gadgetsmenu.*
  gadgetsmenu.cosmetics.*
