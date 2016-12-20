@@ -1,10 +1,29 @@
+## Permissions
 Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
-=== GadgetsMenu (gadgetsmenu.*)
+- [GadgetsMenu](#GadgetsMenu-(gadgetsmenu.*))
+- [Cosmetics](#Cosmetics-(gadgetsmenu.cosmetics.*))
+- [Commands](#Commands-(gadgetsmenu.commands.*))
+- [Hats](#Hats-(gadgetsmenu.hats.*))
+- [Particles](#Particles-(gadgetsmenu.particles.*))
+- [Suits](#Suits-(gadgetsmenu.suits.*))
+- [Gadgets](#Gadgets-(gadgetsmenu.gadgets.*))
+- [Pets](#Pets-(gadgetsmenu.pets.*))
+- [Morphs](#Morphs-(gadgetsmenu.morphs.*))
+- [Banners](#Banners-(gadgetsmenu.banners.*))
+- [Emotes](#Emotes-(gadgetsmenu.emotes.*))
+- [Cloaks](#Cloaks-(gadgetsmenu.cloaks.*))
+
+----
+
+### GadgetsMenu (gadgetsmenu.*) ([top](#Permissions))
+```
  gadgetsmenu.cosmetics.*
  gadgetsmenu.commands.*
- 
-=== Cosmetics (gadgetsmenu.cosmetics.*)
+```
+
+### Cosmetics (gadgetsmenu.cosmetics.*)
+```
  gadgetsmenu.hats.*
  gadgetsmenu.particles.*
  gadgetsmenu.suits.*
@@ -14,8 +33,10 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.banners.*
  gadgetsmenu.emotes.*
  gadgetsmenu.cloaks.*
- 
-=== Commands (gadgetsmenu.commands.*)
+```
+
+### Commands (gadgetsmenu.commands.*)
+```
  gadgetsmenu.commands.about
  gadgetsmenu.commands.admin
  gadgetsmenu.commands.checkupdate
@@ -33,8 +54,10 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.mysterybox.giveall
  gadgetsmenu.mysterybox.mode
  gadgetsmenu.cooldown.bypass
- 
-=== Hats (gadgetsmenu.hats.*)
+```
+
+### Hats (gadgetsmenu.hats.*)
+```
  gadgetsmenu.hats.hamburger
  gadgetsmenu.hats.chocolatedonut
  gadgetsmenu.hats.sandwich
@@ -168,8 +191,10 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.hats.snowman
  gadgetsmenu.hats.reindeer
  gadgetsmenu.hats.shulker
+```
 
-=== Particles (gadgetsmenu.particles.*)
+### Particles (gadgetsmenu.particles.*)
+```
  gadgetsmenu.particles.watersplash
  gadgetsmenu.particles.dripwater
  gadgetsmenu.particles.driplava
@@ -190,8 +215,10 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.particles.heart
  gadgetsmenu.particles.fireworkspark
  gadgetsmenu.particles.smoke
+```
 
-=== Suits (gadgetsmenu.suits.*)
+### Suits (gadgetsmenu.suits.*)
+```
  gadgetsmenu.suits.frog.*
    gadgetsmenu.suits.frog.helmet
    gadgetsmenu.suits.frog.chestplate
@@ -216,7 +243,8 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
    gadgetsmenu.suits.disco.leggings
    gadgetsmenu.suits.disco.boots
 
-=== Gadgets (gadgetsmenu.gadgets.*)
+### Gadgets (gadgetsmenu.gadgets.*)
+```
  gadgetsmenu.gadgets.paintballgun
  gadgetsmenu.gadgets.explosivebow
  gadgetsmenu.gadgets.batlauncher
@@ -241,8 +269,10 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.gadgets.diamondshower
  gadgetsmenu.gadgets.dracula
  gadgetsmenu.gadgets.trampoline
+```
 
-=== Pets (gadgetsmenu.pets.*)
+### Pets (gadgetsmenu.pets.*)
+```
  gadgetsmenu.pets.cow.*
    gadgetsmenu.pets.cow
    gadgetsmenu.pets.babycow
@@ -389,8 +419,10 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
  gadgetsmenu.pets.golem.*
    gadgetsmenu.pets.golem
- 
-=== Morphs (gadgetsmenu.morphs.*)
+```
+
+### Morphs (gadgetsmenu.morphs.*)
+```
  gadgetsmenu.morphs.pig
  gadgetsmenu.morphs.cow
  gadgetsmenu.morphs.enderman
@@ -405,8 +437,10 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.morphs.witch
  gadgetsmenu.morphs.snowman
  gadgetsmenu.morphs.guardian
- 
-=== Banners (gadgetsmenu.banners.*)
+```
+
+### Banners (gadgetsmenu.banners.*)
+```
  gadgetsmenu.banners.snowbunny
  gadgetsmenu.banners.reindeer
  gadgetsmenu.banners.holidaytree
@@ -419,16 +453,20 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.banners.pengu
  gadgetsmenu.banners.pug
  gadgetsmenu.banners.skullking
+```
 
-=== Emotes (gadgetsmenu.emotes.*)
+### Emotes (gadgetsmenu.emotes.*)
+```
  gadgetsmenu.emotes.smile
  gadgetsmenu.emotes.cool
  gadgetsmenu.emotes.wink
  gadgetsmenu.emotes.grin
  gadgetsmenu.emotes.surprised
  gadgetsmenu.emotes.cry
+```
 
-=== Cloaks (gadgetsmenu.cloaks.*)
+### Cloaks (gadgetsmenu.cloaks.*)
+```
  gadgetsmenu.cloaks.superhero
  gadgetsmenu.cloaks.mystical
  gadgetsmenu.cloaks.firewings
@@ -436,3 +474,4 @@ Check permission in-game by using command /gmenu permissions <commands|cosmetic>
  gadgetsmenu.cloaks.icewings
  gadgetsmenu.cloaks.shaman
  gadgetsmenu.cloaks.firerings
+```
