@@ -1,4 +1,4 @@
-Check permission in-game by using command /menu permissions <command|cosmetic>
+Check permission in-game by using command /gmenu permissions <commands|cosmetic>
 
 === GadgetsMenu (gadgetsmenu.*)
  gadgetsmenu.cosmetics.*
