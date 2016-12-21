@@ -57,6 +57,15 @@ Purchase System:
    + %gadgetsmenu_pet_name% : The name of the pet.
 
 ## Mystery Vault
+### Q: How to create Mystery Vault?
+ - Look at a block that you want be Mystery Vault and run a command "/mysteryboxes mode add-vault".
+
+### Q: How to remove Mystery Vault?
+ - Look at the block that you have created and run command "/mysteryboxes mode remove-vault".
+
+### Q: How to give player Mystery Boxes?
+ - "/mysteryboxes give [player] [amount] [quality]"
+ - Quality: 1 to 5.
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
