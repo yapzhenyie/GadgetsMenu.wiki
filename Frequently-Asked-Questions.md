@@ -56,7 +56,7 @@ Purchase System:
    + %gadgetsmenu_mystery_boxes% : The amount of mystery boxes.
    + %gadgetsmenu_pet_name% : The name of the pet.
 
-### Q: How can use Mystery Dust commands?
+### Q: How can I use Mystery Dust commands?
 | Commands | Aliases | Command explanation | Permissions |
 | ------------- | :-------------: |:-------------:|:-----:|
 | /mysterydust add [player] [amount] | none | Add mystery dust to a player. | gadgetsmenu.mysterydust.add |
