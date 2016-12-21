@@ -18,13 +18,13 @@ Unsupported major.minor version 52.0
 ### Q: How to enable MySQL database?
 ```
 Player-Data:
+  Database: true <-- set to true
   MySQL:
     hostname: localhost
     username: root
     database: minecraft
     port: '3306'
     password: password
-  Database: true <-- set to true
 ```
  - If you connected to database, you will receive this message.
 ```
@@ -50,6 +50,7 @@ Purchase System:
 ### Q: What is purchase system?
 
 ### Q: How can I use placeholders?
+ - You need to installed [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin on your server.
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
