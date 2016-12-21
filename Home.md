@@ -2,12 +2,12 @@
 Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 
 ***
-- [Features](#gadgetsmenu-features-3518)
-- [Screenshots](#screenshots)
+- [Features](#gadgetsmenu-features-top)
+- [Screenshots](#screenshots-top)
 
 ##
 
-### GadgetsMenu Features
+### GadgetsMenu Features ([top](#gadgetsmenu-wiki))
 - 133 Hats
 - 20 Particles
 - 24 Gadgets
@@ -32,7 +32,7 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 - More coming soon!
 - Do you think we're missing something? Suggest a new feature [here](https://github.com/OnlyNoobDied/GadgetsMenu/issues).
 
-### Screenshots
+### Screenshots ([top](#gadgetsmenu-wiki))
 Main Page:
 ![Main Page](http://i.imgur.com/oa8VjbC.jpg)
 
@@ -56,5 +56,3 @@ Banners:
 
 Emotes:
 ![Emotes](http://i.imgur.com/yIc7gMQ.jpg)
-
-Go to the [top](#gadgetsmenu-wiki) of this page.
