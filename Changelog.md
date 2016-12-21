@@ -1,14 +1,54 @@
 ## GadgetsMenu
+  - 3.6.1
+    - Added broadcast option when player open mystery box and player found loot.
+    - Able to change Mystery Boxes name, material.
+    - Able to change Mystery Vault GUI name.
+    - Fixed Purchase item error.
+    - Fixed holograms errors when the world is not exist.
+    - Fixed open Mystery Vault error.
+    - Fixed command /gmenu reload.
   - 3.6.0
-    - Fixed command /menu namepet
+    - Added Vault and PlayerPoints support.
+    - Added Suits and Cloaks.
+    - Added an option to disable bat launcher will affect the player.
+    - Added an option that you can unleash the player that riding on you.
+    - Added ActionBar support for cooldown timer.
+    - Added an option to change pet move-speed.
+    - Added an option to disable morphs self view and bypass cooldown.
+    - Added command block able to access mystery dust command.
+    - Added cosmetic items rarity.
+    - Added Mystery Boxes, Mystery Vault.
+    - Added Settings menu.
+    - Added 1.11 sounds and 1.11 particles.
+    - Added placeholders, requested PlaceholderAPI plugin.
+    - Added an option to let player rename pet in chat.
+    - Added Morph skills.
+    - Added songs supported, play songs when activated Disco Ball Gadget.
+    - Removed /menu givemenu command.
+    - Removed Wardrobe and Disco Armor.
+    - Removed Clown Hat.
+    - Renamed Disabled-Worlds to Enabled-Worlds in config.yml.
+    - Renamed Credits to Mystery Dust.
+    - Updated Paintball Gun Gadget will only fill 10% of radius.
+    - Updated ParticleEffect.
+    - Updated GadgetsMenu storage data.
+    - Updated Metrics.
+    - Updated Pet speed, now will able to change pet speed in pet file.
+    - Updated all commands.
+    - Updated cosmetic items display name.
+    - Updated /gmenu reload, will reload the plugin.
+    - Updated guitar banner pattern.
+    - Fixed command /menu namepet.
+    - Fixed command /menu reset.
     - Fixed Chicken pet will spawn eggs.
     - Fixed Paintball Gun block able to break.
-    - Fixed Fire Trail Gadget bug.
+    - Fixed Fire Trail Gadget.
     - Fixed pet will spawn wrongly when changing worlds.
     - Fixed mystery dust can be negative amount.
     - Fixed player can put off the fire.(Fire Trail Gadget)
-    - Fixed Miner hat same as white wizard hat.
+    - Fixed Miner hat texture same as white wizard hat.
     - Fixed Cowboy Gadget not working when using 1.9 spigot and above.
+    - Fixed Explosive Bow Gadget able to pick up arrow.
   - 3.5.19
     - Fixed MySQL problem.
   - 3.5.18
