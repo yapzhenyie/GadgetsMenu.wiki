@@ -371,16 +371,26 @@ In this sample I used the 'Hamburger Hat'
   # Don't change this!
   Hamburger:
     
-    # What is the name of the cosmetic in it's menu
+    # The name of the item.
     Name: '&aHamburger Hat'
 
-    # How much credits does it cost to craft it
-    Credits: 12
+    # How much mystery dust does it cost to craft it
+    Mystery Dust: 12
+    
+    # The rarity of the item.
+    # Rarity: Common, Rare, Epic, Legendary
+    Rarity: Common
 
-    # Is it enabled
+    # Is it enabled?
     Enabled: true
     
-    # What is the lore of the item in it's menu
+    # Can this item be found in mystery box?
+    CanBeFound: true
+
+    # Can player purchase this item?
+    Purchasable: true
+
+    # The lore of the item.
     Lore:
     - 'This is a hat with'
     - 'A Hamburger texture'
