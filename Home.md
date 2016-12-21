@@ -7,26 +7,27 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 
 ##
 
-### GadgetsMenu Features (3.5.18)
-- 131 Hats
-- 20 Particles (with different types)
-- 17 Wardrobe types
-- Disco armor
-- 23 Gadgets
-- 98 Pets
+### GadgetsMenu Features
+- 133 Hats
+- 20 Particles
+- 24 Gadgets
+- 113 Pets
 - 14 Morphs (read [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs))
-- 10 Banners (to put on your head)
+- 12 Banners (to put on your head)
 - 6 Emotes (moving emotions on your head)
+- 7 Cloaks
+- Mystery Boxes
 - Item on join
 - Nameable pet
-- Credits system
+- Purchase system
 - Customizable messages
+- Supported Vault & PlayerPoints
 - Easy configuration (read [config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config))
 - Update checker
 - Often updates
 - Basic API
 - MySQL database
-- Support for 1.8/1.9/1.10/1.11 Spigot
+- Compatible with 1.8~1.11 Spigot
 - FREE
 - More coming soon!
 - Do you think we're missing something? Suggest a new feature [here](https://github.com/OnlyNoobDied/GadgetsMenu/issues).
@@ -40,12 +41,6 @@ Hats:
 
 Particles:
 ![Particles](http://i.imgur.com/ZP8f85n.jpg)
-
-Wardrobe:
-![Wardrobe](http://i.imgur.com/ShMNDmt.jpg)
-
-Disco Armor:
-![Disco Armor](http://i.imgur.com/TCIzaac.jpg)
 
 Gadgets:
 ![Gadgets](http://i.imgur.com/HMl9b3k.jpg)
