@@ -56,6 +56,15 @@ Purchase System:
    + %gadgetsmenu_mystery_boxes% : The amount of mystery boxes.
    + %gadgetsmenu_pet_name% : The name of the pet.
 
+### Q: How can use Mystery Dust commands?
+| Commands | Aliases | Command explanation | Permissions |
+| ------------- | :-------------: |:-------------:|:-----:|
+| /mysterydust add [player] [amount] | none | Add mystery dust to a player. | gadgetsmenu.mysterydust.add |
+| /mysterydust check [player] | none | Check current mystery dust of a player. | gadgetsmenu.mysterydust.check |
+| /mysterydust pay [player] [amount] | transfer | Transfer mystery dust to a player. | gadgetsmenu.mysterydust.pay |
+| /mysterydust remove [player] [amount] | none | Remove mystery dust from a player. | gadgetsmenu.mysterydust.remove|
+| /mysterydust set [player] [amount] | none | Sets a player's mystery dust. | gadgetsmenu.mysterydust.set |
+
 ## Mystery Vault
 ### Q: How to create Mystery Vault?
  - Look at a block that you want be Mystery Vault and run a command "/mysteryboxes mode add-vault".
