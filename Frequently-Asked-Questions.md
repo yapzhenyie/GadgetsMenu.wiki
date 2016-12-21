@@ -51,6 +51,10 @@ Purchase System:
 
 ### Q: How can I use placeholders?
  - You need to installed [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin on your server.
+ - Placeholders:
+   + %gadgetsmenu_mystery_dust% : The amount of the mystery dust.
+   + %gadgetsmenu_mystery_boxes% : The amount of the mystery boxes.
+   + %gadgetsmenu_pet_name% : The name of the pet.
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
