@@ -56,6 +56,19 @@ Purchase System:
    + %gadgetsmenu_mystery_boxes% : The amount of mystery boxes.
    + %gadgetsmenu_pet_name% : The name of the pet.
 
+### Q: Can I run this plugin on Bukkit server mod or any other server mod?
+ - No, you can only run this plugin on Spigot server.
+
+### Q: How can i change the command when player purchase cosmetic item or open Mystery Box?
+ - If you're using GroupManager plugin.
+```
+Run-Command: manuaddp {PLAYER} {PERMISSION}
+```
+ - If you're using PermissionsEx plugin.
+```
+Run-Command: pex user {PLAYER} add {PERMISSION}
+```
+
 ### Q: How can I use Mystery Dust commands?
 | Commands | Aliases | Command explanation | Permissions |
 | ------------- | :-------------: |:-------------:|:-----:|
@@ -74,7 +87,7 @@ Purchase System:
 
 ### Q: How to give player Mystery Boxes?
  - "/mysteryboxes give [player] [amount] [quality]"
- - Quality: 1 to 5.
+ - Quality: between 1 to 5.
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
