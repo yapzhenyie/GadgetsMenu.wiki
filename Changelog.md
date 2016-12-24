@@ -1,4 +1,27 @@
 ## GadgetsMenu
+  - 3.6.5
+    - Added Spain hat.
+    - Remove banner patterns of the BannerMeta.
+    - Fixed holograms.
+    - Fixed reload command not working.
+  - 3.6.4
+    - Fixed Speedster suit Cloud particle will not remove when player leave the server.
+    - Fixed failed to get player data.
+    - Fixed MySQL error.
+    - Fixed Disco Ball Gadget play songs error in 1.8 server.
+  - 3.6.3
+    - Added command '/mysterybox mode info <vaultName>'.
+    - Added command '/mysterybox mode list'.
+    - Added command '/mysterybox mode near <radius>'.
+    - Added command '/mysterybox mode remove-vault r={radius}'.
+    - Added command 'mysterybox mode teleport <vaultName>'.
+    - Updated holograms.
+    - Removed message "How to setup GadgetsMenu? Click-Here".
+    - Fixed PlaceholderAPI error.
+    - Fixed morph ability bug.
+  - 3.6.2
+    - Fixed Parachute Gadget.
+    - Fixed GUI bug.
   - 3.6.1
     - Added broadcast option when player open mystery box and player found loot.
     - Able to change Mystery Boxes name, material.
