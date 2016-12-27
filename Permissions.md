@@ -41,6 +41,7 @@ You can also check permission in-game by using command /gmenu permissions <comma
  gadgetsmenu.commands.about
  gadgetsmenu.commands.admin
  gadgetsmenu.commands.checkupdate
+ gadgetsmenu.commands.equip
  gadgetsmenu.commands.help
  gadgetsmenu.commands.namepet
  gadgetsmenu.commands.permission
@@ -271,6 +272,8 @@ You can also check permission in-game by using command /gmenu permissions <comma
  gadgetsmenu.gadgets.diamondshower
  gadgetsmenu.gadgets.dracula
  gadgetsmenu.gadgets.trampoline
+ gadgetsmenu.gadgets.kawariminojutsu
+ gadgetsmenu.gadgets.whenpigsfly
 ```
 
 ### Pets (gadgetsmenu.pets.*) ([top](#permissions))
