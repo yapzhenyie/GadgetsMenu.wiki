@@ -80,7 +80,7 @@ Run-Command: pex user {PLAYER} add {PERMISSION}
 
 ## Mystery Vault
 ### Q: How to create Mystery Vault?
- - Look at a block that you want be Mystery Vault and run a command "/mysteryboxes mode add-vault".
+ - Look at a block that you want be Mystery Vault and run a command "/mysteryboxes mode add-vault <name>".
 
 ### Q: How to remove Mystery Vault?
  - Look at the block that you have created and run command "/mysteryboxes mode remove-vault".
