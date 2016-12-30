@@ -15,7 +15,7 @@ Purchase System:
   Enabled: true
 
   # What storage you want to save Mystery Dust, or link it to other plugin.
-  # Available Storage:  file, mysql, vault, playerpoints
+  # Available Storages:  file, mysql, vault, playerpoints
   Storage: file
 
   # What cosmetics can be crafted/bought using the purchase system (Mystery Dust)
