@@ -56,7 +56,7 @@ Purchase System:
    + %gadgetsmenu_mystery_boxes% : The amount of mystery boxes.
    + %gadgetsmenu_pet_name% : The name of the pet.
 
-### Q: Can I run this plugin on Bukkit server or any other server?
+### Q: Can I run this plugin on CraftBukkit server or any other server?
  - No, you can only run this plugin on Spigot server.
 
 ### Q: How can i change the command when player purchase cosmetic item or open Mystery Box?
