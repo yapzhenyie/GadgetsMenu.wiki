@@ -93,6 +93,7 @@ You can also check permission in-game by using command /gmenu permissions <comma
  gadgetsmenu.hats.germany
  gadgetsmenu.hats.singapore
  gadgetsmenu.hats.france
+ gadgetsmenu.hats.spain
  gadgetsmenu.hats.letter_a
  gadgetsmenu.hats.letter_b
  gadgetsmenu.hats.letter_c
@@ -227,6 +228,12 @@ You can also check permission in-game by using command /gmenu permissions <comma
    gadgetsmenu.suits.frog.leggings
    gadgetsmenu.suits.frog.boots
 
+ gadgetsmenu.suits.ninja.*
+   gadgetsmenu.suits.ninja.helmet
+   gadgetsmenu.suits.ninja.chestplate
+   gadgetsmenu.suits.ninja.leggings
+   gadgetsmenu.suits.ninja.boots
+
  gadgetsmenu.suits.speedster.*
    gadgetsmenu.suits.speedster.helmet
    gadgetsmenu.suits.speedster.chestplate
@@ -244,6 +251,18 @@ You can also check permission in-game by using command /gmenu permissions <comma
    gadgetsmenu.suits.disco.chestplate
    gadgetsmenu.suits.disco.leggings
    gadgetsmenu.suits.disco.boots
+
+ gadgetsmenu.suits.mermaid.*
+   gadgetsmenu.suits.mermaid.helmet
+   gadgetsmenu.suits.mermaid.chestplate
+   gadgetsmenu.suits.mermaid.leggings
+   gadgetsmenu.suits.mermaid.boots
+
+ gadgetsmenu.suits.baker.*
+   gadgetsmenu.suits.baker.helmet
+   gadgetsmenu.suits.baker.chestplate
+   gadgetsmenu.suits.baker.leggings
+   gadgetsmenu.suits.baker.boots
 ```
 
 ### Gadgets (gadgetsmenu.gadgets.*) ([top](#permissions))
@@ -468,6 +487,7 @@ You can also check permission in-game by using command /gmenu permissions <comma
  gadgetsmenu.emotes.grin
  gadgetsmenu.emotes.surprised
  gadgetsmenu.emotes.cry
+ gadgetsmenu.emotes.sleepy
 ```
 
 ### Cloaks (gadgetsmenu.cloaks.*) ([top](#permissions))
