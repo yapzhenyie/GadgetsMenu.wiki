@@ -59,7 +59,9 @@ Purchase System:
 ### Q: Can I run this plugin on CraftBukkit server or any other server?
  - No, you can only run this plugin on Spigot server.
 
-### Q: How can i change the command when player purchase cosmetic item or open Mystery Box?
+### Q: What is the problem when player failed to get cosmetics item from mystery box?
+You need to change the command in config.yml depends on your permissions plugin.
+The default command is 'pex user {PLAYER} add {PERMISSION}'.
  - If you're using GroupManager plugin.
 ```
 Run-Command: manuaddp {PLAYER} {PERMISSION}
