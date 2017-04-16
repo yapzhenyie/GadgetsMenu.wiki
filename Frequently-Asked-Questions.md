@@ -59,7 +59,7 @@ Purchase System:
 ### Q: Can I run this plugin on CraftBukkit server or any other server?
  - No, you can only run this plugin on Spigot server.
 
-### Q: What is the problem when player failed to get cosmetics item from mystery box?
+### Q: What is the problem when player failed to get cosmetics item from opening mystery boxes or purchase it using mystery dust?
 You need to change the command that depends on your permissions plugin.
  - There's two parts you need to change
 ```
