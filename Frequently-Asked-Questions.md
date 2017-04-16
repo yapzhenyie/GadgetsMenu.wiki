@@ -60,8 +60,16 @@ Purchase System:
  - No, you can only run this plugin on Spigot server.
 
 ### Q: What is the problem when player failed to get cosmetics item from mystery box?
-You need to change the command in config.yml depends on your permissions plugin.
-The default command is 'pex user {PLAYER} add {PERMISSION}'.
+You need to change the command that depends on your permissions plugin.
+ - There's two parts you need to change.
+```
+Purchase System:
+  Run-Command:
+
+Mystery Box:
+  Run-Command:
+```
+
  - If you're using GroupManager plugin.
 ```
 Run-Command: manuaddp {PLAYER} {PERMISSION}
