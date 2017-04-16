@@ -61,13 +61,13 @@ Purchase System:
 
 ### Q: What is the problem when player failed to get cosmetics item from mystery box?
 You need to change the command that depends on your permissions plugin.
- - There's two parts you need to change.
+ - There's two parts you need to change
 ```
-Purchase System:
-  Run-Command:
+1)Purchase System:
+    Run-Command:
 
-Mystery Box:
-  Run-Command:
+2)Mystery Box:
+    Run-Command:
 ```
 
  - If you're using GroupManager plugin.
