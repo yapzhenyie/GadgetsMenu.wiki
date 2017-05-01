@@ -101,3 +101,6 @@ Run-Command: pex user {PLAYER} add {PERMISSION}
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
+
+### Q: Non-op players can't open Mystery Boxes?
+ - "Set "spawn-protection" to '0' in your server.properties file"
