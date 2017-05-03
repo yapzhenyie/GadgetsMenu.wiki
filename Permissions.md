@@ -315,15 +315,20 @@ You can also check permission in-game by using command /gmenu permissions <comma
 
 ### Gadgets (gadgetsmenu.gadgets.*) ([top](#permissions))
 ```
+Fun and Games
  gadgetsmenu.gadgets.magic9ball
  gadgetsmenu.gadgets.trampoline
  gadgetsmenu.gadgets.fortunecookie
  gadgetsmenu.gadgets.tetherball
+
+Mobs and NPCs
  gadgetsmenu.gadgets.whenpigsfly
  gadgetsmenu.gadgets.catapult
  gadgetsmenu.gadgets.explodingsheep
  gadgetsmenu.gadgets.creeperastronaut
  gadgetsmenu.gadgets.batlauncher
+
+Movement
  gadgetsmenu.gadgets.cowboy
  gadgetsmenu.gadgets.teleportstick
  gadgetsmenu.gadgets.painttrail
@@ -331,14 +336,20 @@ You can also check permission in-game by using command /gmenu permissions <comma
  gadgetsmenu.gadgets.parachute
  gadgetsmenu.gadgets.rocket
  gadgetsmenu.gadgets.letitsnow
+
+Musical
  gadgetsmenu.gadgets.jukebox
  gadgetsmenu.gadgets.broadcastradio
  gadgetsmenu.gadgets.discoball
+
+Projectile
  gadgetsmenu.gadgets.mobgun
  gadgetsmenu.gadgets.railgun
  gadgetsmenu.gadgets.paintballgun
  gadgetsmenu.gadgets.explosivebow
  gadgetsmenu.gadgets.melonlauncher
+
+Visual
  gadgetsmenu.gadgets.kookiefountain
  gadgetsmenu.gadgets.pyromaniac
  gadgetsmenu.gadgets.diamondshower
