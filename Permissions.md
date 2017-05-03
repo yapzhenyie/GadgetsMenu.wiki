@@ -258,50 +258,98 @@ You can also check permission in-game by using command /gmenu permissions <comma
    gadgetsmenu.suits.mermaid.leggings
    gadgetsmenu.suits.mermaid.boots
 
+ gadgetsmenu.suits.spooderman.*
+   gadgetsmenu.suits.spooderman.helmet
+   gadgetsmenu.suits.spooderman.chestplate
+   gadgetsmenu.suits.spooderman.leggings
+   gadgetsmenu.suits.spooderman.boots
+
+ gadgetsmenu.suits.warrior.*
+   gadgetsmenu.suits.warrior.helmet
+   gadgetsmenu.suits.warrior.chestplate
+   gadgetsmenu.suits.warrior.leggings
+   gadgetsmenu.suits.warrior.boots
+
+ gadgetsmenu.suits.necromancer.*
+   gadgetsmenu.suits.necromancer.helmet
+   gadgetsmenu.suits.necromancer.chestplate
+   gadgetsmenu.suits.necromancer.leggings
+   gadgetsmenu.suits.necromancer.boots
+
+ gadgetsmenu.suits.thor.*
+   gadgetsmenu.suits.thor.helmet
+   gadgetsmenu.suits.thor.chestplate
+   gadgetsmenu.suits.thor.leggings
+   gadgetsmenu.suits.thor.boots
+
  gadgetsmenu.suits.baker.*
    gadgetsmenu.suits.baker.helmet
    gadgetsmenu.suits.baker.chestplate
    gadgetsmenu.suits.baker.leggings
    gadgetsmenu.suits.baker.boots
+
+ gadgetsmenu.suits.bumblebee.*
+   gadgetsmenu.suits.bumblebee.helmet
+   gadgetsmenu.suits.bumblebee.chestplate
+   gadgetsmenu.suits.bumblebee.leggings
+   gadgetsmenu.suits.bumblebee.boots
+
+ gadgetsmenu.suits.plumber.*
+   gadgetsmenu.suits.plumber.helmet
+   gadgetsmenu.suits.plumber.chestplate
+   gadgetsmenu.suits.plumber.leggings
+   gadgetsmenu.suits.plumber.boots
+
+ gadgetsmenu.suits.icewalker.*
+   gadgetsmenu.suits.icewalker.helmet
+   gadgetsmenu.suits.icewalker.chestplate
+   gadgetsmenu.suits.icewalker.leggings
+   gadgetsmenu.suits.icewalker.boots
+
+ gadgetsmenu.suits.vampire.*
+   gadgetsmenu.suits.vampire.helmet
+   gadgetsmenu.suits.vampire.chestplate
+   gadgetsmenu.suits.vampire.leggings
+   gadgetsmenu.suits.vampire.boots
 ```
 
 ### Gadgets (gadgetsmenu.gadgets.*) ([top](#permissions))
 ```
- gadgetsmenu.gadgets.paintballgun
- gadgetsmenu.gadgets.explosivebow
- gadgetsmenu.gadgets.batlauncher
- gadgetsmenu.gadgets.letitsnow
- gadgetsmenu.gadgets.firetrail
- gadgetsmenu.gadgets.partypopper
- gadgetsmenu.gadgets.tntfountain
- gadgetsmenu.gadgets.teleportstick
- gadgetsmenu.gadgets.melonlauncher
- gadgetsmenu.gadgets.painttrail
- gadgetsmenu.gadgets.explodingsheep
- gadgetsmenu.gadgets.creeperastronaut
- gadgetsmenu.gadgets.ghosts
- gadgetsmenu.gadgets.poopbomb
- gadgetsmenu.gadgets.parachute
- gadgetsmenu.gadgets.discoball
- gadgetsmenu.gadgets.rocket
- gadgetsmenu.gadgets.goldfountain
- gadgetsmenu.gadgets.catapult
- gadgetsmenu.gadgets.cowboy
- gadgetsmenu.gadgets.crytube
- gadgetsmenu.gadgets.diamondshower
- gadgetsmenu.gadgets.dracula
- gadgetsmenu.gadgets.trampoline
- gadgetsmenu.gadgets.kawariminojutsu
- gadgetsmenu.gadgets.whenpigsfly
  gadgetsmenu.gadgets.magic9ball
+ gadgetsmenu.gadgets.trampoline
  gadgetsmenu.gadgets.fortunecookie
  gadgetsmenu.gadgets.tetherball
+ gadgetsmenu.gadgets.whenpigsfly
+ gadgetsmenu.gadgets.catapult
+ gadgetsmenu.gadgets.explodingsheep
+ gadgetsmenu.gadgets.creeperastronaut
+ gadgetsmenu.gadgets.batlauncher
+ gadgetsmenu.gadgets.cowboy
+ gadgetsmenu.gadgets.teleportstick
+ gadgetsmenu.gadgets.painttrail
+ gadgetsmenu.gadgets.firetrail
+ gadgetsmenu.gadgets.parachute
+ gadgetsmenu.gadgets.rocket
+ gadgetsmenu.gadgets.letitsnow
  gadgetsmenu.gadgets.jukebox
  gadgetsmenu.gadgets.broadcastradio
+ gadgetsmenu.gadgets.discoball
  gadgetsmenu.gadgets.mobgun
  gadgetsmenu.gadgets.railgun
+ gadgetsmenu.gadgets.paintballgun
+ gadgetsmenu.gadgets.explosivebow
+ gadgetsmenu.gadgets.melonlauncher
  gadgetsmenu.gadgets.kookiefountain
  gadgetsmenu.gadgets.pyromaniac
+ gadgetsmenu.gadgets.diamondshower
+ gadgetsmenu.gadgets.goldfountain
+ gadgetsmenu.gadgets.kawariminojutsu
+ gadgetsmenu.gadgets.crytube
+ gadgetsmenu.gadgets.ghosts
+ gadgetsmenu.gadgets.partypopper
+ gadgetsmenu.gadgets.poopbomb
+ gadgetsmenu.gadgets.tntfountain
+ gadgetsmenu.gadgets.dracula
 ```
 
 ### Pets (gadgetsmenu.pets.*) ([top](#permissions))
