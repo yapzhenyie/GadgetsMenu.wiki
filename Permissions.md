@@ -293,6 +293,15 @@ You can also check permission in-game by using command /gmenu permissions <comma
  gadgetsmenu.gadgets.trampoline
  gadgetsmenu.gadgets.kawariminojutsu
  gadgetsmenu.gadgets.whenpigsfly
+ gadgetsmenu.gadgets.magic9ball
+ gadgetsmenu.gadgets.fortunecookie
+ gadgetsmenu.gadgets.tetherball
+ gadgetsmenu.gadgets.jukebox
+ gadgetsmenu.gadgets.broadcastradio
+ gadgetsmenu.gadgets.mobgun
+ gadgetsmenu.gadgets.railgun
+ gadgetsmenu.gadgets.kookiefountain
+ gadgetsmenu.gadgets.pyromaniac
 ```
 
 ### Pets (gadgetsmenu.pets.*) ([top](#permissions))
