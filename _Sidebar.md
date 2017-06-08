@@ -1,3 +1,3 @@
-### [HOME](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [Home](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 
 ***
