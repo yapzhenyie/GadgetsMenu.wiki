@@ -4,9 +4,10 @@
 ***
 ### [Commands](www)
 ### [Permissions](www)
-
-### [API](www)
+***
+***
 ### [Frequently Asked Questions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions)
 ### [Morphs](www)
-### [Cosmetic Item Purchase System](www)
 ***
+### [API](www)
+### [Cosmetic Item Purchase System](www)
