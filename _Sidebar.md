@@ -12,4 +12,4 @@
 ***
 ### [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [Sounds](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
-### []
+### [PlaceHolders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
