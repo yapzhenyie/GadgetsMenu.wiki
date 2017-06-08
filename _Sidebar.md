@@ -8,5 +8,5 @@
 ### [Frequently Asked Questions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions)
 ### [Morphs](www)
 ***
+### [Item Purchase System](www)
 ### [API](www)
-### [Cosmetic Item Purchase System](www)
