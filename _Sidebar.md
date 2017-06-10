@@ -7,7 +7,7 @@
 ### [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config)
 ***
 ### [Frequently Asked Questions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions)
-### [Item Purchase System](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Purchase-System)
+### [Item Purchase](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Purchase-System)
 ### [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 ***
 ### [Custom Hat (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
