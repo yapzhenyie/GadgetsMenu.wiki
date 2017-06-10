@@ -15,8 +15,8 @@
 ### [Custom Banner (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ***
 ### [API (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [PlaceHolders (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [Sounds (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [Potions (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [ParticleEffect (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
-### [PlaceHolders (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 
