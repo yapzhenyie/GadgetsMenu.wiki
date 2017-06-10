@@ -10,6 +10,13 @@
 ### [Item Purchase System](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Purchase-System)
 ### [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 ***
+### [Custom Hat (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [Custom Particle (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [Custom Banner (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+***
 ### [API (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [Sounds (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [Potions (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [ParticleEffect (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [PlaceHolders (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+
