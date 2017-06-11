@@ -12,6 +12,7 @@
 ***
 ### [Custom Hat (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [Custom Particle (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [Custom Morph (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [Custom Banner (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ***
 ### [API (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
