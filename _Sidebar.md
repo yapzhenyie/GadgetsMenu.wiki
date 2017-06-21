@@ -3,7 +3,7 @@
 ### [Installation (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ***
 ### [Commands (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
-### [Permissions (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)
 ### [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config)
 ***
 ### [Frequently Asked Questions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions)
