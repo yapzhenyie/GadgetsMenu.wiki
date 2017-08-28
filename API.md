@@ -1,3 +1,6 @@
+
+- [General](#General-player-settings)
+
 # This is the first thing you need to add.
 ```
 public static void getPlayerManager(Player player) {
@@ -6,7 +9,7 @@ public static void getPlayerManager(Player player) {
 
 ```
 
-
+# General player settings.
 ## Get player's Mystery Dust.
 ```
 playerManager.getMysteryDust();
