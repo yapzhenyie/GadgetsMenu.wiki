@@ -1,6 +1,7 @@
 # Permissions
-Here you can find all permissions of GadgetsMenu.
+Here you can find all permissions of GadgetsMenu.</p>
 You can also check permission in-game by using command /gmenu permissions <cosmetic|commands>
+<p> </p>
 
 - [GadgetsMenu](#gadgetsmenu-gadgetsmenu-top)
 - [Cosmetics](#cosmetics-gadgetsmenucosmetics-top)
