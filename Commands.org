@@ -38,4 +38,4 @@
 |/gmysteryboxes mode|gadgetsmenu.mysteryboxes.mode|Shows the commands to manipulate Mystery Vault.|No|
 
 
-Go to the [top](#gadgetsmenu-commands) of the page
+Go to the [[#gadgetsmenu-commands][top]] of the page
