@@ -1,5 +1,5 @@
-# GadgetsMenu API
-
+ GadgetsMenu API
+===
 Here is the official API that you can use. Please do not use the method that didn't list here, because it may cause some unstable issue and may crash the plugin.
 
 - [General Player Settings](#general-player-settings-top)
