@@ -6,7 +6,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 - [Cosmetics](#cosmetics-gadgetsmenucosmetics-top)
 - [Commands](#commands-gadgetsmenucommands-top)
 - [Bypass Region](#bypass-region-gadgetsmenubypassregion-top)
-- [Mystery Boxes](#mystery-boxesbgadgetsmenumysteryboxesopen-top)
+- [Mystery Boxes](#mystery-boxes-gadgetsmenumysteryboxesopen-top)
 - [Hats](#hats-gadgetsmenuhats-top)
 - [Particles](#particles-gadgetsmenuparticles-top)
 - [Suits](#suits-gadgetsmenusuits-top)
