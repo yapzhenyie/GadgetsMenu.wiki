@@ -1,9 +1,9 @@
 ## GadgetsMenu Configuration
 
-Here you can find the default config for GadgetsMenu. Note the version at the bottom of the config, we will try to update this page with newer configs as the come out.
+Here you can find the default config of GadgetsMenu. Note the version at the bottom of the config, we will try to update this page with newer configs as the come out.
 - [Versions](#make-sure-you-have-the-latest-version)
 - [Sample Config](#gadgets-menu-sample-config)
-- [Cosmetics settings](#how-to-use-cosmetics-yml-files-cosmetics-folder)
+- [Cosmetics settings](#how-to-edit-cosmetic-settings-categories-folder)
 - [Colored item names](#how-can-i-use-colored-item-names)
 - [Sounds](#sounds)
 
@@ -12,7 +12,7 @@ Here you can find the default config for GadgetsMenu. Note the version at the bo
 You can check the plugin version by using the command /gmenu about.
 A message will pop up, with multiple content, but only one thing is important for you:
 
-Plugin Version: 3.7.1 (Up to date).
+Plugin Version: 4.0.0 (Up to date).
 When an older version is installed it will say (Out of date).
 
 Or check if an update is found with /gmenu checkupdate.
@@ -178,9 +178,9 @@ Auto-Update: true
 Config-Version: 1.0.0
 ```
 
-### How to use Cosmetics yml files (Cosmetics folder)
+### How to edit cosmetic settings? (Categories folder)
 
-In this sample I used the 'Hamburger Hat'
+In this sample I used the 'Hamburger Hat'.
 ```
   # Don't change this!
   Hamburger:
@@ -212,16 +212,16 @@ In this sample I used the 'Hamburger Hat'
 
 ### How can I use colored item names?
 ```
-    # Instead of just 'GadgetsMenu', put it between '' and enter your colorcode
-    MainMenu: '&7GadgetsMenu'
+    # Instead of just 'Hamburger Hat', put it between '' and enter your colorcode
+    Name: '&aHamburger Hat'
 ```
 
 ### Sounds
-You can find a list with all the sound names [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
+You can find a list with all the sound names [here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds)
 ```
-Play Sound:
-      Enabled: true
-      Sound: ENTITY_ENDERMEN_TELEPORT
+Play-Sound:
+  Enabled: true
+  Sound: ENTITY_ENDERMEN_TELEPORT
 ``` 
 
 Go to the [top](#gadgetsmenu-configuration) of the page
