@@ -1,11 +1,11 @@
-All commands should be in this format: /gmenu.... If no command name is given the help will be displayed (/awe).</p>
-rr
+* GadgetsMenu Commands
 
 - <argument> indicates the argument is required.
 - [argument] indicates the argument is optional.
 
-#+MACRO: test |
-Main Commands
+
+
+** Main Commands
 |Command|Permission|Description|Usable in Console?| 
 |-+-+-|
 |/gmenu about|gadgetsmenu.commands.about|About the plugin.|Yes|
@@ -17,7 +17,9 @@ Main Commands
 |/gmenu namepet <name>|gadgetsmenu.commands.namepet|Name your pet.|No|
 |/gmenu permission <cosmetic, commands> [page]|gadgetsmenu.commands.permission|Gives a list of all permissions.|Yes|
 |/gmenu reset <all, cosmetic> <all, player>|gadgetsmenu.commands.reset|Reset active cosmetic.|Yes|
-Mystery Dust Commands
+
+
+** Mystery Dust Commands
 |Command|Permission|Description|Usable in Console?| 
 |-+-+-|
 |/mysterydust add <player> <amount>|gadgetsmenu.mysterydust.add|Add mystery dust to a player.|Yes|
@@ -27,7 +29,7 @@ Mystery Dust Commands
 |/mysterydust set <player> <amount>|gadgetsmenu.mysterydust.set|Sets a player's mystery dust.|Yes|
 
 
-Mystery Boxes Commands.
+** Mystery Boxes Commands.
 |Command|Permission|Description|Usable in Console?| 
 |-+-+-|
 |/gmysteryboxes gift <player> <pack>|gadgetsmenu.mysteryboxes.gift|Give mystery gifts to a player.|Yes|
