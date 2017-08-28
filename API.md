@@ -1,4 +1,4 @@
-## First, you need to create this.
+# This is the first thing you need to add.
 ```
 public static void getPlayerManager(Player player) {
     PlayerManager playerManager = GadgetsMenuAPI.getPlayerManager(player);
@@ -7,12 +7,263 @@ public static void getPlayerManager(Player player) {
 ```
 
 
-## Get the amount of Mystery Dust.
+## Get player's Mystery Dust.
 ```
 playerManager.getMysteryDust();
 ```
 
-## Get the amount of Mystery Boxes.
+## Add player's Mystery Dust.
+```
+ /**
+  * Add the amount of Mystery Dust.
+  */
+  playerManager.addMysteryDust(amount);
+```
+
+## Set player's Mystery Dust.
+```
+ /**
+  * Add the amount of Mystery Dust.
+  */
+  playerManager.setMysteryDust(amount);
+```
+
+## Remove player's Mystery Dust.
+```
+ /**
+  * Add the amount of Mystery Dust.
+  */
+  playerManager.removeMysteryDust(amount);
+```
+
+## Get player's Mystery Boxes.
 ```
 playerManager.getMysteryBoxes();
 ```
+
+## Get player's mystery gifts.
+```
+playerManager.getGiftPacks();
+```
+
+## Give player's mystery gifts.
+```
+ /**
+  * Give player's mystery gifts.
+  * Each gift contains 5 mystery boxes.
+  */
+  playerManager.addGiftPacks(amount);
+```
+## Give player's menu selector.
+```
+playerManager.giveMenuSelector();
+```
+
+# Open Specific menu.
+
+## Open the main menu.
+```
+playerManager.goBackToMainMenu();
+```
+
+## Open the hats menu.
+```
+playerManager.openHatsMenu(page);
+```
+
+## Open the particles menu.
+```
+playerManager.openParticlesMenu(page);
+```
+
+## Open the suits menu.
+```
+playerManager.openSuitsMenu();
+```
+
+## Open the specific suit equipment menu.
+```
+ /**
+  * @param type The SuitType.
+  */
+  playerManager.openSuitEquipmentMenu(type);
+```
+
+## Open the category gadgets menu.
+```
+playerManager.openCategoryGadgetsMenu();
+```
+
+## Open the specific gadget type menu.
+```
+ /**
+  * @param type The GadgetCategoryType.
+  * @param page The page of the menu.
+  */
+  playerManager.openGadgetTypesMenu(type, page);
+```
+
+## Open the category pets menu.
+```
+playerManager.openCategoryPetsMenu();
+```
+
+## Open the specific pet type menu.
+```
+ /**
+  * @param type The PetCategoryType.
+  * @param page The page of the menu.
+  */
+  playerManager.openPetTypesMenu(type, page);
+```
+
+## Open the morphs menu.
+```
+playerManager.openMorphsMenu();
+```
+
+## Open the banners menu.
+```
+playerManager.openBannersMenu(page);
+```
+
+## Open the emotes menu.
+```
+playerManager.openMorphsMenu(page);
+```
+
+## Open the cloaks menu.
+```
+playerManager.openCloaksMenu();
+```
+
+# Equip & Unequip cosmetic.
+
+## Equip & Unequip hat.
+```
+  /**
+   * Equip hat.
+   * @param type The HatType.
+   */
+   playerManager.equipHat(type);
+
+   /**
+    * Unequip hat.
+    */
+    playerManager.unequipHat();
+```
+
+## Equip & Unequip particle.
+```
+  /**
+   * Equip particle.
+   * @param type The ParticleType.
+   */
+   playerManager.equipParticle(type);
+
+   /**
+    * Unequip particle.
+    */
+    playerManager.unequipParticle();
+```
+
+## Equip & Unequip suit.
+```
+  /**
+   * Equip suit.
+   * @param type The SuitType.
+   */
+   playerManager.equipSuit(type);
+
+   /**
+    * Unequip suit.
+    */
+    playerManager.unequipSuit();
+```
+
+## Equip & Unequip gadget.
+```
+  /**
+   * Equip gadget.
+   * @param type The GadgetType.
+   */
+   playerManager.equipGadget(type);
+
+   /**
+    * Unequip gadget.
+    */
+    playerManager.unequipGadget();
+```
+
+## Equip & Unequip pet.
+```
+  /**
+   * Equip pet.
+   * @param type The PetType.
+   */
+   playerManager.equipPet(type);
+
+   /**
+    * Unequip pet.
+    */
+    playerManager.unequipPet();
+```
+
+## Equip & Unequip morph.
+```
+  /**
+   * Equip morph.
+   * @param type The MorphType.
+   */
+   playerManager.equipMorph(type);
+
+   /**
+    * Unequip morph.
+    */
+    playerManager.unequipMorph();
+```
+
+## Equip & Unequip banner.
+```
+  /**
+   * Equip banner.
+   * @param type The BannerType.
+   */
+   playerManager.equipBanner(type);
+
+   /**
+    * Unequip banner.
+    */
+    playerManager.unequipBanner();
+```
+
+## Equip & Unequip emote.
+```
+  /**
+   * Equip emote.
+   * @param type The EmoteType.
+   */
+   playerManager.equipEmote(type);
+
+   /**
+    * Unequip emote.
+    */
+    playerManager.unequipEmote();
+```
+
+## Equip & Unequip cloak.
+```
+  /**
+   * Equip cloak.
+   * @param type The CloakType.
+   */
+   playerManager.equipCloak(type);
+
+   /**
+    * Unequip cloak.
+    */
+    playerManager.unequipCloak();
+```
+
+
+
