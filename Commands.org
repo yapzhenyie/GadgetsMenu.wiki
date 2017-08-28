@@ -36,3 +36,6 @@
 |/gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false]|gadgetsmenu.mysteryboxes.give|Give mystery boxes to a player.|Yes|
 |/gmysteryboxes giveall <amount> [quality] [ex=7h/d/m/false]|gadgetsmenu.mysteryboxes.giveall|Give all online players mystery boxes.|Yes|
 |/gmysteryboxes mode|gadgetsmenu.mysteryboxes.mode|Shows the commands to manipulate Mystery Vault.|No|
+
+
+Go to the [top](#gadgetsmenu-commands) of the page
