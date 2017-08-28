@@ -12,12 +12,12 @@ public static void getPlayerManager(Player player) {
 ```
 
 # General player settings.
-## Get player's Mystery Dust.
+## Get player's Mystery Dust
 ```
 playerManager.getMysteryDust();
 ```
 
-## Add player's Mystery Dust.
+## Add player's Mystery Dust
 ```
  /**
   * Add the amount of Mystery Dust.
@@ -25,7 +25,7 @@ playerManager.getMysteryDust();
   playerManager.addMysteryDust(amount);
 ```
 
-## Set player's Mystery Dust.
+## Set player's Mystery Dust
 ```
  /**
   * Add the amount of Mystery Dust.
@@ -33,7 +33,7 @@ playerManager.getMysteryDust();
   playerManager.setMysteryDust(amount);
 ```
 
-## Remove player's Mystery Dust.
+## Remove player's Mystery Dust
 ```
  /**
   * Add the amount of Mystery Dust.
@@ -41,17 +41,17 @@ playerManager.getMysteryDust();
   playerManager.removeMysteryDust(amount);
 ```
 
-## Get player's Mystery Boxes.
+## Get player's Mystery Boxes
 ```
 playerManager.getMysteryBoxes();
 ```
 
-## Get player's mystery gifts.
+## Get player's mystery gifts
 ```
 playerManager.getGiftPacks();
 ```
 
-## Give player's mystery gifts.
+## Give player's mystery gifts
 ```
  /**
   * Give player's mystery gifts.
@@ -59,34 +59,34 @@ playerManager.getGiftPacks();
   */
   playerManager.addGiftPacks(amount);
 ```
-## Give player's menu selector.
+## Give player's menu selector
 ```
 playerManager.giveMenuSelector();
 ```
 
-# Open Specific menu.
+# Open Specific menu
 
-## Open the main menu.
+## Open the main menu
 ```
 playerManager.goBackToMainMenu();
 ```
 
-## Open the hats menu.
+## Open the hats menu
 ```
 playerManager.openHatsMenu(page);
 ```
 
-## Open the particles menu.
+## Open the particles menu
 ```
 playerManager.openParticlesMenu(page);
 ```
 
-## Open the suits menu.
+## Open the suits menu
 ```
 playerManager.openSuitsMenu();
 ```
 
-## Open the specific suit equipment menu.
+## Open the specific suit equipment menu
 ```
  /**
   * @param type The SuitType.
@@ -94,12 +94,12 @@ playerManager.openSuitsMenu();
   playerManager.openSuitEquipmentMenu(type);
 ```
 
-## Open the category gadgets menu.
+## Open the category gadgets menu
 ```
 playerManager.openCategoryGadgetsMenu();
 ```
 
-## Open the specific gadget type menu.
+## Open the specific gadget type menu
 ```
  /**
   * @param type The GadgetCategoryType.
@@ -108,12 +108,12 @@ playerManager.openCategoryGadgetsMenu();
   playerManager.openGadgetTypesMenu(type, page);
 ```
 
-## Open the category pets menu.
+## Open the category pets menu
 ```
 playerManager.openCategoryPetsMenu();
 ```
 
-## Open the specific pet type menu.
+## Open the specific pet type menu
 ```
  /**
   * @param type The PetCategoryType.
@@ -122,29 +122,29 @@ playerManager.openCategoryPetsMenu();
   playerManager.openPetTypesMenu(type, page);
 ```
 
-## Open the morphs menu.
+## Open the morphs menu
 ```
 playerManager.openMorphsMenu();
 ```
 
-## Open the banners menu.
+## Open the banners menu
 ```
 playerManager.openBannersMenu(page);
 ```
 
-## Open the emotes menu.
+## Open the emotes menu
 ```
 playerManager.openMorphsMenu(page);
 ```
 
-## Open the cloaks menu.
+## Open the cloaks menu
 ```
 playerManager.openCloaksMenu();
 ```
 
-# Equip & Unequip cosmetic.
+# Equip & Unequip cosmetic
 
-## Equip & Unequip hat.
+## Equip & Unequip hat
 ```
   /**
    * Equip hat.
@@ -158,7 +158,7 @@ playerManager.openCloaksMenu();
     playerManager.unequipHat();
 ```
 
-## Equip & Unequip particle.
+## Equip & Unequip particle
 ```
   /**
    * Equip particle.
@@ -172,7 +172,7 @@ playerManager.openCloaksMenu();
     playerManager.unequipParticle();
 ```
 
-## Equip & Unequip suit.
+## Equip & Unequip suit
 ```
   /**
    * Equip suit.
@@ -186,7 +186,7 @@ playerManager.openCloaksMenu();
     playerManager.unequipSuit();
 ```
 
-## Equip & Unequip gadget.
+## Equip & Unequip gadget
 ```
   /**
    * Equip gadget.
@@ -200,7 +200,7 @@ playerManager.openCloaksMenu();
     playerManager.unequipGadget();
 ```
 
-## Equip & Unequip pet.
+## Equip & Unequip pet
 ```
   /**
    * Equip pet.
@@ -214,7 +214,7 @@ playerManager.openCloaksMenu();
     playerManager.unequipPet();
 ```
 
-## Equip & Unequip morph.
+## Equip & Unequip morph
 ```
   /**
    * Equip morph.
@@ -228,7 +228,7 @@ playerManager.openCloaksMenu();
     playerManager.unequipMorph();
 ```
 
-## Equip & Unequip banner.
+## Equip & Unequip banner
 ```
   /**
    * Equip banner.
@@ -242,7 +242,7 @@ playerManager.openCloaksMenu();
     playerManager.unequipBanner();
 ```
 
-## Equip & Unequip emote.
+## Equip & Unequip emote
 ```
   /**
    * Equip emote.
@@ -256,7 +256,7 @@ playerManager.openCloaksMenu();
     playerManager.unequipEmote();
 ```
 
-## Equip & Unequip cloak.
+## Equip & Unequip cloak
 ```
   /**
    * Equip cloak.
