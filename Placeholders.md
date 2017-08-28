@@ -146,3 +146,5 @@ The percentages of emotes that player has unlocked.
 %gadgetsmenu_unlocked_cloaks_percentages%
 The percentages of cloaks that player has unlocked.
 ```
+
+Go to the [top](#gadgetsmenu-placeholders) of the page
