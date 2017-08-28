@@ -1,7 +1,7 @@
 # GadgetsMenu Configuration
 
 Here you can find the default config of GadgetsMenu.
-- [Sample Config](#gadgets-menu-sample-config)
+- [Sample Config](#gadgetsmenu-sample-config)
 - [Cosmetic settings](#how-to-edit-cosmetic-settings-categories-folder)
 - [Colored item names](#how-can-i-use-colored-item-names)
 - [Sounds](#sounds)
