@@ -1,7 +1,12 @@
+# GadgetsMenu API
 
-- [General Player Settings](#general-player-settings)
-- [Open Specific Menu](#open-specific-menu)
-- [Equip & Unequip Cosmetic](#equip--unequip-cosmetic)
+Here is the official api that you can use. Please do not use the method that didn't show here, because it may cause some unstable issue and may crash the plugin.
+
+- [General Player Settings](#general-player-settings-top)
+- [Open Specific Menu](#open-specific-menu-top)
+- [Equip & Unequip Cosmetic](#equip--unequip-cosmetic-top)
+
+
 
 # This is the first thing you need to add.
 ```
@@ -11,7 +16,14 @@ public static void getPlayerManager(Player player) {
 
 ```
 
-# General player settings.
+
+
+----
+
+
+
+# General player settings.  ([top](#gadgetsmenu-api))
+
 ## Get player's Mystery Dust
 ```
 playerManager.getMysteryDust();
@@ -64,7 +76,10 @@ playerManager.getGiftPacks();
 playerManager.giveMenuSelector();
 ```
 
-# Open Specific menu
+
+
+
+# Open Specific menu  ([top](#gadgetsmenu-api))
 
 ## Open the main menu
 ```
@@ -142,7 +157,10 @@ playerManager.openMorphsMenu(page);
 playerManager.openCloaksMenu();
 ```
 
-# Equip & Unequip cosmetic
+
+
+
+# Equip & Unequip cosmetic  ([top](#gadgetsmenu-api))
 
 ## Equip & Unequip hat
 ```
@@ -270,5 +288,6 @@ playerManager.openCloaksMenu();
     playerManager.unequipCloak();
 ```
 
+Go to the [top](#gadgetsmenu-api) of the page.
 
 
