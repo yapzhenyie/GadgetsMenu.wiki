@@ -1,5 +1,7 @@
 
-- [General](#general-player-settings)
+- [General Player Settings](#general-player-settings)
+- [Open Specific Menu](#open-specific-menu)
+- [Equip & Unequip Cosmetic](#equip--unequip-cosmetic)
 
 # This is the first thing you need to add.
 ```
