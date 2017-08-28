@@ -1,5 +1,5 @@
 
-- [General](#General-player-settings.)
+- [General](#General-player-settings-)
 
 # This is the first thing you need to add.
 ```
