@@ -5,6 +5,8 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 - [GadgetsMenu](#gadgetsmenu-gadgetsmenu-top)
 - [Cosmetics](#cosmetics-gadgetsmenucosmetics-top)
 - [Commands](#commands-gadgetsmenucommands-top)
+- [Bypass Region](#bypass-region-gadgetsmenubypassregion-top)
+- [Mystery Boxes](#mystery-boxesbgadgetsmenumysteryboxesopen-top)
 - [Hats](#hats-gadgetsmenuhats-top)
 - [Particles](#particles-gadgetsmenuparticles-top)
 - [Suits](#suits-gadgetsmenusuits-top)
@@ -21,6 +23,8 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 ```
  gadgetsmenu.cosmetics.*
  gadgetsmenu.commands.*
+ gadgetsmenu.menuselector
+ gadgetsmenu.cooldown.bypass
 ```
 
 ### Cosmetics (gadgetsmenu.cosmetics.*) ([top](#permissions))
@@ -45,17 +49,38 @@ You can also check permission in-game by using command /gmenu permissions <cosme
  gadgetsmenu.commands.help
  gadgetsmenu.commands.namepet
  gadgetsmenu.commands.permission
- gadgetsmenu.commands.reload
  gadgetsmenu.commands.reset
  gadgetsmenu.mysterydust.add
  gadgetsmenu.mysterydust.check
  gadgetsmenu.mysterydust.pay
  gadgetsmenu.mysterydust.remove
  gadgetsmenu.mysterydust.set
- gadgetsmenu.mysterybox.give
- gadgetsmenu.mysterybox.giveall
- gadgetsmenu.mysterybox.mode
- gadgetsmenu.cooldown.bypass
+ gadgetsmenu.mysteryboxes.gift
+ gadgetsmenu.mysteryboxes.give
+ gadgetsmenu.mysteryboxes.giveall
+ gadgetsmenu.mysteryboxes.mode
+```
+### Bypass Region (gadgetsmenu.bypassregion.*) ([top](#permissions))
+Allows a player to use specified cosmetic in region which is disabled that cosmetic.
+```
+ gadgetsmenu.bypassregion.hat
+ gadgetsmenu.bypassregion.particle
+ gadgetsmenu.bypassregion.suit
+ gadgetsmenu.bypassregion.gadget
+ gadgetsmenu.bypassregion.pet
+ gadgetsmenu.bypassregion.morph
+ gadgetsmenu.bypassregion.banner
+ gadgetsmenu.bypassregion.emote
+ gadgetsmenu.bypassregion.cloak
+```
+### Mystery Boxes (gadgetsmenu.mysteryboxes.open.*) ([top](#permissions))
+Allows a player to open specified mystery boxes.
+```
+ gadgetsmenu.mysteryboxes.open.1
+ gadgetsmenu.mysteryboxes.open.2
+ gadgetsmenu.mysteryboxes.open.3
+ gadgetsmenu.mysteryboxes.open.4
+ gadgetsmenu.mysteryboxes.open.5
 ```
 
 ### Hats (gadgetsmenu.hats.*) ([top](#permissions))
