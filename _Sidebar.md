@@ -2,7 +2,7 @@
 ### [Changelog](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Changelog)
 ### [Installation (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ***
-### [Commands (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [Commands](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands)
 ### [Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)
 ### [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config)
 ***
