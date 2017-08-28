@@ -364,7 +364,7 @@ Movement
 
 Musical
  gadgetsmenu.gadgets.jukebox
- gadgetsmenu.gadgets.broadcastradio
+ gadgetsmenu.gadgets.radio
  gadgetsmenu.gadgets.discoball
 
 Projectile
@@ -593,3 +593,5 @@ Visual
  gadgetsmenu.cloaks.shaman
  gadgetsmenu.cloaks.firerings
 ```
+
+Go to the [top](#permissions) of the page
