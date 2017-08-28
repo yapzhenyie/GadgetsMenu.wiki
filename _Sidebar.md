@@ -15,7 +15,7 @@
 ### [Custom Morph (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [Custom Banner (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ***
-### [API (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+### [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API)
 ### [PlaceHolders (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 ### [Sounds](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds)
 ### [Potions (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
