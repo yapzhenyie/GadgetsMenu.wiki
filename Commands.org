@@ -29,7 +29,7 @@
 |/mysterydust set <player> <amount>|gadgetsmenu.mysterydust.set|Sets a player's mystery dust.|Yes|
 
 
-** Mystery Boxes Commands.
+** Mystery Boxes Commands
 |Command|Permission|Description|Usable in Console?| 
 |-+-+-|
 |/gmysteryboxes gift <player> <pack>|gadgetsmenu.mysteryboxes.gift|Give mystery gifts to a player.|Yes|
