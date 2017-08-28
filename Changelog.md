@@ -1,4 +1,28 @@
-## GadgetsMenu
+# GadgetsMenu Changelog
+  - 3.7.11
+  - 3.7.10
+  - 3.7.9
+  - 3.7.8
+  - 3.7.7
+  - 3.7.6
+  - 3.7.5
+  - 3.7.4
+  - 3.7.3
+  - 3.7.2
+  - 3.7.1
+  - 3.7.0
+  - 3.6.17
+  - 3.6.16
+  - 3.6.15
+  - 3.6.14
+  - 3.6.13
+  - 3.6.12
+  - 3.6.11
+  - 3.6.10
+  - 3.6.9
+  - 3.6.8
+  - 3.6.7
+  - 3.6.6
   - 3.6.5
     - Added Spain hat.
     - Remove banner patterns of the BannerMeta.
@@ -93,8 +117,10 @@
     - Fixed Cowboy Gadget Circular entity riding.
   - 3.5.11
     - Fixed Paintball Gun Gadget and Paint Trail Gadget.
-  - 3.5.10
+  - 3.5.10 [top](#gadgetsmenu-changelog)
     - Fixed block gadget will no longer change the lit redstone lamp.
     - Fixed duplicated give player items.
     - Fixed emotes bug.
     - Fixed Gadget would not remove when player leave the server/server reload.
+
+Go to the [top](#gadgetsmenu-changelog) of the page
