@@ -1,6 +1,6 @@
 # GadgetsMenu API
 
-Here is the official api that you can use. Please do not use the method that didn't show here, because it may cause some unstable issue and may crash the plugin.
+Here is the official API that you can use. Please do not use the method that didn't list here, because it may cause some unstable issue and may crash the plugin.
 
 - [General Player Settings](#general-player-settings-top)
 - [Open Specific Menu](#open-specific-menu-top)
