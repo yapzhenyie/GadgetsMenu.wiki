@@ -1,39 +1,123 @@
 # GadgetsMenu Changelog
-  - 3.7.11
-  - 3.7.10
-  - 3.7.9
-  - 3.7.8
-  - 3.7.7
-  - 3.7.6
-  - 3.7.5
-  - 3.7.4
-  - 3.7.3
-  - 3.7.2
-  - 3.7.1
-  - 3.7.0
-  - 3.6.17
-  - 3.6.16
-  - 3.6.15
-  - 3.6.14
-  - 3.6.13
-  - 3.6.12
-  - 3.6.11
-  - 3.6.10
-  - 3.6.9
-  - 3.6.8
-  - 3.6.7
-  - 3.6.6
-  - 3.6.5
+  - 4.0.0  ([top](#gadgetsmenu-changelog))
+    - 
+  - 3.7.11 ([top](#gadgetsmenu-changelog))
+    - Fixed bug (ISSUES-242, ISSUES-243) - Failed to check update while using spigot 1.12.1.
+  - 3.7.10 ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-218 - JsonSyntaxException while using actionbar for gadget cooldown on 1.8.8 spigot.
+    - Fixed bug ISSUES-218 - Occur errors when player left-click with an empty item while using mobgun gadget to change mob.
+  - 3.7.9 ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-190 - Occur errors when player first join to the server.
+    - Fixed bug ISSUES-208 - Cooldown bar count wrongly.
+    - Fixed bug ISSUES-209 - Gadget Items able to use number key to modify.
+  - 3.7.8 ([top](#gadgetsmenu-changelog))
+    - Fixed bug (Reported by FunnyCraft_) - Tetherball gadget not working on minecraft 1.12.
+    - Fixed bug ISSUES-206 - Gadgets can not be found in mystery boxes.
+    - Fixed bug ISSUES-207 - Suits able to purchase even if disabled.
+  - 3.7.7 ([top](#gadgetsmenu-changelog))
+    - Fixed bug (Reported by FunnyCraft_) - CooldownBar not working on minecraft 1.12.
+  - 3.7.6 ([top](#gadgetsmenu-changelog))
+    - Added 1.12 support.
+  - 3.7.5 ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-P1000 - Should fix pet spawn duplicate.
+    - Fixed bug ISSUES-185 - java.lang.IllegalStateException issue.
+  - 3.7.4 ([top](#gadgetsmenu-changelog))
+    - Fixed bug - SQL syntax error.
+  - 3.7.3 ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-135 - when pet's name contains " ' ".
+    - Fixed bug ISSUES-158 - mystery dust sync error while using database.
+  - 3.7.2 ([top](#gadgetsmenu-changelog))
+    - "Date Modified" in GadgetsMenu Information written wrong.
+    - Fixed bug ISSUES-153 - NullPointerException when player leave game.
+  - 3.7.1 ([top](#gadgetsmenu-changelog))
+    - Remove Jukebox Gadget on 1.8 server for some unfixable bug.
+    - Remove Tetherball Gadget on 1.8 server for some unfixable bug.
+    - Fixed bug ISSUES-122 - CryoTube Gadget will change the default block on ground.
+    - Fixed bug ISSUES-130 - When player craft item using 2 x 2 crafting grid.
+    - Fixed bug ISSUES-136 - GUI will break when disabled all gadgets in 1 category.
+    - Fixed bug ISSUES-136 - Paintball Gun Gadget blacklist and radius doesn't working.
+    - Fixed bug ISSUES-146 - Mobgun Gadget error when spawning horse.
+    - Fixed bug ISSUES-147 - Spawning pets will get NoSuchMethodError on 1.8 server.
+  - 3.7.0 ([top](#gadgetsmenu-changelog))
+    - Added 9 new gadgets.
+    - Added 8 new suits.
+    - Added CoinsAPI support for mystery dust.
+    - Added an option to disable morph ability.
+    - Renamed mystery box command. (/gmysteryboxes)
+    - Mystery Boxes can now be crafted with Mystery Dust.
+    - Guardian morph can now shoot lasers.
+    - Able to sneak to deactivate When Pigs Fly gadget.
+    - Able to change Disco Ball gadget song duration time.
+    - Recoded Morph Watcher.
+    - Recoded Gadgets and grouped it well.
+    - Fixed main menu inventory will break when enabled cosmetics less than 5.
+    - Fixed item lore show errors.
+    - Fixed Happy Villager Particles permission named wrong.
+    - Fixed material format. New material format ('1' or '1:0')
+    - Fixed Bat Launcher doesn't working when Affect-Player set to false.
+    - Fixed player able to use anvil to rename gadgets or selector items.
+    - Removed MCStats metrics and added bStats metrics. (https://bstats.org/plugin/bukkit/GadgetsMenu)
+    - You can add your own song track.
+    - Updated gadgets file. Old gadgets file will be rename to 'oldgadgets.yml'.
+  - 3.6.17 ([top](#gadgetsmenu-changelog))
+    - Fixed mermaid suit will get errors if Lib's Disguise didn't installed.
+    - Fixed melons unable to pick up.
+    - Fixed minor bugs.
+  - 3.6.16 ([top](#gadgetsmenu-changelog))
+    - Fixed pet spawn duplicate.
+  - 3.6.15 ([top](#gadgetsmenu-changelog))
+    - Added Ninja suits (Click to throw a Ninja Shuriken)
+    - Added Mermaid suits (Transform into a beautiful Squid when under water)
+    - Added Baker suits (Click to deliver baked goods around the lobby)
+    - Added Sleepy emote.
+    - Fixed 1.11 skeleton pets and Horse pets not working.
+    - Fixed lag issues.
+    - Fixed mystery vault unable to click "Next Page".
+  - 3.6.14 ([top](#gadgetsmenu-changelog))
+    - Added an option will execute commands when player click "go back" arrow.
+    - Disable player to use shortcut key to move item.
+    - Bug fixes.
+  - 3.6.13 ([top](#gadgetsmenu-changelog))
+     - Fixed data will load duplicate when player join the server.
+    - Fixed 1.8 Cowboy not working.
+  - 3.6.12 ([top](#gadgetsmenu-changelog))
+    - Fixed Sheep morph and Witch morph not working on 1.8 server.
+  - 3.6.11 ([top](#gadgetsmenu-changelog))
+    - Added 1.8 Morphs support.
+  - 3.6.10 ([top](#gadgetsmenu-changelog))
+    - Bug Fixes
+  - 3.6.9 ([top](#gadgetsmenu-changelog))
+    - Fixed lag issue.
+    - Fixed player can rename pet without required any permission.
+  - 3.6.8 ([top](#gadgetsmenu-changelog))
+    - Change package name. (If you using GadgetsMenu API, you must update package name.)
+    - Bug fixes.
+  - 3.6.7 ([top](#gadgetsmenu-changelog))
+    - Added new placeholders.
+    - Added option to give player mystery box reward every single hours by default, that depends you setted how many hours.
+    - Fixed helmet will be replace when activate emote.
+    - Fixed MySQL.
+    - Fixed v1_8_R1 JsonWriter.
+  - 3.6.6 ([top](#gadgetsmenu-changelog))
+    - Added 2 gadgets (Kawarimi No Jutsu Gadget, When Pigs Fly Gadget)
+    - Added command /gmenu equip <cosmetic> <type> <player>
+    - PaintBall Gun gadget will now fill 20% of radius.
+    - Corrected spelling mistakes.
+    - Fixed selector "Able to move" doesn't worked.
+    - Fixed holograms.
+    - Fixed minor bugs.
+    - Fixed MySQL error.
+  - 3.6.5 ([top](#gadgetsmenu-changelog))
     - Added Spain hat.
     - Remove banner patterns of the BannerMeta.
     - Fixed holograms.
     - Fixed reload command not working.
-  - 3.6.4
+  - 3.6.4 ([top](#gadgetsmenu-changelog))
     - Fixed Speedster suit Cloud particle will not remove when player leave the server.
     - Fixed failed to get player data.
     - Fixed MySQL error.
     - Fixed Disco Ball Gadget play songs error in 1.8 server.
-  - 3.6.3
+  - 3.6.3 ([top](#gadgetsmenu-changelog))
     - Added command '/mysterybox mode info <vaultName>'.
     - Added command '/mysterybox mode list'.
     - Added command '/mysterybox mode near <radius>'.
@@ -43,10 +127,10 @@
     - Removed message "How to setup GadgetsMenu? Click-Here".
     - Fixed PlaceholderAPI error.
     - Fixed morph ability bug.
-  - 3.6.2
+  - 3.6.2 ([top](#gadgetsmenu-changelog))
     - Fixed Parachute Gadget.
     - Fixed GUI bug.
-  - 3.6.1
+  - 3.6.1 ([top](#gadgetsmenu-changelog))
     - Added broadcast option when player open mystery box and player found loot.
     - Able to change Mystery Boxes name, material.
     - Able to change Mystery Vault GUI name.
@@ -54,7 +138,7 @@
     - Fixed holograms errors when the world is not exist.
     - Fixed open Mystery Vault error.
     - Fixed command /gmenu reload.
-  - 3.6.0
+  - 3.6.0 ([top](#gadgetsmenu-changelog))
     - Added Vault and PlayerPoints support.
     - Added Suits and Cloaks.
     - Added an option to disable bat launcher will affect the player.
@@ -96,28 +180,28 @@
     - Fixed Miner hat texture same as white wizard hat.
     - Fixed Cowboy Gadget not working when using 1.9 spigot and above.
     - Fixed Explosive Bow Gadget able to pick up arrow.
-  - 3.5.19
+  - 3.5.19 ([top](#gadgetsmenu-changelog))
     - Fixed MySQL problem.
-  - 3.5.18
+  - 3.5.18 ([top](#gadgetsmenu-changelog))
     - Fixed 1.11 glow item not working.
     - Fixed 1.11 Spawn Egg not working.
-  - 3.5.17
+  - 3.5.17 ([top](#gadgetsmenu-changelog))
     - Fixed 1.11 sounds.
-  - 3.5.16
+  - 3.5.16 ([top](#gadgetsmenu-changelog))
     - Added 1.11 support.
-  - 3.5.15
+  - 3.5.15 ([top](#gadgetsmenu-changelog))
     - Fixed listeners when it's not the same world.
-  - 3.5.14
+  - 3.5.14 ([top](#gadgetsmenu-changelog))
     - Fixed melon(Melon Launcher Gadget) able to pick up.
     - Fixed database cannot be enable.
-  - 3.5.13
+  - 3.5.13 ([top](#gadgetsmenu-changelog))
     - Fixed 1.8 Pet.
     - Fixed player cannot tame horse and wear item on horse.
-  - 3.5.12
+  - 3.5.12 ([top](#gadgetsmenu-changelog))
     - Fixed Cowboy Gadget Circular entity riding.
-  - 3.5.11
+  - 3.5.11 ([top](#gadgetsmenu-changelog))
     - Fixed Paintball Gun Gadget and Paint Trail Gadget.
-  - 3.5.10 [top](#gadgetsmenu-changelog)
+  - 3.5.10 ([top](#gadgetsmenu-changelog))
     - Fixed block gadget will no longer change the lit redstone lamp.
     - Fixed duplicated give player items.
     - Fixed emotes bug.
