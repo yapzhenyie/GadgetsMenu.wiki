@@ -1,21 +1,10 @@
-## GadgetsMenu Configuration
+# GadgetsMenu Configuration
 
-Here you can find the default config of GadgetsMenu. Note the version at the bottom of the config, we will try to update this page with newer configs as the come out.
-- [Versions](#make-sure-you-have-the-latest-version)
+Here you can find the default config of GadgetsMenu.
 - [Sample Config](#gadgets-menu-sample-config)
-- [Cosmetics settings](#how-to-edit-cosmetic-settings-categories-folder)
+- [Cosmetic settings](#how-to-edit-cosmetic-settings-categories-folder)
 - [Colored item names](#how-can-i-use-colored-item-names)
 - [Sounds](#sounds)
-
-
-### Make sure you have the latest version.
-You can check the plugin version by using the command /gmenu about.
-A message will pop up, with multiple content, but only one thing is important for you:
-
-Plugin Version: 4.0.0 (Up to date).
-When an older version is installed it will say (Out of date).
-
-Or check if an update is found with /gmenu checkupdate.
 
 
 ----
