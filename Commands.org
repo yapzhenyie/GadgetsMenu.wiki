@@ -15,12 +15,22 @@ Main Commands
 |/gmenu main|none|Bring up Main Menu.|No|
 |/gmenu menu <cosmetic> [page]| none|Bring up specified menu.|No|
 |/gmenu namepet <name>|gadgetsmenu.commands.namepet|Name your pet.|No|
-|/gmenu permission <cosmetic {{{test}}} commands> [page]|gadgetsmenu.commands.permission|Gives a list of all permissions.|Yes|
-|/gmenu reset <all/cosmetic> <all/player>|gadgetsmenu.commands.reset|Reset active cosmetic.|Yes|
+|/gmenu permission <cosmetic, commands> [page]|gadgetsmenu.commands.permission|Gives a list of all permissions.|Yes|
+|/gmenu reset <all, cosmetic> <all, player>|gadgetsmenu.commands.reset|Reset active cosmetic.|Yes|
 Mystery Dust Commands
 |Command|Permission|Description|Usable in Console?| 
 |-+-+-|
+|/mysterydust add <player> <amount>|gadgetsmenu.mysterydust.add|Add mystery dust to a player.|Yes|
+|/mysterydust check <player>|gadgetsmenu.mysterydust.check|Check current mystery dust of a player.|Yes|
+|/mysterydust pay <player> <amount>|gadgetsmenu.mysterydust.pay|Transfer mystery dust to a player.|No|
+|/mysterydust remove <player> <amount>|gadgetsmenu.mysterydust.remove|Remove mystery dust from a player.|Yes|
+|/mysterydust set <player> <amount>|gadgetsmenu.mysterydust.set|Sets a player's mystery dust.|Yes|
+
 
 Mystery Boxes Commands.
 |Command|Permission|Description|Usable in Console?| 
 |-+-+-|
+|/gmysteryboxes gift <player> <pack>|gadgetsmenu.mysteryboxes.gift|Give mystery gifts to a player.|Yes|
+|/gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false]|gadgetsmenu.mysteryboxes.give|Give mystery boxes to a player.|Yes|
+|/gmysteryboxes giveall <amount> [quality] [ex=7h/d/m/false]|gadgetsmenu.mysteryboxes.giveall|Give all online players mystery boxes.|Yes|
+|/gmysteryboxes mode|gadgetsmenu.mysteryboxes.mode|Shows the commands to manipulate Mystery Vault.|No|
