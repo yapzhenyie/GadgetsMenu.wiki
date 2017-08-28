@@ -25,49 +25,14 @@ Or check if an update is found with /gmenu checkupdate.
 
 ### GadgetsMenu Sample Config
 ```
-GadgetsMenu:
-  # This is the text displayed in front of the messages after you type an command.
-  Prefix: '&3GadgetsMenu &6» '
-
-  # This is where you can change the titles of every GUI menu.
-  GUI:
-    MainMenu: GadgetsMenu
-    Hats: Hats
-    Particles: Particles
-    Suits: Suits
-    Gadgets: Gadgets
-    Pets: Pets
-    Morphs: Morphs
-    Banners: Banners
-    Emotes: Emotes
-    Cloaks: Cloaks
-
-  # All global settings are here.
-  Settings:
-
-    # Change in which slot the Gadget, Emote or Morph skills item should be placed. (0 - 8)
-    Gadget-Slot: 5
-
-    # Max amount of characters used for a pet's name.
-    Max-Name-Pet-Length: 30
-
-    # Display this name when you wear a hat.
-    Hat Name: '&eHat'
-    
-    # The default name of the pet.
-    Default Pet Name: '&b{PLAYER} Pet'
-
-    # Display this name when you wear a banner.
-    Banner Name: '&eBanner'
-
-    # Display this name when you activate emote.
-    Emote Name: '&eEmote'
-
-# Set your settings for player-data storage.
+# This option allows you to set where
+# player's data do you want to save.
+# 
+# Storages: 'file' or 'mysql'.
+# 
+# If you enable mysql, you need to setup MySQL infos.
 Player-Data:
-  
-  # Set to true to enable MySQL database.
-  Database: false
+  Storage: file
   MySQL:
     hostname: localhost
     username: root
@@ -75,19 +40,14 @@ Player-Data:
     port: '3306'
     password: password
 
-# Settings for the purchase system.
-# Player can use Mystery Dust to purchase cosmetic items.
-Purchase System:
-  
-  # Set to true to enable player purchase item.
+Cosmetic-Item-Purchase:
+  # Set to true allows player to purchase cosmetic items.
   Enabled: true
-
-  # The storage that save Mystery Dust.
-  # Storages: file/mysql/vault/playerpoints
-  Storage: file
-
-  # Which cosmetics that player able to purchase?
-  Enabled Cosmetics:
+  # Set the storage where do you want to save mystery dust.
+  # Available storages: 'file', 'mysql', 'coinsapi', 'playerpoints', 'vault'.
+  Mystery-Dust-Storage: file
+  # Set to true will allows player to purchase specified cosmetic.
+  Enabled-Cosmetics:
     Hats: true
     Particles: true
     Suits: true
@@ -97,208 +57,50 @@ Purchase System:
     Banners: true
     Emotes: true
     Cloaks: true
+  # This is the command when player purchase cosmetic items.
+  # This command is depends on your permission plugin.
+  Execute-Command: pex user {PLAYER} add {PERMISSION}
 
-  # What command should be used to give the player 
-  # permissions for the cosmetic after the 
-  # item is crafted with mystery dust?
-  Run-Command: pex user {PLAYER} add {PERMISSION}
+# General settings.
+Settings:
+  # The default pet's name.
+  Default-Pet-Name: '&b{PLAYER}''s pet'
+  # The mystery dust amount of the player who join the server first time.
+  Starting-Mystery-Dust: 0
+  # The maximum characters that player can set the pet name.
+  Max-Pet-Name-Characters: 20
+  # The slot when player equip gadget, emote or morph.
+  Gadget-Slot: 5
 
-  #How many mystery dust should player get when first join?
-  Starter Mystery Dust: 0
-
-  # Set the lore for all cosmetics.
-  Lore:
-
-    # Lore if the player has enough mystery dust to 'craft' the cosmetic.
-    Enough Mystery Dust:
-    - ''
-    - '&eClick to craft for &b{MYSTERY_DUST} &eMystery Dust!'
-
-    # Lore if the player doesn't have 
-    # enough mystery dust to 'craft' the cosmetic.
-    Not Enough Mystery Dust:
-    - ''
-    - '&cClick to craft for &b{MYSTERY_DUST} &cMystery Dust!'
-    - '&cYou need &b{SURPLUS_MYSTERY_DUST} &cmore mystery dust!'
-    
-    # Lore if the item cannot be craft.
-    Item Unpurchasable:
-    - ''
-    - '&cCan''t craft with mystery dust.'
-
-# Menu Selector 
-Menu Item:
-
-  # Should an item been given which the player can 
-  # right-click to open the menu.
-  Give Item: true
-
-  # Should player able to take/move the menu selector?
-  Able to Move: false
-
-  # What should be the material of the menu selector?
-  # Default: nether star
-  Material: '399:0'
-
-  # In which slot should the item be on join. (0 - 8)
-  Slot: 4
-
-  # The name of the menu selector.
+# The menu selector settings.
+Menu-Item:
+  # The name of the selector.
   Name: '&aGadgetsMenu'
-
-  # The lore of the menu selector.
+  # The material of the selector.
+  Material: '399:0' 
+  # Slot: 0-8
+  Slot: 4
+  # Should give player menu selector when they join the server.
+  Give-On-Join: true
+  # Set to true allows player to move menu selector to another slot.
+  Able-To-Move: false
   Lore:
   - '&7Mystery Dust: &b{MYSTERY_DUST}'
   - ''
   - '&7Enjoy fun cosmetic features!'
   - '&7More stuff will be added over time,'
   - '&7make sure to check our update forums!'
-  - '&7Thanks You for supporting our server.'
-Mystery Box:
-  Enabled: true
-  Loots-Can-Be-Found:
-    Hats: true
-    Particles: true
-    Suits: true
-    Gadgets: true
-    Pets: true
-    Banners: true
-    Morphs: true
-    Emotes: true
-    Cloaks: true
-  Chance:
-    Common: 70
-    Rare: 15
-    Epic: 10
-    Legendary: 5
-  Get-Loot:
-    Common:
-      Play Sound:
-        Enabled: true
-        Sound: ENTITY_CHICKEN_EGG
-      Send-Message:
-        Enabled: true
-        Message:
-        - ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-        - '             &b&lMystery Box'
-        - ''
-        - '  &7You found loot!'
-        - '  &71x &a&lCommon {ITEM}'
-        - ''
-        - ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-    Rare:
-      Play Sound:
-        Enabled: true
-        Sound: ENTITY_VILLAGER_AMBIENT
-      Send-Message:
-        Enabled: true
-        Message:
-        - ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-        - '             &b&lMystery Box'
-        - ''
-        - '  &7You found loot!'
-        - '  &71x &9&lRare {ITEM}'
-        - ''
-        - ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-    Epic:
-      Play Sound:
-        Enabled: true
-        Sound: ENTITY_PLAYER_LEVELUP
-      Send-Message:
-        Enabled: true
-        Message:
-        - ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-        - '             &b&lMystery Box'
-        - ''
-        - '  &7You found loot!'
-        - '  &71x &5&lEpic {ITEM}'
-        - ''
-        - ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-    Legendary:
-      Play Sound:
-        Enabled: true
-        Sound: ENTITY_ENDERDRAGON_AMBIENT
-      Send-Message:
-        Enabled: true
-        Message:
-        - ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-        - '             &b&lMystery Box'
-        - ''
-        - '  &7You found loot!'
-        - '  &71x &6&lLegendary {ITEM}'
-        - ''
-        - ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-  Already-Have-This-Item:
-    Common:
-      Give-Mystery-Dust:
-        Enabled: true
-        Min: 1
-        Max: 3
-      Send-Message:
-        Enabled: true
-        Message:
-        - '&7You already had &aCommon {ITEM} &7so you'
-        - '&7received &a{MYSTERY_DUST} Mystery Dust &7instead.'
-    Rare:
-      Give-Mystery-Dust:
-        Enabled: true
-        Min: 4
-        Max: 8
-      Send-Message:
-        Enabled: true
-        Message:
-        - '&7You already had &9Rare {ITEM} &7so you'
-        - '&7received &a{MYSTERY_DUST} Mystery Dust &7instead.'
-    Epic:
-      Give-Mystery-Dust:
-        Enabled: true
-        Min: 9
-        Max: 25
-      Send-Message:
-        Enabled: true
-        Message:
-        - '&7You already had &5Epic {ITEM} &7so you'
-        - '&7received &a{MYSTERY_DUST} Mystery Dust &7instead.'
-    Legendary:
-      Give-Mystery-Dust:
-        Enabled: true
-        Min: 26
-        Max: 35
-      Send-Message:
-        Enabled: true
-        Message:
-        - '&7You already had &6Legendary {ITEM} &7so you'
-        - '&7received &a{MYSTERY_DUST} Mystery Dust &7instead.'
-  Hologram:
-    Show-Loot:
-      Common: '&aCommon {ITEM}'
-      Rare: '&9Rare {ITEM}'
-      Epic: '&5Epic {ITEM}'
-      Legendary: '&6Legendary {ITEM}'
-    Mystery-Vault:
-      Line 1: '&bMystery Vault'
-      Line 2: '&e&lRight Click'
-  Broadcast:
-    Opening-Mystery-Box:
-      Enabled: true
-      Message: '&b[Mystery Box] &7{PLAYER} &ris opening a Mystery Box!'
-    Found-Loot:
-      Enabled: true
-      Message:
-        Common: '&b[Mystery Box] {PLAYER} &bfound a &aCommon {ITEM}&b!'
-        Rare: '&b[Mystery Box] {PLAYER} &bfound a &9Rare {ITEM}&b!'
-        Epic: '&b[Mystery Box] {PLAYER} &bfound a &5Epic {ITEM}&b!'
-        Legendary: '&b[Mystery Box] {PLAYER} &bfound a &6Legendary {ITEM}&b!'
-  Run-Command: pex user {PLAYER} add {PERMISSION}
+  - '&7Thanks you for supporting our server.'
 
-# List of the worlds where cosmetics are enabled.
-Enabled Worlds:
+# List of the worlds where cosmetics are enabled!
+Enabled-Worlds:
 - world
 - world_nether
 - world_the_end
 
-# Which cosmetics should be disabled for use?
-Disabled Cosmetics:
+# List of the disabled cosmetics.
+# Set to true to disable it.
+Disabled-Cosmetics:
   Hats: false
   Particles: false
   Suits: false
@@ -309,59 +111,71 @@ Disabled Cosmetics:
   Emotes: false
   Cloaks: false
 
-# Close GUI menu when player select an item.
-Close GUI Menu After Select:
-  
-  # Should close GUI menu when player select an item
-  # and does not have permission?
-  No Permission: true
-
-  # Should close GUI menu when player select an item?
-  Select: true
-
-
 Permission:
-
-  # Should display the lore in all cosmetic items.
-  Show in Lore: true
-
-  # If player doesn't have permission.
-  No Permission:
-
-    # What the item should be, if the player doesn't have permission to use it?
-    Material: '351:8'
-
-    #Settings to play a sound.
-    Play Sound:
-
-      # Should a sound be played if the player clicks a cosmetic, for which it doesn't have the required permission?
+  # When player doesn't have the permission of that item.
+  No-Permission:
+    # Set to true will show the lore.
+    Show-In-Lore: false
+    # Should close GUI menu when player selected 
+    # a item which he doesn't have the permission.
+    Close-GUI-Menu-After-Select: true
+    Lore:
+    - ''
+    - '&7Status: &c&lLOCKED'
+    # Set to true, will play sound 
+    # when player select the item.
+    #
+    # Sounds: https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds
+    Play-Sound:
       Enabled: true
-
-      # What sound should be played?
       Sound: ENTITY_ENDERMEN_TELEPORT
-
-    # What lore should be display on the item, if the player doesn't have required permission?
-    Lore: ''
-  # If player has permission.
-  Has Permission:
-
-    #Settings to play a sound.
-    Play Sound:
-
-      # Should a sound be played if the player selects a cosmetic?
+    Show-Custom-Item:
       Enabled: true
-
-      # What sound should be played if the player clicks a cosmetic?
+      Material: '351:8'
+ # When player have the permission of that item.
+  Has-Permission:
+    # Set to true will show the lore.
+    Show-In-Lore: false
+    Close-GUI-Menu-After-Select: true
+    Lore:
+    - ''
+    - '&7Status: &a&lUNLOCKED'
+    # Set to true, will play sound 
+    # when player select the item.
+    #
+    # Sounds: https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds
+    Play-Sound:
+      Enabled: true
       Sound: ENTITY_EXPERIENCE_ORB_PICKUP
 
-    # What lore should be display on the item, if the player has required permission to equip that cosmetic?
-    Lore: ''
+# When player clicks 'Go Back' button will execute these commands.
+# If you enabled this option, it won't open the main menu of GadgetsMenu.
+# Variables: {PLAYER}
+Back-To-Main-Menu:
+  Execute-Commands:
+    Enabled: false
+    Commands:
+    - cc open menu.yml {PLAYER}
 
-# Should plugin check for updates automatically?
-Check Update: true
+# Set to true will fill the blank slots of inventories with the item you set.
+Fill-Empty-Slot-With-Item:
+  Enabled: false
+  Material: '160:15'
 
-# Config version, don't change this!
-Config Version: 9
+# List of commands that won't work when equip a cosmetic.
+# Type commands in lowercase without slashes.
+Disabled-Commands:
+- hat
+
+# Check for updates if you set to true.
+Check-Update: true
+
+# Set to true will automatic download 
+# the latest plugin when it's released.
+Auto-Update: true
+
+# Do not edit this.
+Config-Version: 1.0.0
 ```
 
 ### How to use Cosmetics yml files (Cosmetics folder)
