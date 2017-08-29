@@ -1,38 +1,83 @@
-## GadgetsMenu Wiki
+# GadgetsMenu Wiki
 Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 
 ***
-- [Features](#gadgetsmenu-features-top)
-- [Screenshots](#screenshots-top)
+<p> </p>
 
-##
+- [Features](#gadgetsmenu-features)
+- [Download](#download)
+- [Suggestions](#suggestions)
+- [Reporting Bugs](#reporting-bugs)
+- [Dependencies](#dependencies)
+- [Donate](#donate)
+- [Screenshots](#screenshots)
+----
 
-### GadgetsMenu Features ([top](#gadgetsmenu-wiki))
+<p> </p>
+
+## Features
 - 133 Hats
 - 20 Particles
-- 24 Gadgets
+- 35 Gadgets
 - 113 Pets
 - 14 Morphs (read [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs))
-- 12 Banners (to put on your head)
-- 6 Emotes (moving emotions on your head)
+- 12 Banners
+- 7 Emotes
 - 7 Cloaks
 - Mystery Boxes
-- Item on join
+- Give Item on join
 - Nameable pet
 - Purchase system
 - Customizable messages
-- Supported Vault & PlayerPoints
-- Easy configuration (read [config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config))
+- Supported Vault, PlayerPoints, CoinsAPI
+- Easy configuration (read [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config))
+- Supported Placeholders (Required [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders))
 - Update checker
 - Often updates
 - Basic API
 - MySQL database
-- Compatible with 1.8~1.11 Spigot
+- Compatible with 1.8~1.12 Spigot
 - FREE
-- More coming soon!
-- Do you think we're missing something? Suggest a new feature [here](https://github.com/OnlyNoobDied/GadgetsMenu/issues).
 
-### Screenshots ([top](#gadgetsmenu-wiki))
+## Download
+Check the latest updates [here](https://www.spigotmc.org/resources/gadgetsmenu-1-8-1-12.10885/history).
+
+## Suggestions
+Do you think we're missing something? Suggest a new feature [here](https://github.com/OnlyNoobDied/GadgetsMenu/issues).
+
+## Reporting Bugs
+ - Found a bug? Report it to us.
+ - Always give [error log](https://pastebin.com/) when reporting bug.
+
+## Dependencies
+
+To handle morph disguise.
+ - **[Lib's Disguise](https://www.spigotmc.org/resources/libs-disguises.81/)**
+ - **[iDisguise](https://www.spigotmc.org/resources/idisguise.5509/)**
+
+To handle Mystery Dust.
+ - **[Vault](https://www.spigotmc.org/resources/vault.41918/)**
+ - **[PlayerPoints](https://dev.bukkit.org/projects/playerpoints)**
+ - **[CoinsAPI](https://www.spigotmc.org/resources/coinsapi-1-8-1-9-1-10-1-11.35150/)**
+
+Placeholders - Shows information of GadgetsMenu.
+ - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
+
+WorldGuard - To block accessing specific cosmetic in region.
+ - **[WorldGuard](https://dev.bukkit.org/projects/worldguard)**
+
+## Donate
+If you like this plugin, please consider giving us a donation to help keep the project alive. </p>
+
+**[Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3FMZVYYZJ64JE)**
+
+or send money(Pay for goods or services) via paypal to this email: yapzhenyie2014@gmail.com
+
+
+
+
+
+## Screenshots
 Main Page:
 ![Main Page](http://i.imgur.com/oa8VjbC.jpg)
 
@@ -56,3 +101,5 @@ Banners:
 
 Emotes:
 ![Emotes](http://i.imgur.com/yIc7gMQ.jpg)
+
+Go to the [top](#gadgetsmenu-wiki) of the page
