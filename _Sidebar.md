@@ -7,7 +7,7 @@
 ### [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config)
 ***
 ### [Frequently Asked Questions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions)
-### [Cosmetic Item Purchase System](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Cosmetic-Item-Purchase-System)
+### [Cosmetic Item Purchase](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Cosmetic-Item-Purchase)
 ### [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 ***
 ### [Custom Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats)
