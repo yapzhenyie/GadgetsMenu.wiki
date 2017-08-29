@@ -17,7 +17,7 @@
 ***
 ### [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API)
 ### [PlaceHolders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)
+### [Particle Effects](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Particle-Effects)
 ### [Sounds](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds)
 ### [Potions (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
-### [Particle Effects](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Particle-Effects)
 
