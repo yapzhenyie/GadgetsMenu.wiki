@@ -101,7 +101,7 @@ playerManager.openParticlesMenu(page);
 playerManager.openSuitsMenu();
 ```
 
-## Open the specified suit equipment menu
+## Open the specific suit equipment menu
 ```
  /**
   * @param type The SuitType.
@@ -114,7 +114,7 @@ playerManager.openSuitsMenu();
 playerManager.openCategoryGadgetsMenu();
 ```
 
-## Open the specified gadget type menu
+## Open the specific gadget type menu
 ```
  /**
   * @param type The GadgetCategoryType.
@@ -128,7 +128,7 @@ playerManager.openCategoryGadgetsMenu();
 playerManager.openCategoryPetsMenu();
 ```
 
-## Open the specified pet type menu
+## Open the specific pet type menu
 ```
  /**
   * @param type The PetCategoryType.
