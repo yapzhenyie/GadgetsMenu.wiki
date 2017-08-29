@@ -10,10 +10,10 @@
 ### [Item Purchase](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Purchase-System)
 ### [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 ***
-### [Custom Hat](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hat)
-### [Custom Particle](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particle)
+### [Custom Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats)
+### [Custom Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles)
 ### [Custom Emote (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
-### [Custom Banner](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banner)
+### [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)
 ***
 ### [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API)
 ### [PlaceHolders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)
