@@ -3,14 +3,19 @@
 You are able to create your own hats in 'custom hats.yml' file. </p>
 Make sure you have read the whole page before creating your own hats.
 
+- [Example](#example)
+- [How to get a player's skin texture?](#how-to-get-a-players-skin-texture)
+
+----
+
 <p> </p>
 
-Example
+## Example
 ```
 # Please do not change this.
 Custom-Hats:
-  # The name will store in GadgetsMenu cache but not to use same name!
-  # This name for mystery boxes to finding the item.
+  # This name will store in GadgetsMenu cache and use for mystery boxes, 
+  # so do not use the same name!
   Steve:
 
     # The name of hat.
@@ -39,3 +44,16 @@ Custom-Hats:
     Lore: ''
 
 ```
+
+## How to get a player's skin texture?
+You can get a player's skin texture from this url.
+</p>
+
+ http://skins.minecraft.net/MinecraftSkins/USERNAME.png
+</p>
+Simply replacing "USERNAME" with the player's name.
+</p>
+
+Example with getting notch skin texture: http://skins.minecraft.net/MinecraftSkins/notch.png
+
+Go to the [top](#custom-hats) of the page
