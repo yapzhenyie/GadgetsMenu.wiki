@@ -4,7 +4,6 @@ These are the particle effects supported in GadgetsMenu.</p>
 
 - [1.8 Particle Effects](#18-particle-effects)
 - [1.9 Particle Effects](#19-particle-effects)
-- [1.10 Particle Effects](#110-particle-effects)
 - [1.11 Particle Effects](#111-particle-effects)
 
 ---
@@ -63,11 +62,6 @@ DAMAGE_INDICATOR
 DRAGON_BREATH
 END_ROD
 SWEEP_ATTACK
-```
-
-## 1.10 Particle Effects
-```
-FALLING_DUST
 ```
 
 ## 1.11 Particle Effects
