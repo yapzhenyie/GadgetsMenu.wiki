@@ -80,26 +80,41 @@ or send money(Pay for goods or services) via paypal to this email: yapzhenyie201
 ## Screenshots
 Main Page: </p>
 ![Main Page](http://i.imgur.com/oo5LcHb.png)
+<p> </p>
 
-Hats:
-![Hats](http://i.imgur.com/sGheoKd.jpg)
+Hats: </p>
+![Hats](http://i.imgur.com/cCj6BgG.png)
+<p> </p>
 
-Particles:
-![Particles](http://i.imgur.com/ZP8f85n.jpg)
+Particles: </p>
+![Particles](http://i.imgur.com/aEodTtA.png)
+<p> </p>
 
-Gadgets:
-![Gadgets](http://i.imgur.com/HMl9b3k.jpg)
+Suits: </p>
+![Suits](http://i.imgur.com/GMJ8LEK.png)
+<p> </p>
 
-Pets:
-![Pets](http://i.imgur.com/3HFAcN1.jpg)
+Gadgets: </p>
+![Gadgets](http://i.imgur.com/B3MOYUK.png)
+<p> </p>
 
-Morphs:
-![Morphs](http://i.imgur.com/t6mLxSj.jpg)
+Pets: </p>
+![Pets](http://i.imgur.com/lGi2YCY.png)
+<p> </p>
 
-Banners:
-![Banners](http://i.imgur.com/cEcxEL9.jpg)
+Morphs: </p>
+![Morphs](http://i.imgur.com/r5sM6YE.png)
+<p> </p>
 
-Emotes:
-![Emotes](http://i.imgur.com/yIc7gMQ.jpg)
+Banners: </p>
+![Banners](http://i.imgur.com/Pd8UvFI.png)
+<p> </p>
+
+Emotes: </p>
+![Emotes](http://i.imgur.com/rNqUyXV.png)
+<p> </p>
+
+Cloaks: </p>
+![Cloaks](http://i.imgur.com/9K8LwDf.png)
 
 Go to the [top](#gadgetsmenu-wiki) of the page
