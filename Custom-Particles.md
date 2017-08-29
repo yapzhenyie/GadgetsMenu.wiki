@@ -2,6 +2,7 @@
 
 You are able to create your own particles in 'custom particles.yml' file. </p>
 Make sure you have read the whole page before creating your own particles.
+<p> </p>
 
 - [Example](#example)
 - [Particle Effects](#particle-effects)
