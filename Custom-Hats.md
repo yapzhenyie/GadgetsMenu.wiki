@@ -1,4 +1,6 @@
+# Custom Hats
 
+You are able to create your own hats in 'custom hats.yml' file.
 
 
 
