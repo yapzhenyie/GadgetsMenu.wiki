@@ -1,6 +1,6 @@
 # GadgetsMenu Changelog
   - 4.0.0  ([top](#gadgetsmenu-changelog))
-    - 
+    - t
   - 3.7.11 ([top](#gadgetsmenu-changelog))
     - Fixed bug (ISSUES-242, ISSUES-243) - Failed to check update while using spigot 1.12.1.
   - 3.7.10 ([top](#gadgetsmenu-changelog))
