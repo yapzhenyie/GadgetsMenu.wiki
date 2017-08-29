@@ -1,1 +1,1 @@
-### 
+### [Back to main page](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
