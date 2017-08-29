@@ -78,8 +78,8 @@ or send money(Pay for goods or services) via paypal to this email: yapzhenyie201
 
 
 ## Screenshots
-Main Page:
-![Main Page](http://i.imgur.com/oa8VjbC.jpg)
+Main Page: </p>
+![Main Page](http://i.imgur.com/oo5LcHb.png)
 
 Hats:
 ![Hats](http://i.imgur.com/sGheoKd.jpg)
