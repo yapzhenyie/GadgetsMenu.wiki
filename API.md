@@ -170,10 +170,10 @@ playerManager.openCloaksMenu();
    */
    playerManager.equipHat(type);
 
-   /**
-    * Unequip hat.
-    */
-    playerManager.unequipHat();
+  /**
+   * Unequip hat.
+   */
+   playerManager.unequipHat();
 ```
 
 ## Equip & Unequip particle
@@ -184,10 +184,10 @@ playerManager.openCloaksMenu();
    */
    playerManager.equipParticle(type);
 
-   /**
-    * Unequip particle.
-    */
-    playerManager.unequipParticle();
+  /**
+   * Unequip particle.
+   */
+   playerManager.unequipParticle();
 ```
 
 ## Equip & Unequip suit
@@ -198,10 +198,10 @@ playerManager.openCloaksMenu();
    */
    playerManager.equipSuit(type);
 
-   /**
-    * Unequip suit.
-    */
-    playerManager.unequipSuit();
+  /**
+   * Unequip suit.
+   */
+   playerManager.unequipSuit();
 ```
 
 ## Equip & Unequip gadget
@@ -212,10 +212,10 @@ playerManager.openCloaksMenu();
    */
    playerManager.equipGadget(type);
 
-   /**
-    * Unequip gadget.
-    */
-    playerManager.unequipGadget();
+  /**
+   * Unequip gadget.
+   */
+   playerManager.unequipGadget();
 ```
 
 ## Equip & Unequip pet
@@ -226,10 +226,10 @@ playerManager.openCloaksMenu();
    */
    playerManager.equipPet(type);
 
-   /**
-    * Unequip pet.
-    */
-    playerManager.unequipPet();
+  /**
+   * Unequip pet.
+   */
+   playerManager.unequipPet();
 ```
 
 ## Equip & Unequip morph
@@ -240,10 +240,10 @@ playerManager.openCloaksMenu();
    */
    playerManager.equipMorph(type);
 
-   /**
-    * Unequip morph.
-    */
-    playerManager.unequipMorph();
+  /**
+   * Unequip morph.
+   */
+   playerManager.unequipMorph();
 ```
 
 ## Equip & Unequip banner
@@ -254,10 +254,10 @@ playerManager.openCloaksMenu();
    */
    playerManager.equipBanner(type);
 
-   /**
-    * Unequip banner.
-    */
-    playerManager.unequipBanner();
+  /**
+   * Unequip banner.
+   */
+   playerManager.unequipBanner();
 ```
 
 ## Equip & Unequip emote
@@ -268,10 +268,10 @@ playerManager.openCloaksMenu();
    */
    playerManager.equipEmote(type);
 
-   /**
-    * Unequip emote.
-    */
-    playerManager.unequipEmote();
+  /**
+   * Unequip emote.
+   */
+   playerManager.unequipEmote();
 ```
 
 ## Equip & Unequip cloak
@@ -282,10 +282,10 @@ playerManager.openCloaksMenu();
    */
    playerManager.equipCloak(type);
 
-   /**
-    * Unequip cloak.
-    */
-    playerManager.unequipCloak();
+  /**
+   * Unequip cloak.
+   */
+   playerManager.unequipCloak();
 ```
 
 Go to the [top](#gadgetsmenu-api) of the page.
