@@ -2,6 +2,7 @@
 
 You are able to create your own hats in 'custom hats.yml' file. </p>
 Make sure you have read the whole page before creating your own hats.
+<p> </p>
 
 - [Example](#example)
 - [How to get a player's skin texture?](#how-to-get-a-players-skin-texture)
