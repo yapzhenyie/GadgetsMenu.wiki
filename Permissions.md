@@ -19,6 +19,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 - [Cloaks](#cloaks-gadgetsmenucloaks-top)
 
 ----
+</p>
 
 ### GadgetsMenu (gadgetsmenu.*) ([top](#permissions))
 ```
