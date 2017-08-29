@@ -1,3 +1,14 @@
+# Frequently Asked Questions
+
+<p> </p>
+
+- [General Issues](#general-issues)
+- [Mystery Vault & Mystery Boxes](#mystery-vault--mystery-boxes)
+---
+
+<p> </p>
+
+## General Issues
 ### Q: The plugin doesn't load correctly and show this errors.
 ```
 Unsupported major.minor version 52.0
@@ -17,90 +28,86 @@ Unsupported major.minor version 52.0
 
 ### Q: How to enable MySQL database?
 ```
+# This option allows you to set where
+# player's data do you want to save.
+# 
+# Storages: 'file' or 'mysql'.
+# 
+# If you enable mysql, you need to setup MySQL infos.
 Player-Data:
-  Database: true <-- set to true
+  Storage: mysql <-- set to 'mysql'
   MySQL:
     hostname: localhost
     username: root
     database: minecraft
     port: '3306'
-    password: password
+    password: ''
 ```
- - If you connected to database, you will receive this message.
-```
-Successful connect to database.
-```
- - If you failed to connected to database, you will receive this message.
-```
-Failed to connect to the database!
-```
-
-### Q: How can I hook Mystery Dust to Vault/PlayerPoints/File or MySQL database?
-```
-Purchase System:
-  Storage: file/mysql/vault/playerpoints
-```
- - Set the storage what you want to hook.
-
- - If you hooked Mystery Dust, you will receive this message.
-```
-[MysteryDust] MySQL database hooked.
-```
-
-### Q: What is purchase system?
+ - Set the storage to 'mysql' and setup MySQL infos.
 
 ### Q: How can I use placeholders?
  - You need to installed [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin on your server.
- - Placeholders:
-   + %gadgetsmenu_mystery_dust% : The amount of mystery dust.
-   + %gadgetsmenu_mystery_boxes% : The amount of mystery boxes.
-   + %gadgetsmenu_pet_name% : The name of the pet.
+ - [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)
 
 ### Q: Can I run this plugin on CraftBukkit server or any other server?
  - No, you can only run this plugin on Spigot server.
 
 ### Q: What is the problem when player failed to get cosmetics item from opening mystery boxes or purchase it using mystery dust?
 You need to change the command that depends on your permissions plugin.
- - There's two parts you need to change
+ - There's two parts of command you need to change.
 ```
-1)Purchase System:
-    Run-Command:
+1) Cosmetic-Item-Purchase:
+     # This is the command when player purchase cosmetic items.
+     # This command is depends on your permission plugin.
+     Execute-Command: pex user {PLAYER} add {PERMISSION}
 
-2)Mystery Box:
-    Run-Command:
+2) Mystery-Boxes: (Can be found in 'mystery boxes.yml' file)
+     Execute-Command: pex user {PLAYER} add {PERMISSION}
 ```
 
  - If you're using GroupManager plugin.
 ```
-Run-Command: manuaddp {PLAYER} {PERMISSION}
+manuaddp {PLAYER} {PERMISSION}
 ```
  - If you're using PermissionsEx plugin.
 ```
-Run-Command: pex user {PLAYER} add {PERMISSION}
+pex user {PLAYER} add {PERMISSION}
 ```
-
-### Q: How can I use Mystery Dust commands?
-| Commands | Aliases | Command explanation | Permissions |
-| ------------- | :-------------: |:-------------:|:-----:|
-| /mysterydust add [player] [amount] | none | Add mystery dust to a player. | gadgetsmenu.mysterydust.add |
-| /mysterydust check [player] | none | Check current mystery dust of a player. | gadgetsmenu.mysterydust.check |
-| /mysterydust pay [player] [amount] | transfer | Transfer mystery dust to a player. | gadgetsmenu.mysterydust.pay |
-| /mysterydust remove [player] [amount] | none | Remove mystery dust from a player. | gadgetsmenu.mysterydust.remove|
-| /mysterydust set [player] [amount] | none | Sets a player's mystery dust. | gadgetsmenu.mysterydust.set |
-
-## Mystery Vault
-### Q: How to create Mystery Vault?
- - Look at a block that you want be Mystery Vault and run a command "/mysteryboxes mode add-vault <name>".
-
-### Q: How to remove Mystery Vault?
- - Look at the block that you have created and run command "/mysteryboxes mode remove-vault".
-
-### Q: How to give player Mystery Boxes?
- - "/mysteryboxes give [player] [amount] [quality]"
- - Quality: between 1 to 5.
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
 
-### Q: Non-op players can't open Mystery Boxes?
+<p> </p>
+
+## Mystery Vault & Mystery Boxes
+
+<p> </p>
+
+### Q: How to create Mystery Vault?
+ - Look at a block that you want be Mystery Vault and run this command. 
+```
+/gmysteryboxes mode add-vault <name>
+```
+
+### Q: How to remove Mystery Vault?
+ - Look at the block that you have created and run this command 
+```
+/gmysteryboxes mode remove-vault [vaultName|r={radius}]
+```
+
+### Q: How to give player's Mystery Boxes?
+ - Quality: between 1 to 5.
+ - Expiry Date: 'h' for hours, 'd' for days, 'm' for months, 'false' for no expired date.
+```
+/gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false]
+```
+
+### Q: How to give player's mystery gifts?
+ - Each pack contains 5 mystery boxes.
+```
+/gmysteryboxes gift <player> <pack>
+```
+
+### Q: Non-op players can't open Mystery Vault?
  - "Set "spawn-protection" to '0' in your server.properties file"
+
