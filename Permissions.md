@@ -1,4 +1,4 @@
-# Permissions
+# GadgetsMenu Permissions
 <p>Here you can find all permissions of GadgetsMenu.</p>
 You can also check permission in-game by using command /gmenu permissions <cosmetic|commands>
 <p> </p>
@@ -21,7 +21,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 ----
 </p>
 
-### GadgetsMenu (gadgetsmenu.*) ([top](#permissions))
+### GadgetsMenu (gadgetsmenu.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.cosmetics.*
  gadgetsmenu.commands.*
@@ -29,7 +29,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
  gadgetsmenu.cooldown.bypass
 ```
 
-### Cosmetics (gadgetsmenu.cosmetics.*) ([top](#permissions))
+### Cosmetics (gadgetsmenu.cosmetics.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.hats.*
  gadgetsmenu.particles.*
@@ -42,7 +42,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
  gadgetsmenu.cloaks.*
 ```
 
-### Commands (gadgetsmenu.commands.*) ([top](#permissions))
+### Commands (gadgetsmenu.commands.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.commands.about
  gadgetsmenu.commands.admin
@@ -62,7 +62,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
  gadgetsmenu.mysteryboxes.giveall
  gadgetsmenu.mysteryboxes.mode
 ```
-### Bypass Region (gadgetsmenu.bypassregion.*) ([top](#permissions))
+### Bypass Region (gadgetsmenu.bypassregion.*) ([top](#gadgetsmenu-permissions))
 Allows a player to use specified cosmetic in region which is disabled that cosmetic.
 ```
  gadgetsmenu.bypassregion.hat
@@ -75,7 +75,7 @@ Allows a player to use specified cosmetic in region which is disabled that cosme
  gadgetsmenu.bypassregion.emote
  gadgetsmenu.bypassregion.cloak
 ```
-### Mystery Boxes (gadgetsmenu.mysteryboxes.open.*) ([top](#permissions))
+### Mystery Boxes (gadgetsmenu.mysteryboxes.open.*) ([top](#gadgetsmenu-permissions))
 Allows a player to open specified mystery boxes.
 ```
  gadgetsmenu.mysteryboxes.open.1
@@ -85,7 +85,7 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.mysteryboxes.open.5
 ```
 
-### Hats (gadgetsmenu.hats.*) ([top](#permissions))
+### Hats (gadgetsmenu.hats.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.hats.hamburger
  gadgetsmenu.hats.chocolatedonut
@@ -223,7 +223,7 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.shulker
 ```
 
-### Particles (gadgetsmenu.particles.*) ([top](#permissions))
+### Particles (gadgetsmenu.particles.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.particles.watersplash
  gadgetsmenu.particles.dripwater
@@ -247,7 +247,7 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.particles.smoke
 ```
 
-### Suits (gadgetsmenu.suits.*) ([top](#permissions))
+### Suits (gadgetsmenu.suits.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.suits.frog.*
    gadgetsmenu.suits.frog.helmet
@@ -340,7 +340,7 @@ Allows a player to open specified mystery boxes.
    gadgetsmenu.suits.vampire.boots
 ```
 
-### Gadgets (gadgetsmenu.gadgets.*) ([top](#permissions))
+### Gadgets (gadgetsmenu.gadgets.*) ([top](#gadgetsmenu-permissions))
 ```
 Fun and Games
  gadgetsmenu.gadgets.magic9ball
@@ -390,7 +390,7 @@ Visual
  gadgetsmenu.gadgets.dracula
 ```
 
-### Pets (gadgetsmenu.pets.*) ([top](#permissions))
+### Pets (gadgetsmenu.pets.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.pets.cow.*
    gadgetsmenu.pets.cow
@@ -540,7 +540,7 @@ Visual
    gadgetsmenu.pets.golem
 ```
 
-### Morphs (gadgetsmenu.morphs.*) ([top](#permissions))
+### Morphs (gadgetsmenu.morphs.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.morphs.pig
  gadgetsmenu.morphs.cow
@@ -558,7 +558,7 @@ Visual
  gadgetsmenu.morphs.guardian
 ```
 
-### Banners (gadgetsmenu.banners.*) ([top](#permissions))
+### Banners (gadgetsmenu.banners.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.banners.snowbunny
  gadgetsmenu.banners.reindeer
@@ -574,7 +574,7 @@ Visual
  gadgetsmenu.banners.skullking
 ```
 
-### Emotes (gadgetsmenu.emotes.*) ([top](#permissions))
+### Emotes (gadgetsmenu.emotes.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.emotes.smile
  gadgetsmenu.emotes.cool
@@ -585,7 +585,7 @@ Visual
  gadgetsmenu.emotes.sleepy
 ```
 
-### Cloaks (gadgetsmenu.cloaks.*) ([top](#permissions))
+### Cloaks (gadgetsmenu.cloaks.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.cloaks.superhero
  gadgetsmenu.cloaks.mystical
@@ -596,4 +596,4 @@ Visual
  gadgetsmenu.cloaks.firerings
 ```
 
-Go to the [top](#permissions) of the page
+Go to the [top](#gadgetsmenu-permissions) of the page
