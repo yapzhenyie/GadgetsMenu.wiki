@@ -29,6 +29,7 @@ Custom-Hats:
     Rarity: Common
 
     # This is the texture of the hat that are stored in Mojang's database.
+    # Simply paste the url right here.
     Texture: http://textures.minecraft.net/texture/eb7af9e4411217c7de9c60acbd3c3fd6519783332a1b3bc56fbfce90721ef35
 
     # Set to true will able player's to equip it.
@@ -55,5 +56,3 @@ Simply replacing "USERNAME" with the player's name.
 </p>
 
 Example with getting notch skin texture: http://skins.minecraft.net/MinecraftSkins/notch.png
-
-Go to the [top](#custom-hats) of the page
