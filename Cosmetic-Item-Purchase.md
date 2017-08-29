@@ -1,4 +1,4 @@
-# GadgetsMenu Cosmetic Item Purchase System
+# GadgetsMenu Cosmetic Item Purchase
 Welcome to the GadgetsMenu purchase system page.
 Here is a detailed walkthrough on how to set it up and use it.
 
@@ -59,4 +59,4 @@ Step 4 (Wear your new item):
 
 ![Step 4](http://i.imgur.com/OEf2yDl.jpg)
 
-Go to the [top](#gadgetsmenu-cosmetic-item-purchase-system) of the page
+Go to the [top](#gadgetsmenu-cosmetic-item-purchase) of the page
