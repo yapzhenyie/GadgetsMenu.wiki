@@ -65,14 +65,19 @@ You need to change the command that depends on your permissions plugin.
      Execute-Command: pex user {PLAYER} add {PERMISSION}
 ```
 
- - If you're using GroupManager plugin.
+ - For GroupManager plugin.
 ```
 manuaddp {PLAYER} {PERMISSION}
 ```
- - If you're using PermissionsEx plugin.
+ - For PermissionsEx plugin
 ```
 pex user {PLAYER} add {PERMISSION}
 ```
+ - For PowerfulPerms plugin
+```
+pp user {PLAYER} add {PERMISSION}
+```
+
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
