@@ -56,7 +56,7 @@ Player-Data:
 You need to change the command that depends on your permissions plugin.
  - There's two parts of command you need to change.
 ```
-1) Cosmetic-Item-Purchase:
+1) Cosmetic-Item-Purchase:(Can be found in 'config.yml' file)
      # This is the command when player purchase cosmetic items.
      # This command is depends on your permission plugin.
      Execute-Command: pex user {PLAYER} add {PERMISSION}
