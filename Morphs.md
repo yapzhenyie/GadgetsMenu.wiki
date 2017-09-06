@@ -1,4 +1,4 @@
-Supported 1.8~1.11 spigot.
+Supported 1.8~1.12 spigot.
 
 To enable Morphs, you need to install the plugins Lib's Disguises and ProtocolLib! If you have installed the wrong version of the plugins on your server, you will get errors.
 
