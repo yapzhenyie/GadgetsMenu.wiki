@@ -18,7 +18,7 @@ Unsupported major.minor version 52.0
 ### Q: Morphs is not working?
  - To enable Morphs, you need to install these plugins. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 
-### Q: Why players doesn't get menu selector on join?
+### Q: Why player doesn't get menu selector on join?
  - Players are required a permission to get menu selector. (gadgetsmenu.menuselector)
 
 ### Q: What are the commands?
