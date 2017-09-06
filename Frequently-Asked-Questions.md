@@ -16,8 +16,10 @@ Unsupported major.minor version 52.0
  - You may have using 1.7 java or below, please install 1.8 java.
 
 ### Q: Morphs is not working?
- - Morphs only support 1.8~1.11 spigot.
  - To enable Morphs, you need to install these plugins. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
+
+### Q: Why players doesn't get menu selector on join?
+ - Players are required a permission to get menu selector. (gadgetsmenu.menuselector)
 
 ### Q: What are the commands?
  - Commands [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands)
