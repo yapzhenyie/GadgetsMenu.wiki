@@ -1,5 +1,13 @@
 * GadgetsMenu Commands
 
+<p> </p>
+
+- [Main Commands](#main-commands)
+- [Mystery Dust Commands](#mystery-dust-commands)
+- [Mystery Boxes Commands](#mystery-boxes-commands)
+----
+</p>
+
 - <argument> indicates the argument is required.
 - [argument] indicates the argument is optional.
 
