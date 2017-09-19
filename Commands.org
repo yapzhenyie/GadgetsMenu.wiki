@@ -34,8 +34,8 @@
 |Command|Permission|Description|Usable in Console?| 
 |-+-+-|
 |/gmysteryboxes gift <player> <pack>|gadgetsmenu.mysteryboxes.gift|Give mystery gifts to a player.|Yes|
-|/gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false]|gadgetsmenu.mysteryboxes.give|Give mystery boxes to a player.|Yes|
-|/gmysteryboxes giveall <amount> [quality] [ex=7h/d/m/false]|gadgetsmenu.mysteryboxes.giveall|Give all online players mystery boxes.|Yes|
+|/gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false] [reqperm=false]|gadgetsmenu.mysteryboxes.give|Give mystery boxes to a player.|Yes|
+|/gmysteryboxes giveall <amount> [quality] [ex=7h/d/m/false] [reqperm=false]|gadgetsmenu.mysteryboxes.giveall|Give all online players mystery boxes.|Yes|
 |/gmysteryboxes mode|gadgetsmenu.mysteryboxes.mode|Shows the commands to manipulate Mystery Vault.|No|
 
 
