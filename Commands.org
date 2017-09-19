@@ -17,6 +17,7 @@
 |/gmenu menu <cosmetic> [page]| none|Bring up specified menu.|No|
 |/gmenu namepet <name>|gadgetsmenu.commands.namepet|Name your pet.|No|
 |/gmenu permission <cosmetic, commands> [page]|gadgetsmenu.commands.permission|Gives a list of all permissions.|Yes|
+|/gmenu reload|gadgetsmenu.commands.reload|Reload the plugin.|Yes|
 |/gmenu reset <all, cosmetic> <all, player>|gadgetsmenu.commands.reset|Reset active cosmetic.|Yes|
 
 
