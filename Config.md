@@ -60,6 +60,10 @@ Settings:
   Max-Pet-Name-Characters: 20
   # The slot when player equip gadget, emote or morph.
   Gadget-Slot: 5
+  # The default self morph view setting.
+  Default-Self-Morph-View: true
+  # Do you want to enable self morph view?
+  Enabled-Self-Morph-View: true
 
 # The menu selector settings.
 Menu-Item:
@@ -164,7 +168,7 @@ Check-Update: true
 Auto-Update: true
 
 # Do not edit this.
-Config-Version: 1.0.0
+Config-Version: 1.0.1
 ```
 
 ### How to edit cosmetic settings? (Categories folder)
