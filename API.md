@@ -31,26 +31,17 @@ playerManager.getMysteryDust();
 
 ## Add player's Mystery Dust
 ```
- /**
-  * Add the amount of Mystery Dust.
-  */
-  playerManager.addMysteryDust(amount);
+playerManager.addMysteryDust(amount);
 ```
 
 ## Set player's Mystery Dust
 ```
- /**
-  * Add the amount of Mystery Dust.
-  */
-  playerManager.setMysteryDust(amount);
+playerManager.setMysteryDust(amount);
 ```
 
 ## Remove player's Mystery Dust
 ```
- /**
-  * Add the amount of Mystery Dust.
-  */
-  playerManager.removeMysteryDust(amount);
+playerManager.removeMysteryDust(amount);
 ```
 
 ## Get player's Mystery Boxes
