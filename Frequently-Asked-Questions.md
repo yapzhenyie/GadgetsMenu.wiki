@@ -79,7 +79,10 @@ pex user {PLAYER} add {PERMISSION}
 ```
 pp user {PLAYER} add {PERMISSION}
 ```
-
+ - For LickPerms plugin
+```
+lp user {PLAYER} permission set {PERMISSION}
+```
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
