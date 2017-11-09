@@ -17,6 +17,7 @@ Make sure you have read the whole page before creating your own particles.
 Custom-Particles:
   # This name will store in GadgetsMenu cache and use for mystery boxes, 
   # so do not use the same name!
+  # The permission of the particle is 'gadgetsmenu.particles.endrod'.
   End Rod:
 
     # The name of particle.
