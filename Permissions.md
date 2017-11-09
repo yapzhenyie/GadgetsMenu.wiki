@@ -583,6 +583,7 @@ Visual
  gadgetsmenu.emotes.surprised
  gadgetsmenu.emotes.cry
  gadgetsmenu.emotes.sleepy
+ gadgetsmenu.emotes.rage
 ```
 
 ### Cloaks (gadgetsmenu.cloaks.*) ([top](#gadgetsmenu-permissions))
@@ -594,6 +595,7 @@ Visual
  gadgetsmenu.cloaks.icewings
  gadgetsmenu.cloaks.shaman
  gadgetsmenu.cloaks.firerings
+ gadgetsmenu.cloaks.scanner
 ```
 
 Go to the [top](#gadgetsmenu-permissions) of the page
