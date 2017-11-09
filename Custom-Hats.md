@@ -17,6 +17,7 @@ Make sure you have read the whole page before creating your own hats.
 Custom-Hats:
   # This name will store in GadgetsMenu cache and use for mystery boxes, 
   # so do not use the same name!
+  # The permission of the hat is 'gadgetsmenu.hats.steve'.
   Steve:
 
     # The name of hat.
