@@ -584,6 +584,8 @@ Visual
  gadgetsmenu.emotes.cry
  gadgetsmenu.emotes.sleepy
  gadgetsmenu.emotes.rage
+ gadgetsmenu.emotes.frown
+ gadgetsmenu.emotes.cheeky
 ```
 
 ### Cloaks (gadgetsmenu.cloaks.*) ([top](#gadgetsmenu-permissions))
