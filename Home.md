@@ -31,7 +31,7 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 - Customizable messages
 - Supported Vault, PlayerPoints, CoinsAPI
 - Easy configuration (read [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config))
-- Supported Placeholders (Required [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders))
+- Supported Placeholders (Required [PlaceholderAPI](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders))
 - Update checker
 - Often updates
 - Basic API
