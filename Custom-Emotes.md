@@ -17,7 +17,7 @@ Make sure you have read the whole page before creating your own emotes.
 Custom-Emotes:
   # This name will store in GadgetsMenu cache and use for mystery boxes, 
   # so do not use the same name!
-  # The permission of the emote is 'gadgetsmenu.emotes.slime'.
+  # The permission of the emote is 'gadgetsmenu.emotes.slimes'.
   Slimes:
 
     # The name of emote.
