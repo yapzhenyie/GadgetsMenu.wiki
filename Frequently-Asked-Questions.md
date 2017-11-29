@@ -79,7 +79,7 @@ pex user {PLAYER} add {PERMISSION}
 ```
 pp user {PLAYER} add {PERMISSION}
 ```
- - For LickPerms plugin
+ - For LuckPerms plugin
 ```
 lp user {PLAYER} permission set {PERMISSION}
 ```
