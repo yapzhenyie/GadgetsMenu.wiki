@@ -145,6 +145,43 @@ The percentages of emotes that player has unlocked.
 
 %gadgetsmenu_unlocked_cloaks_percentages%
 The percentages of cloaks that player has unlocked.
+
+%gadgetsmenu_selected_hat%
+The hat that player is equip.
+
+%gadgetsmenu_selected_particle%
+The particle that player is equip.
+
+%gadgetsmenu_selected_suit_helmet%
+The helmet that player is equip.
+
+%gadgetsmenu_selected_suit_chestplate%
+The chestplate that player is equip.
+
+%gadgetsmenu_selected_suit_leggings%
+The leggings that player is equip.
+
+%gadgetsmenu_selected_suit_boots%
+The boots that player is equip.
+
+%gadgetsmenu_selected_gadget%
+The gadget that player is equip.
+
+%gadgetsmenu_selected_pet%
+The pet that player is equip.
+
+%gadgetsmenu_selected_morph%
+The morph that player is equip.
+
+%gadgetsmenu_selected_banner%
+The banner that player is equip.
+
+%gadgetsmenu_selected_emote%
+The emote that player is equip.
+
+%gadgetsmenu_selected_cloak%
+The cloak that player is equip.
+
 ```
 
 Go to the [top](#gadgetsmenu-placeholders) of the page
