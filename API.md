@@ -49,6 +49,26 @@ playerManager.removeMysteryDust(amount);
 playerManager.getMysteryBoxes();
 ```
 
+## Give player's Mystery Boxes
+```
+/**
+ * Give player mystery boxes.
+ * 
+ * @param MysteryBoxType
+ *   The type of mystery boxes.
+ * @param expiryDate
+ *   The expiry date of mystery boxes.
+ * @param requirePerm
+ *   Does player need to require permission to open it.
+ * @param details
+ *   The details of gifted mystery box(sender) and crafted mystery
+ *   box(craft date).
+ * @param amount
+ *   The amount of the mystery boxes will give to player.
+ */
+playerManager.giveMysteryBoxes(MysteryBoxType mysteryBoxType, Long expiryDate, boolean requirePerm, String details, int amount);
+```
+
 ## Get player's mystery gifts
 ```
 playerManager.getGiftPacks();
