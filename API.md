@@ -67,6 +67,16 @@ playerManager.getMysteryBoxes();
  *   The amount of the mystery boxes will give to player.
  */
 playerManager.giveMysteryBoxes(MysteryBoxType mysteryBoxType, Long expiryDate, boolean requirePerm, String details, int amount);
+
+/**
+ * MysteryBox Types: NORMAL_MYSTERY_BOX_1, NORMAL_MYSTERY_BOX_2, NORMAL_MYSTERY_BOX_3, NORMAL_MYSTERY_BOX_4, 
+ *                   NORMAL_MYSTERY_BOX_5
+ * expiryDate: System.currentTimeMillis() + (24 * 3600 * 1000) // 1 day
+ * requirePerm: true or false
+ * details: always set to null
+ * amount: How many mystery boxes should be given.
+Ex: playerManager.giveMysteryBoxes(MysteryBoxType.NORMAL_MYSTERY_BOX_3, (System.currentTimeMillis() + (24 * 3600 * 1000)), true, null, 1);
+
 ```
 
 ## Get player's mystery gifts
