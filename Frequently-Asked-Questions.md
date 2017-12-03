@@ -83,6 +83,10 @@ pp user {PLAYER} add {PERMISSION}
 ```
 lp user {PLAYER} permission set {PERMISSION}
 ```
+ - For CloudNet permission plugin
+```
+cperms user <user> add permission <permission>
+```
 
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
