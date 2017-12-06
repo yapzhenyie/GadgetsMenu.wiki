@@ -16,9 +16,11 @@
 ### [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)
 ***
 ### [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API)
+### [Custom Economy Storage](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage)
 ### [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)
 ### [Particle Effects](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Particle-Effects)
 ### [Banner Patterns](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Banner-Patterns)
 ### [Sounds](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds)
+### [Material Syntax](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Material-Syntax)
 ### [Potions (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 
