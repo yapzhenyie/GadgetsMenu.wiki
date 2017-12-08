@@ -33,7 +33,7 @@ Custom-Emotes:
     # Rarity: Common, Rare, Epic, Legendary
     Rarity: Common 
 
-    # Shows a hologram on the top of the player .
+    # Shows a hologram on the top of the player.
     Hologram:
       Enabled: false
       Text: ''
