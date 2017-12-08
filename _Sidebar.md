@@ -12,8 +12,8 @@
 ***
 ### [Custom Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats)
 ### [Custom Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles)
-### [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)
 ### [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)
+### [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)
 ***
 ### [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API)
 ### [Custom Economy Storage](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage)
