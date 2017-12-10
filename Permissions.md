@@ -6,6 +6,8 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 - [GadgetsMenu](#gadgetsmenu-gadgetsmenu-top)
 - [Cosmetics](#cosmetics-gadgetsmenucosmetics-top)
 - [Commands](#commands-gadgetsmenucommands-top)
+- [Auto Equip Cosmetic](#auto-equip-cosmetic-top)
+- [Bypass Duration](#bypass-duration-top]
 - [Bypass Region](#bypass-region-gadgetsmenubypassregion-top)
 - [Mystery Boxes](#mystery-boxes-gadgetsmenumysteryboxesopen-top)
 - [Hats](#hats-gadgetsmenuhats-top)
@@ -57,11 +59,24 @@ You can also check permission in-game by using command /gmenu permissions <cosme
  gadgetsmenu.mysterydust.pay
  gadgetsmenu.mysterydust.remove
  gadgetsmenu.mysterydust.set
+ gadgetsmenu.mysteryboxes.check
  gadgetsmenu.mysteryboxes.gift
  gadgetsmenu.mysteryboxes.give
  gadgetsmenu.mysteryboxes.giveall
  gadgetsmenu.mysteryboxes.mode
 ```
+### Auto Equip Cosmetic (gadgetsmenu.autoequip.*) ([top](#gadgetsmenu-permissions))
+```
+ gadgetsmenu.autoequip.purchase
+ gadgetsmenu.autoequip.foundloot
+```
+
+### Bypass Duration (gadgetsmenu.bypassduration.*) ([top](#gadgetsmenu-permissions))
+```
+ gadgetsmenu.bypassduration.discoball
+ gadgetsmenu.bypassduration.djbooth
+```
+
 ### Bypass Region (gadgetsmenu.bypassregion.*) ([top](#gadgetsmenu-permissions))
 Allows a player to use specified cosmetic in region which is disabled that cosmetic.
 ```
