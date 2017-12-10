@@ -10,6 +10,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 - [Bypass Duration](#bypass-duration-gadgetsmenubypassduration-top)
 - [Bypass Region](#bypass-region-gadgetsmenubypassregion-top)
 - [Mystery Boxes](#mystery-boxes-gadgetsmenumysteryboxesopen-top)
+- [Mystery Vault Animations](#mystery-vault-animations-gadgetsmenuanimations-top)
 - [Hats](#hats-gadgetsmenuhats-top)
 - [Particles](#particles-gadgetsmenuparticles-top)
 - [Suits](#suits-gadgetsmenusuits-top)
@@ -98,6 +99,12 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.mysteryboxes.open.3
  gadgetsmenu.mysteryboxes.open.4
  gadgetsmenu.mysteryboxes.open.5
+```
+
+### Mystery Vault Animations (gadgetsmenu.animations.*) ([top](#gadgetsmenu-permissions))
+```
+ gadgetsmenu.animations.none
+ gadgetsmenu.animations.normal
 ```
 
 ### Hats (gadgetsmenu.hats.*) ([top](#gadgetsmenu-permissions))
@@ -359,23 +366,32 @@ Allows a player to open specified mystery boxes.
 ```
 Fun and Games
  gadgetsmenu.gadgets.magic9ball
- gadgetsmenu.gadgets.trampoline
  gadgetsmenu.gadgets.fortunecookie
  gadgetsmenu.gadgets.tetherball
+ gadgetsmenu.gadgets.divingboard
+ gadgetsmenu.gadgets.trampoline
+ gadgetsmenu.gadgets.flowergiver
+ gadgetsmenu.gadgets.sandcastle
+ gadgetsmenu.gadgets.bbqgrill
+ gadgetsmenu.gadgets.pocketbeach
+ gadgetsmenu.gadgets.icecreamstand
+ gadgetsmenu.gadgets.tictactoe
 
 Mobs and NPCs
- gadgetsmenu.gadgets.whenpigsfly
  gadgetsmenu.gadgets.catapult
+ gadgetsmenu.gadgets.whenpigsfly
  gadgetsmenu.gadgets.explodingsheep
  gadgetsmenu.gadgets.creeperastronaut
  gadgetsmenu.gadgets.batlauncher
+ gadgetsmenu.gadgets.scarecrow
 
 Movement
  gadgetsmenu.gadgets.cowboy
  gadgetsmenu.gadgets.teleportstick
- gadgetsmenu.gadgets.painttrail
  gadgetsmenu.gadgets.firetrail
+ gadgetsmenu.gadgets.painttrail
  gadgetsmenu.gadgets.parachute
+ gadgetsmenu.gadgets.teleporter
  gadgetsmenu.gadgets.rocket
  gadgetsmenu.gadgets.letitsnow
 
@@ -383,6 +399,7 @@ Musical
  gadgetsmenu.gadgets.jukebox
  gadgetsmenu.gadgets.radio
  gadgetsmenu.gadgets.discoball
+ gadgetsmenu.gadgets.djbooth
 
 Projectile
  gadgetsmenu.gadgets.mobgun
