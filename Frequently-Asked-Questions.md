@@ -55,7 +55,7 @@ Player-Data:
  - No, you can only run this plugin on Spigot server.
 
 ### Q: What is the problem when player failed to get cosmetics item from opening mystery boxes or purchase it using mystery dust?
-You need to change the command that depends on your permissions plugin.
+ - You need to change the command that depends on your permissions plugin.
  - There's two parts of command you need to change.
 ```
 1) Cosmetic-Item-Purchase:(Can be found in 'config.yml' file)
@@ -88,6 +88,16 @@ lp user {PLAYER} permission set {PERMISSION}
 cperms user <user> add permission <permission>
 ```
 
+### Q: How can I change the mystery dust storage?
+ - Set the storage which do you want to be.
+```
+Cosmetic-Item-Purchase: (config.yml)
+  # Set the storage where do you want to save mystery dust.
+  # Available storages: 'file', 'mysql', 'coins-jasperjh', 'coinsapi', 'playerpoints', 'vault'.
+  Mystery-Dust-Storage: file
+```
+Link: [Coins-JasperJH](https://www.spigotmc.org/resources/coins.6169/), [CoinsAPI](https://www.spigotmc.org/resources/coinsapi-1-8-1-9-1-10-1-11-1-12.35150/), [PlayerPoints](https://dev.bukkit.org/projects/playerpoints), [Vault](https://dev.bukkit.org/projects/vault)
+
 ### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
 
@@ -112,8 +122,9 @@ cperms user <user> add permission <permission>
 ### Q: How to give player's Mystery Boxes?
  - Quality: between 1 to 5.
  - Expiry Date: 'h' for hours, 'd' for days, 'm' for months, 'false' for no expired date.
+ - Require Permission: true or false. Set to true will required for permission to open mystery box.
 ```
-/gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false]
+/gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false] [reqperm=false]
 ```
 
 ### Q: How to give player's mystery gifts?
@@ -124,4 +135,8 @@ cperms user <user> add permission <permission>
 
 ### Q: Non-op players can't open Mystery Vault?
  - "Set "spawn-protection" to '0' in your server.properties file"
+
+### Q: Why player unable to open mystery box?
+ - Situation 1: Player do not have the permission to open that box. ([Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-boxes-gadgetsmenumysteryboxesopen-top))
+ - Situation 2: Player do not have the permission to use that mystery vault animation. ([Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-vault-animations-gadgetsmenuanimations-top))
 
