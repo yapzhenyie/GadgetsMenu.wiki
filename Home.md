@@ -18,7 +18,7 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 ## Features
 - 133 Hats
 - 20 Particles
-- 35 Gadgets
+- 45 Gadgets
 - 113 Pets
 - 14 Morphs (read [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs))
 - 12 Banners
