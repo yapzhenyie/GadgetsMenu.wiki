@@ -63,7 +63,7 @@ public class CustomEconomyMain extends JavaPlugin {
 	public void onEnable() {
               if(Bukkit.getPluginManager().isPluginEnabled("GadgetsMenu")) {
                     // Set Mystery Dust Storage.
-                    GEconomyProvider.setMysteryDustStorage(new Economy_Custom(this));
+                    GEconomyProvider.setMysteryDustStorage(new Economy_CustomEconomy(this));
               }
         }
 }
