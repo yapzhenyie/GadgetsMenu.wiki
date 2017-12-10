@@ -4,7 +4,7 @@
 ***
 ### [Commands](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands)
 ### [Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)
-### [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config)
+### [Configuration](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Configuration)
 ***
 ### [Frequently Asked Questions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions)
 ### [Cosmetic Item Purchase](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Cosmetic-Item-Purchase)
