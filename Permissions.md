@@ -7,7 +7,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 - [Cosmetics](#cosmetics-gadgetsmenucosmetics-top)
 - [Commands](#commands-gadgetsmenucommands-top)
 - [Auto Equip Cosmetic](#auto-equip-cosmetic-top)
-- [Bypass Duration](#bypass-duration-top]
+- [Bypass Duration](#bypass-duration-top)
 - [Bypass Region](#bypass-region-gadgetsmenubypassregion-top)
 - [Mystery Boxes](#mystery-boxes-gadgetsmenumysteryboxesopen-top)
 - [Hats](#hats-gadgetsmenuhats-top)
