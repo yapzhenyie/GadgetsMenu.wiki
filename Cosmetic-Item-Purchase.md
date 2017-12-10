@@ -1,6 +1,4 @@
 # GadgetsMenu Cosmetic Item Purchase
-Welcome to the GadgetsMenu purchase system page.
-Here is a detailed walkthrough on how to set it up and use it.
 
 - [Config](#config)
 - [Screenshots](#screenshots)
