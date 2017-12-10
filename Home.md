@@ -59,6 +59,7 @@ To handle Mystery Dust.
  - **[Vault](https://www.spigotmc.org/resources/vault.41918/)**
  - **[PlayerPoints](https://dev.bukkit.org/projects/playerpoints)**
  - **[CoinsAPI](https://www.spigotmc.org/resources/coinsapi-1-8-1-9-1-10-1-11.35150/)**
+ - **[Coins-JasperJH](https://www.spigotmc.org/resources/coins.6169/)
 
 Placeholders - Shows information of GadgetsMenu.
  - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
