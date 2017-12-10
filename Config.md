@@ -33,7 +33,7 @@ Cosmetic-Item-Purchase:
   # Set to true allows player to purchase cosmetic items.
   Enabled: true
   # Set the storage where do you want to save mystery dust.
-  # Available storages: 'file', 'mysql', 'coinsapi', 'playerpoints', 'vault'.
+  # Available storages: 'file', 'mysql', 'coins-jasperjh', 'coinsapi', 'playerpoints', 'vault'.
   Mystery-Dust-Storage: file
   # Set to true will allows player to purchase specified cosmetic.
   Enabled-Cosmetics:
@@ -64,6 +64,10 @@ Settings:
   Default-Self-Morph-View: true
   # Do you want to enable self morph view?
   Enabled-Self-Morph-View: true
+  # Auto equip cosmetic after player purchased.
+  Auto-Equip-After-Purchase: true
+  # Auto equip cosmetic when player found loot from mystery box.
+  Auto-Equip-On-Loot-Found: true
 
 # The menu selector settings.
 Menu-Item:
