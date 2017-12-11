@@ -626,6 +626,7 @@ Visual
  gadgetsmenu.cloaks.mystical
  gadgetsmenu.cloaks.firewings
  gadgetsmenu.cloaks.vampirewings
+ gadgetsmenu.cloaks.frosty
  gadgetsmenu.cloaks.icewings
  gadgetsmenu.cloaks.shaman
  gadgetsmenu.cloaks.firerings
