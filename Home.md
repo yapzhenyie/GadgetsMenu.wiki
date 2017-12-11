@@ -23,7 +23,7 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 - 14 Morphs (read [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs))
 - 12 Banners
 - 10 Emotes
-- 8 Cloaks
+- 9 Cloaks
 - Mystery Boxes
 - Give Item on join
 - Nameable pet
