@@ -210,8 +210,8 @@ Hamburger:
 
 ### How can I use colored item names?
 ```
-    # Instead of just 'Hamburger Hat', put it between '' and enter your colorcode
-    Name: '&aHamburger Hat'
+# Instead of just 'Hamburger Hat', put it between '' and enter your colorcode
+Name: '&aHamburger Hat'
 ```
 
 ### Sounds
