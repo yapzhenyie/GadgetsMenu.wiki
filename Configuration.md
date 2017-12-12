@@ -12,10 +12,8 @@ Here you can find the default config of GadgetsMenu.
 
 
 
-### TokenShop Sample Config
+### GadgetsMenu Sample Config
 ```
-TokenShop Sample Config
-
 # This option allows you to set where
 # player's data do you want to save.
 # 
@@ -182,45 +180,43 @@ Config-Version: 1.0.3
 
 In this sample I used the 'Hamburger Hat'.
 ```
-  # Don't change this!
-  Hamburger:
+# Don't change this!
+Hamburger:
     
-    # The name of the item.
-    Name: '&aHamburger Hat'
+  # The name of the item.
+  Name: '&aHamburger Hat'
 
-    # How much mystery dust does it cost to craft it
-    Mystery Dust: 12
+  # How much mystery dust does it cost to craft it
+  Mystery Dust: 12
+  
+  # The rarity of the item.
+  # Rarity: Common, Rare, Epic, Legendary
+  Rarity: Common
+
+  # Is it enabled?
+  Enabled: true
     
-    # The rarity of the item.
-    # Rarity: Common, Rare, Epic, Legendary
-    Rarity: Common
+  # Can this item be found in mystery box?
+  CanBeFound: true
 
-    # Is it enabled?
-    Enabled: true
-    
-    # Can this item be found in mystery box?
-    CanBeFound: true
+  # Can player purchase this item?
+  Purchasable: true
 
-    # Can player purchase this item?
-    Purchasable: true
-
-    # The lore of the item.
-    Lore:
-    - 'This is a hat with'
-    - 'A Hamburger texture'
+  # The lore of the item.
+  Lore:
+  - 'This is a hat with'
+  - 'A Hamburger texture'
 ```
 
 ### How can I use colored item names?
 ```
-    # Instead of just 'Hamburger Hat', put it between '' and enter your colorcode
-    Name: '&aHamburger Hat'
+# Instead of just 'Hamburger Hat', put it between '' and enter your colorcode
+Name: '&aHamburger Hat'
 Sounds
-
-You can find a list with all the sound names here
-
-Play-Sound:
-  Enabled: true
-  Sound: ENTITY_ENDERMEN_TELEPORT
+  # You can find a list with all the sound names here
+  Play-Sound:
+    Enabled: true
+    Sound: ENTITY_ENDERMEN_TELEPORT
 ``` 
 
 Go to the [top](#gadgetsmenu-configuration) of the page
