@@ -210,13 +210,16 @@ Hamburger:
 
 ### How can I use colored item names?
 ```
-# Instead of just 'Hamburger Hat', put it between '' and enter your colorcode
-Name: '&aHamburger Hat'
-Sounds
-  # You can find a list with all the sound names here
-  Play-Sound:
-    Enabled: true
-    Sound: ENTITY_ENDERMEN_TELEPORT
-``` 
+    # Instead of just 'Hamburger Hat', put it between '' and enter your colorcode
+    Name: '&aHamburger Hat'
+```
+
+### Sounds
+You can find a list with all the sound names [here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds)
+```
+Play-Sound:
+  Enabled: true
+  Sound: ENTITY_ENDERMEN_TELEPORT
+```
 
 Go to the [top](#gadgetsmenu-configuration) of the page
