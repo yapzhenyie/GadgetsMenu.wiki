@@ -453,6 +453,8 @@ Visual
  gadgetsmenu.pets.zombie.*
    gadgetsmenu.pets.zombie
    gadgetsmenu.pets.babyzombie
+   gadgetsmenu.pets.husk
+   gadgetsmenu.pets.babyhusk
    gadgetsmenu.pets.redlittlehelper
    gadgetsmenu.pets.greenlittlehelper
 
@@ -552,6 +554,9 @@ Visual
    gadgetsmenu.pets.zombievillager
    gadgetsmenu.pets.babyzombievillager
    gadgetsmenu.pets.witch
+   gadgetsmenu.pets.evoker
+   gadgetsmenu.pets.vindicator
+   gadgetsmenu.pets.illusioner
 
  gadgetsmenu.pets.spider.*
    gadgetsmenu.pets.spider
@@ -560,6 +565,7 @@ Visual
  gadgetsmenu.pets.skeleton.*
    gadgetsmenu.pets.skeleton
    gadgetsmenu.pets.witherskeleton
+   gadgetsmenu.pets.strayskeleton
 
  gadgetsmenu.pets.blaze.*
    gadgetsmenu.pets.blaze
@@ -570,6 +576,22 @@ Visual
 
  gadgetsmenu.pets.golem.*
    gadgetsmenu.pets.golem
+
+ gadgetsmenu.pets.snowman.*
+   gadgetsmenu.pets.snowman
+
+ gadgetsmenu.pets.polarbear.*
+   gadgetsmenu.pets.polarbear
+   gadgetsmenu.pets.babypolarbear
+ gadgetsmenu.pets.llama.*
+   gadgetsmenu.pets.brownllama
+   gadgetsmenu.pets.babybrownllama
+   gadgetsmenu.pets.creamyllama
+   gadgetsmenu.pets.babycreamyllama
+   gadgetsmenu.pets.grayllama
+   gadgetsmenu.pets.babygrayllama
+   gadgetsmenu.pets.whitellama
+   gadgetsmenu.pets.babywhitellama
 ```
 
 ### Morphs (gadgetsmenu.morphs.*) ([top](#gadgetsmenu-permissions))
