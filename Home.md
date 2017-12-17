@@ -112,10 +112,10 @@ Banners: </p>
 <p> </p>
 
 Emotes: </p>
-![Emotes](http://i.imgur.com/rNqUyXV.png)
+![Emotes](https://i.imgur.com/kRRH9Oq.png)
 <p> </p>
 
 Cloaks: </p>
-![Cloaks](http://i.imgur.com/9K8LwDf.png)
+![Cloaks](https://i.imgur.com/jUfKECo.png)
 
 Go to the [top](#gadgetsmenu-wiki) of the page
