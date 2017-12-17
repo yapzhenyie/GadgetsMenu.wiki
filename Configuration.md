@@ -68,6 +68,12 @@ Settings:
   Auto-Equip-After-Purchase: true
   # Auto equip cosmetic when player found loot from mystery box.
   Auto-Equip-On-Loot-Found: true
+  # Set to true will shows particle effect to everyone,
+  # otherwise will only show to the player itself.
+  Show-Particle-Effect-To-Everyone: true
+  # Set to true will shows cloak effect to everyone,
+  # otherwise will only show to the player itself.
+  Show-Cloak-Effect-To-Everyone: true
 
 # The menu selector settings.
 Menu-Item:
@@ -172,7 +178,7 @@ Check-Update: true
 Auto-Update: true
 
 # Do not edit this.
-Config-Version: 1.0.3
+Config-Version: 1.0.4
 ```
 
 
