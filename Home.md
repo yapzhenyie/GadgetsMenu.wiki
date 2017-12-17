@@ -100,7 +100,7 @@ Gadgets: </p>
 <p> </p>
 
 Pets: </p>
-![Pets](http://i.imgur.com/lGi2YCY.png)
+![Pets](https://i.imgur.com/3fbKAZI.png)
 <p> </p>
 
 Morphs: </p>
