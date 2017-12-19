@@ -640,6 +640,13 @@ Visual
  gadgetsmenu.emotes.rage
  gadgetsmenu.emotes.frown
  gadgetsmenu.emotes.cheeky
+ gadgetsmenu.emotes.suntan
+ gadgetsmenu.emotes.hearteyes
+ gadgetsmenu.emotes.dizzy
+ gadgetsmenu.emotes.rip
+ gadgetsmenu.emotes.relax
+ gadgetsmenu.emotes.spicy
+ gadgetsmenu.emotes.dealwithit
 ```
 
 ### Cloaks (gadgetsmenu.cloaks.*) ([top](#gadgetsmenu-permissions))
