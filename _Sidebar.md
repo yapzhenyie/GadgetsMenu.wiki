@@ -8,6 +8,7 @@
 ***
 ### [Frequently Asked Questions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions)
 ### [Cosmetic Item Purchase](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Cosmetic-Item-Purchase)
+### [Mystery Boxes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Mystery-Boxes)
 ### [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 ***
 ### [Custom Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats)
