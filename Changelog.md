@@ -1,6 +1,182 @@
 # GadgetsMenu Changelog
+  - 4.1.6  ([top](#gadgetsmenu-changelog))
+    - Added "/gmenu purge" command to delete old player data.
+    - Added 1.12 sounds.
+    - Fixed bug - Mystery Vault doesn't load on startup.
+    - Fixed bug - Occur error while updating plugin from version 4.0.22
+    - Fixed bug - "mini enderchest" still appear after server restarted.
+  - 4.1.5  ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-454 - Able to ride players with gamemode spectator using Cowboy Gadget.
+  - 4.1.4  ([top](#gadgetsmenu-changelog))
+    - Added 7 emotes. (Sun Tan Emote, Heart Eyes Emote, Dizzy Emote, RIP Emote, Relax Emote, Spicy Emote, Deal With It Emote)
+    - Added cooldown for suit.(Default value is 0)
+    - config.yml is now supported UTF-8 format.
+    - Optimize code.
+  - 4.1.3  ([top](#gadgetsmenu-changelog))
+    - Added 19 pets (Snowman, 2 Polar Bear, 8 Llama, 2 Husk, 2 Zombie Villager, Evoker, Vindicator, Illusioner, Stray Skeleton).
+    - Added slime particle.
+    - Added an option to disable Mystery Box Crafting.
+    - Added an option to disable particle/cloak effect shows to everyone.
+    - Fixed bug ISSUES-440 - Occurred error on startup while server has SilkSpawners plugin installed.
+    - Fixed bug - 1.8 horse doesn't work.
+    - Fixed bug - kick player while using Rocket Gadget.
+  - 4.1.2  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - Occur error while using teleport stick gadget.
+    - Fixed bug - MySQL issue.
+  - 4.1.1  ([top](#gadgetsmenu-changelog))
+    - Added Frosty Cloak.
+    - Fixed bug ISSUES-428 - Scarecrow gadget occur error.
+  - 4.1.0  ([top](#gadgetsmenu-changelog))
+    - Added Coins-JasperJH support.
+    - Added "/gmysteryboxes check [player]" command to check player's mystery boxes amount.
+    - Added "/gmysteryboxes mode redefine <vaultname>" command to redefine mystery vault location and blockface.
+    - Added a hologram above the player when they activate emote. (BETA)
+    - Added an option to auto equip cosmetic when player purchase cosmetic item or found loot in mystery box. (Permissions)
+    - Added a new faster mystery vault animation named 'none'.
+    - Mystery Vault is now required a permission to use each animation. (Permissions)
+    - Added 10 gadgets (Diving board Gadget, Teleporter Gadget, Flower Giver Gadget, DJ Booth Gadget, BBQ Grill Gadget, Sand Castle Gadget, Pocket Beach Gadget, Scarecrow Gadget, Ice Cream Stand gadget, Tic Tac Toe Gadget)
+    - Added 9 placeholders to get equipped cosmetic.
+    - Now has four holograms above each Mystery Vault.
+    - New economy system. Developers can hook custom economy plugin using API.
+    - Fixed bug ISSUES-420 - Cosmetics doesn't sync while connect between servers.
+    - Fixed a bunch of minor bugs.
+  - 4.0.22  ([top](#gadgetsmenu-changelog))
+    - Cosmetic item still can be found even disabled in mystery boxes.yml
+    - Fixed bug - unable to change pet name via rename pet name button.
+    - Fixed bug ISSUES-413, 415 - Fixed MySQL issue.
+    - Fixed bug ISSUES-416 - Occur NullPointerException when initialize player data.
+  - 4.0.21  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - Mystery Dust unable to hook into other plugin. (Only occur in version 4.0.20)
+  - 4.0.20  ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-407 - NoClassDefFoundError occur when updating plugin.
+    - Fixed bug - cosmetics doesn't sync when player changing world.
+    - Fixed bug - Individual hologram didn't remove while removing mystery vault.
+  - 4.0.19  ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-405 - mystery box requires "gadgetsmenu.animations.normal" permission to open.
+  - 4.0.18  ([top](#gadgetsmenu-changelog))
+    - Added frown emote and cheeky emote.
+    - Fixed gadget lore shows wrongly.
+    - Fixed mysql connection problem.
+  - 4.0.17  ([top](#gadgetsmenu-changelog))
+    - You're able to create own emote now.
+    - Fixed bug ISSUES-403 - Failed to get the displayName of loot.
+    - Fixed item lore shows wrongly.
+    - Fixed angry villager particle display in every emote instead of only rage emote.
+  - 4.0.16  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - Individual hologram will not disable itself when ProtocolLib didn't installed.
+  - 4.0.15  ([top](#gadgetsmenu-changelog))
+    - Added "Available Mystery Boxes" individual hologram. (Required ProtocolLib installed)
+    - Added Rage emote.
+    - Added Scanner cloak.
+    - Fixed bug ISSUES-375 - DiscoBall effect still activate when the song is finished.
+    - Fixed bug ISSUES-380 - Doesn't play sound when player do not have permission to rename pet.
+    - Fixed bug ISSUES-382 - Occur errors when player moving item with cursor.
+    - Fixed bug ISSUES-391 - Unable to rename pet with capital letters or use color codes.
+    - Fixed bug ISSUES-394 - Occur errors when player changing worlds.
+    - Fixed bug ISSUES-255754 - NoSuchMethodError when using 1.11 spigot.
+    - Fixed bug ISSUES-1552 - Gadgets unable to be found in Mystery Boxes.
+    - Fixed banners menu unable to view page 3 and so on.
+    - Fixed a bunch of minor bugs.
+  - 4.0.14  ([top](#gadgetsmenu-changelog))
+    - Pet's name is now supported for other languages.
+    - Menu selector will be removed when player do not have permission.
+    - Fixed bug - Mystery boxes reward did not disable even when Mystery Boxes disabled.
+    - Fixed a bunch of minor bugs.
+  - 4.0.13  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - A problem occurred When updating config.
+  - 4.0.12  ([top](#gadgetsmenu-changelog))
+    - Re-added Mystery Boxes Reward.
+    - Fixed bug - Banner and morph can't be disabled.
+    - Fixed bug ISSUES-330, ISSUES-362 - Pet doesn't despawn when player leave the server.
+  - 4.0.11  ([top](#gadgetsmenu-changelog))
+    - Modified Cowboy Gadget.
+    - Added support mysteryboxes & mysterydust command for all command sender. 
+    - Fixed bug - Cowboy gadget not working.
+    - Fixed bug ISSUES-358 - Player are not able to see their disguise.
+    - Fixed bug ISSUES-359 - Disabled cosmetic items can be found in mystery boxes.
+  - 4.0.10  ([top](#gadgetsmenu-changelog))
+    - Added an option to disable gift inventory.
+  - 4.0.9  ([top](#gadgetsmenu-changelog))
+    - Re-added reload command.
+    - Added '/mysteryboxes give' support for offline player. (case sensitive)
+    - Added mysteryboxes command support for command block.
+    - Added an option disable required permission to open mystery boxes.
+    - Added an option to disable self morph view in config.
+    - Use '/gmysteryboxes give <player> <amount> reqperm=false', player do not need permission to open mystery boxes.
+    - You're not able to equip a cosmetic before remove the item from the specified slot or armors.
+    - Updated CoinsAPI to version 1.4
+    - Modified Cowboy gadget.
+    - Fixed bug - back to main menu custom commands doesn't working.
+    - Fixed bug ISSUES-303 - Fixed equipping morph will pass over the floor.
+    - Fixed bug ISSUES-344 - Fixed 'mysterydust pay' command placeholder not work when player doesn't have 0 mystery dust.
+    - Fixed bug ISSUES-355 - Mystery Vault animation doesn't stop and remove 'mini enderchest' when player leave the server.
+    - Fixed a bunch of minor bugs.
+  - 4.0.8  ([top](#gadgetsmenu-changelog))
+    - Added sound for thor suit when the anvil touch the ground.
+    - Added an option to turn off bumblebee song by left clicking again with an empty hand.
+    - Added an option to disable suit ability(Ninja,Baker, Plumber, Spooderman, Bumblebee, Thor, Warrior) while holding an item on main hand.
+    - Fixed bug - Player's activated cosmetics will be synced even the world was disabled.
+    - Fixed bug ISSUES-171 - Menu selector "mystery dust" and "mystery boxes" doesn't sync.
+    - Fixed bug ISSUES-337 - "Previous Page" button doesn't work.
+  - 4.0.7  ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-312 - 'Red little helper' and 'Green little helper' item show undyed hat when permission is not given.
+    - Fixed bug ISSUES-316 - Mysql reconnect error.
+    - Fixed bug ISSUES-321,313 - Mystery vault holograms spawn every 0.5 second.
+  - 4.0.6  ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-304 - Ignore Cooldown & Morph Self View settings using the same permission.
+    - Fixed bug ISSUES-305 - Occurring error activate discoball gadget.
+    - Fixed bug ISSUES-306 - Give player's menu selector even disabled.
+    - Fixed bug - Occurring error while equipping morph.
+    - Fixed a bunch of minor bugs.
+  - 4.0.5  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - wither skeleton and horse spawn wrong type on 1.11/1.12 spigot.
+    - Fixed bug ISSUES-295 - Some gadgets doesn't working due checking worldguard plugin.
+    - Fixed bug ISSUES-296 - Occurring error while equipping morph.
+  - 4.0.4  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - gift packs, gift sent and gift received count wrongly while using MySQL database.
+    - Fixed bug ISSUES-269 - Morph self view unable to disable.
+    - Fixed bug ISSUES-272,274,276 - Reset button doesn't work.
+    - Fixed bug ISSUES-278 - Some item doesn't show the original material while custom item was disabled.
+    - Fixed bug ISSUES-279 - Ignore cooldown option able to toggle when player doesn't have permission.
+    - Fixed bug - '/gmenu reset' command doesn't work.
+  - 4.0.3  ([top](#gadgetsmenu-changelog))
+    - Modified auto updater, now won't restart the server when update completed.
+  - 4.0.2  ([top](#gadgetsmenu-changelog))
+    - Fixed bug ISSUES-272 - Fixed Teleport Stick Gadget, Paint Trail Gadget, Fire Trail Gadget, Let It Snow Gadget, Cowboy Gadget, Paintball Gun Gadget doesn't working because of WorldGuard plugin checking.
+  - 4.0.1  ([top](#gadgetsmenu-changelog))
+    - Remove worldguard support for some issue when when worldguard version is below than 6.2.
+    - Fixed bug ISSUES-260 - Fixed 'mysterydust pay' command placeholder not work.
+    - Fixed bug ISSUES-262 - Fixed '/gmysteryboxes giveall' command not working.
+    - Fixed bug ISSUES-266 - Fixed reset button doesn't work in gadget type GUI menu.
+    - Fixed a bunch of minor bugs.
   - 4.0.0  ([top](#gadgetsmenu-changelog))
-    - t
+    - Made some optimisations.
+    - Fully supported minecraft 1.12.
+    - Does not support 3.7.11 and older version anymore.
+    - Updated to the latest method of getting the plugin version.
+    - Added an option to create your own hats, particles and banners.
+    - Added permission for menu selector(gadgetsmenu.menuselector). Now player's required permission of giving them a menu selector.
+    - Added custom flags to disable unique cosmetic in region. (Required WorldGuard installed)
+    - Added iDisguise support for morphs. plugin can now work with either of iDisguise or Lib's Disguise, if the two are      installed, priority is given to Lib's Disguise.
+    - Added an option to disable commands while player equipped a cosmetic. ("Disabled-Commands")
+    - Added an option that will execute custom commands when back to main menu.
+    - Added gift mystery boxes.
+    - Added Mystery Boxes support for MySQL.
+    - Mystery Boxes is now have a expiry date.
+    - Crafted Mystery Boxes, Gifted Mystery Boxes and Normal Mystery Boxes can have different names.
+    - Added new placeholders.
+    - Normal Mystery Boxes are now require permission to open it. (permissions)
+    - Renamed cosmetics folder to categories folder.
+    - Renamed Broadcast Radio Gadget to Radio Gadget.
+    - Modified Radio Gadget, make it only play song to the player who activate it.
+    - Renamed permission gadgetsmenu.mysterybox to gadgetsmenu.mysteryboxes.
+    - Exploding Sheep Gadget will now shows explode countdown timer.
+    - Modified KawarimiNoJutsu Gadget.
+    - Modified Parachute Gadget.
+    - Modified Discoball Gadget.
+    - Removed '/gmenu reload' command due some unstable issue.
+    - Fixed bug (Reported by AnimalMaceYT #1179) - Tetherball Gadget unable to activate while the current location Y + 150 is higher than 256.
+    - Fixed a bunch of bugs.
   - 3.7.11 ([top](#gadgetsmenu-changelog))
     - Fixed bug (ISSUES-242, ISSUES-243) - Failed to check update while using spigot 1.12.1.
   - 3.7.10 ([top](#gadgetsmenu-changelog))
