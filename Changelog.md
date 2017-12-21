@@ -1,4 +1,7 @@
 # GadgetsMenu Changelog
+  - 4.1.7  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - Mystery Vault holograms doesn't load on startup.
+    - Fixed bug - Piano sound doesn't work on NBT song.
   - 4.1.6  ([top](#gadgetsmenu-changelog))
     - Added "/gmenu purge" command to delete old player data.
     - Added 1.12 sounds.
