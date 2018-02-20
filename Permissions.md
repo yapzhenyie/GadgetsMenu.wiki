@@ -11,6 +11,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 - [Bypass Region](#bypass-region-gadgetsmenubypassregion-top)
 - [Mystery Boxes](#mystery-boxes-gadgetsmenumysteryboxesopen-top)
 - [Mystery Vault Animations](#mystery-vault-animations-gadgetsmenuanimations-top)
+- [Open Multiple Mystery Boxes](#open-multiple-mystery-boxes-gadgetsmenumultipleboxes-top)
 - [Hats](#hats-gadgetsmenuhats-top)
 - [Particles](#particles-gadgetsmenuparticles-top)
 - [Suits](#suits-gadgetsmenusuits-top)
@@ -54,7 +55,10 @@ You can also check permission in-game by using command /gmenu permissions <cosme
  gadgetsmenu.commands.help
  gadgetsmenu.commands.namepet
  gadgetsmenu.commands.permission
+ gadgetsmenu.commands.purge
+ gadgetsmenu.commands.reload
  gadgetsmenu.commands.reset
+ gadgetsmenu.commands.settings
  gadgetsmenu.mysterydust.add
  gadgetsmenu.mysterydust.check
  gadgetsmenu.mysterydust.pay
@@ -105,6 +109,13 @@ Allows a player to open specified mystery boxes.
 ```
  gadgetsmenu.animations.none
  gadgetsmenu.animations.normal
+```
+
+### Open Multiple Mystery Boxes (gadgetsmenu.multipleboxes.*) ([top](#gadgetsmenu-permissions))
+```
+ gadgetsmenu.multipleboxes.20
+ gadgetsmenu.multipleboxes.50
+ gadgetsmenu.multipleboxes.250
 ```
 
 ### Hats (gadgetsmenu.hats.*) ([top](#gadgetsmenu-permissions))
