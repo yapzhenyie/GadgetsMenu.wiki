@@ -17,9 +17,10 @@
 |/gmenu menu <cosmetic> [page]| none|Bring up specified menu.|No|
 |/gmenu namepet <name>|gadgetsmenu.commands.namepet|Name your pet.|No|
 |/gmenu permission <cosmetic, commands> [page]|gadgetsmenu.commands.permission|Gives a list of all permissions.|Yes|
+|/gmenu purge t:<1d/1w/1m/1y>|gadgetsmenu.commands.purge|Remove inactive player data files.|Yes|
 |/gmenu reload|gadgetsmenu.commands.reload|Reload the plugin.|Yes|
 |/gmenu reset <all, cosmetic> <all, player>|gadgetsmenu.commands.reset|Reset active cosmetic.|Yes|
-
+|/gmenu settings <setting> <value>|gadgetsmenu.commands.settings|Modify personal settings.|No|
 
 ** Mystery Dust Commands
 |Command|Permission|Description|Usable in Console?| 
