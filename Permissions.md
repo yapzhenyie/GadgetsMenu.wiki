@@ -594,6 +594,7 @@ Visual
  gadgetsmenu.pets.polarbear.*
    gadgetsmenu.pets.polarbear
    gadgetsmenu.pets.babypolarbear
+
  gadgetsmenu.pets.llama.*
    gadgetsmenu.pets.brownllama
    gadgetsmenu.pets.babybrownllama
