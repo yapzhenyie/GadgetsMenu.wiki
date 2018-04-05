@@ -85,7 +85,7 @@ lp user {PLAYER} permission set {PERMISSION}
 ```
  - For CloudNet permission plugin
 ```
-cperms user <user> add permission <permission>
+cperms user {PLAYER} add permission {PERMISSION}
 ```
 
 ### Q: How can I change the mystery dust storage?
