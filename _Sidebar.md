@@ -23,5 +23,6 @@
 ### [Banner Patterns](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Banner-Patterns)
 ### [Sounds](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds)
 ### [Material Syntax](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Material-Syntax)
+### [Texture Head](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Texture-Head)
 ### [Potions (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 
