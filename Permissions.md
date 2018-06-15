@@ -107,8 +107,15 @@ Allows a player to open specified mystery boxes.
 
 ### Mystery Vault Animations (gadgetsmenu.animations.*) ([top](#gadgetsmenu-permissions))
 ```
+ gadgetsmenu.animations.random
  gadgetsmenu.animations.none
  gadgetsmenu.animations.normal
+ gadgetsmenu.animations.countdown
+ gadgetsmenu.animations.star
+ gadgetsmenu.animations.crafting
+ gadgetsmenu.animations.summer
+ gadgetsmenu.animations.halloween
+ gadgetsmenu.animations.holiday
 ```
 
 ### Open Multiple Mystery Boxes (gadgetsmenu.multipleboxes.*) ([top](#gadgetsmenu-permissions))
