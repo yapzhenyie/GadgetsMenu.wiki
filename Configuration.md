@@ -46,6 +46,8 @@ Cosmetic-Item-Purchase:
     Banners: true
     Emotes: true
     Cloaks: true
+  # Reopen GUI menu after player purchase item.
+  Reopen-GUI-Menu-After-Purchase: true
   # This is the command when player purchase cosmetic items.
   # This command is depends on your permission plugin.
   Execute-Command: pex user {PLAYER} add {PERMISSION}
@@ -74,6 +76,11 @@ Settings:
   # Set to true will shows cloak effect to everyone,
   # otherwise will only show to the player itself.
   Show-Cloak-Effect-To-Everyone: true
+  # Do action when player equip cosmetic.
+  # Replace: Replace the old item with equipped cosmetic.
+  # Warn: Send a warning message to the player and reject to equip cosmetic.
+  # Drop: Drop the old item on the ground and equip cosmetic.
+  Equip-Cosmetic-Item-To-Slot: WARN
 
 # The menu selector settings.
 Menu-Item:
@@ -178,7 +185,7 @@ Check-Update: true
 Auto-Update: true
 
 # Do not edit this.
-Config-Version: 1.0.4
+Config-Version: 1.0.6
 ```
 
 
