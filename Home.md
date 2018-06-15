@@ -16,8 +16,9 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 <p> </p>
 
 ## Features
-- 133 Hats
+- 135 Hats
 - 20 Particles
+- 15 Suits
 - 45 Gadgets
 - 130 Pets
 - 14 Morphs (read [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs))
@@ -29,7 +30,7 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 - Nameable pet
 - Purchase system
 - Customizable messages
-- Supported Vault, PlayerPoints, CoinsAPI
+- Supported Vault, PlayerPoints, CoinsAPI and more
 - Easy configuration (read [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config))
 - Supported Placeholders (Required [PlaceholderAPI](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders))
 - Update checker
