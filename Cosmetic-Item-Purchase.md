@@ -30,6 +30,9 @@ Cosmetic-Item-Purchase:
     Emotes: true
     Cloaks: true
 
+  # Reopen GUI menu after player purchase item.
+  Reopen-GUI-Menu-After-Purchase: true
+
   # This is the command when player purchase cosmetic items.
   # This command is depends on your permission plugin.
   Execute-Command: pex user {PLAYER} add {PERMISSION}
