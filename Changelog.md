@@ -1,4 +1,51 @@
 # GadgetsMenu Changelog
+  - 4.1.19  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - mysterybox give command not working. (since version 4.1.17)
+  - 4.1.18  ([top](#gadgetsmenu-changelog))
+    - No longer support old mystery box format.
+    - Modified mystery vault animations.
+    - Added 6 new mystery vault animations.
+    - Added an option to select random mystery vault animation.
+    - Added JSON message which able player get more information by hover that message.(found mystery box and found loot messages)
+    - Added an option to reopen gui menu after purchase.
+    - Fixed ISSUES-536 - Same gadget(Sand Castle, Diving Board, DJBooth, Pocket Beach) activate in the same area causes the block can't be recover.
+    - Fixed some minor bug(446, 463, 545).
+  - 4.1.17  ([top](#gadgetsmenu-changelog))
+    - Able to set the chances between different quality in command "/gmysteryboxes give" & "/gmysteryboxes giveall".
+    - DJBooth gadget and DiscoBall gadget cannot activate in the same area.
+    - Fixed ISSUES-480, 518 - Citizens NPC become invisible.
+  - 4.1.16  ([top](#gadgetsmenu-changelog))
+    - Fixed ISSUES-528 - Occur SQL error if player join the server for the first time.
+    - Fixed bug - Occur IllegalStateException when player unequipped vampire suit.
+  - 4.1.15  ([top](#gadgetsmenu-changelog))
+    - Display "Error" when player doesn't have any gift packs.
+    - Fixed ISSUES-521 - Some of the SQL result sets does not close.
+  - 4.1.14  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - Occur error while crafting items.
+  - 4.1.13  ([top](#gadgetsmenu-changelog))
+    - Fixed ISSUES-515 - Unable to reset equipped gadget.
+  - 4.1.12  ([top](#gadgetsmenu-changelog))
+    - Fixed ISSUES-513 - Occur error on startup.
+  - 4.1.11  ([top](#gadgetsmenu-changelog))
+    - Use NBTTag to determine cosmetic item instead of using display name.
+    - Added REPLACE/DROP/WARN option when equip cosmetic item.
+    - 472 - Display "No Box Available" instead of display "0 Available" (done)
+    - Fixed bug - Gifted Mystery Boxes sometimes doesn't give to the receiver.
+  - 4.1.10  ([top](#gadgetsmenu-changelog))
+    - Added an option to open multiple mystery boxes at the same time.
+    - 477 - Added command "/gmenu settings" to modify personal settings such as (self morph view, cooldown bypass)
+    - Fixed ISSUES-491 - Let It Snow gadget able to freeze Diving Board water.
+  - 4.1.9  ([top](#gadgetsmenu-changelog))
+    - Added Australia hat.
+    - Fixed bug - Player able to get multiple flower.
+    - Fixed bug - Mystery Vault animation still working even disabled.
+    - Fixed bug - Gadget doesn't remove when server restart/reload.
+    - Fixed some minor bug.
+  - 4.1.8  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - "/gmenu menu main" command not working.
+    - Fixed bug - Occurred error while using suit.
+    - Fixed bug - Thor hammer sometimes doesn't remove.
+    - Fixed bug - Unable to change settings menu name.
   - 4.1.7  ([top](#gadgetsmenu-changelog))
     - Fixed bug - Mystery Vault holograms doesn't load on startup.
     - Fixed bug - Piano sound doesn't work on NBT song.
