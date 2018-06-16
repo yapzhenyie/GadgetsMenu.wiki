@@ -11,3 +11,7 @@ Here is a sample of an URL
  http://textures.minecraft.net/texture/eb7af9e4411217c7de9c60acbd3c3fd6519783332a1b3bc56fbfce90721ef35
 </p>
 
+You just need to copy these thing into the file.
+```
+eb7af9e4411217c7de9c60acbd3c3fd6519783332a1b3bc56fbfce90721ef35
+```
