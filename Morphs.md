@@ -7,6 +7,7 @@ To enable Morphs, you need to install the plugins Lib's Disguises and ProtocolLi
  - ProtocolLib: [LINK](https://www.spigotmc.org/resources/protocollib.1997/)
 
 ## 1.12:
+ - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.32453/)
  - ProtocolLib: [LINK](http://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/)
 
 ## 1.11:
