@@ -4,7 +4,7 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 ***
 <p> </p>
 
-- [Features](#gadgetsmenu-features)
+- [Features](#features)
 - [Download](#download)
 - [Suggestions](#suggestions)
 - [Reporting Bugs](#reporting-bugs)
