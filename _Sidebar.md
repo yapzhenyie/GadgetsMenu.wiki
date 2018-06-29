@@ -1,6 +1,7 @@
-[Home](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
-[Changelog](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Changelog)  
-[Installation (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
+**Getting Started**  
+* [Home](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
+* [Changelog](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Changelog)  
+* [Installation (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
 ***
 [Commands](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands)  
 [Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)  
@@ -16,7 +17,7 @@
 [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)  
 [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)  
 ***
-**Misc** 
+**Misc**  
 [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API)  
 [Custom Economy Storage](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage)  
 [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)  
