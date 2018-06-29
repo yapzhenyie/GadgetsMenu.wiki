@@ -6,24 +6,26 @@
 * [Commands](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands)  
 * [Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)  
 * [FAQ](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions) 
-*** 
-[Cosmetic Item Purchase](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Cosmetic-Item-Purchase)  
-[Mystery Boxes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Mystery-Boxes)  
-[Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)  
 ***
-[Custom Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats)  
-[Custom Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles)  
-[Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)  
-[Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)  
+**Features**  
+* [Cosmetic Item Purchase](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Cosmetic-Item-Purchase)  
+* [Mystery Boxes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Mystery-Boxes)  
+* [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)  
+***
+**Custom Cosmetic Items**  
+* [Custom Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats)  
+* [Custom Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles)  
+* [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)  
+* [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)  
 ***
 **Misc**  
-[API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API)  
-[Custom Economy Storage](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage)  
-[Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)  
-[Particle Effects](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Particle-Effects)  
-[Banner Patterns](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Banner-Patterns)  
-[Sounds](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds)  
-[Material Syntax](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Material-Syntax)  
-[Texture Head](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Texture-Head)  
-[Potions (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
+* [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API)  
+* [Custom Economy Storage](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage)  
+* [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)  
+* [Particle Effects](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Particle-Effects)  
+* [Banner Patterns](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Banner-Patterns)  
+* [Sounds](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds)  
+* [Material Syntax](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Material-Syntax)  
+* [Texture Head](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Texture-Head)  
+* [Potions (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
 
