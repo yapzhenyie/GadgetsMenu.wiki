@@ -1,5 +1,5 @@
 **Getting Started**  
-* [Home](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
+* [Welcome](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
 * [Changelog](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Changelog)  
 * [Installation (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
 * [Configuration](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Configuration)  
