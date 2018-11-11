@@ -48,7 +48,7 @@ Custom-Hats:
 
   # This name will store in GadgetsMenu cache and use for mystery boxes, 
   # so do not use the same name!
-  # The permission of the hat is 'gadgetsmenu.hats.steve'.
+  # The permission of the hat is 'gadgetsmenu.hats.sponge'.
   Sponge:
 
     # The name of hat.
