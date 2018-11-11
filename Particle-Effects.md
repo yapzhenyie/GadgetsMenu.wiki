@@ -5,6 +5,7 @@ These are the particle effects supported in GadgetsMenu.</p>
 - [1.8 Particle Effects](#18-particle-effects)
 - [1.9 Particle Effects](#19-particle-effects)
 - [1.11 Particle Effects](#111-particle-effects)
+- [1.13 Particle Effects](#111-particle-effects)
 
 ---
 
@@ -26,10 +27,8 @@ EXPLOSION_LARGE
 EXPLOSION_NORMAL
 FIREWORKS_SPARK
 FLAME 
-FOOTSTEP 
 HEART
 ITEM_CRACK
-ITEM_TAKE
 LAVA
 MOB_APPEARANCE 
 NOTE
@@ -46,7 +45,6 @@ SPELL_MOB
 SPELL_MOB_AMBIENT
 SPELL_WITCH
 SUSPENDED
-SUSPENDED_DEPTH
 TOWN_AURA
 VILLAGER_ANGRY
 VILLAGER_HAPPY
@@ -70,5 +68,13 @@ SPIT
 TOTEM
 ```
 
-
+## 1.13 Particle Effects
+```
+BUBBLE_COLUMN_UP
+BUBBLE_POP
+CURRENT_DOWN
+DOLPHIN
+NAUTILUS
+SQUID_INK
+```
 Go to the [top](#gadgetsmenu-particle-effects) of the page
