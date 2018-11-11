@@ -29,7 +29,7 @@ YELLOW
 
 ## Patterns
 ```
-  Pattern  Name             Alias
+  Pattern Name             Alias
     BASE                     b
     BORDER                   bo
     BRICKS                   bri
