@@ -48,8 +48,8 @@ Cosmetic-Item-Purchase:
     Cloaks: true
   # Reopen GUI menu after player purchase item.
   Reopen-GUI-Menu-After-Purchase: true
-  # This is the command when player purchase cosmetic items.
-  # This command is depends on your permission plugin.
+  # This is the player's order to buy cosmetics.
+  # This command depends on your permission plugin.
   Execute-Command: pex user {PLAYER} add {PERMISSION}
 
 # General settings.
@@ -81,13 +81,16 @@ Settings:
   # Warn: Send a warning message to the player and reject to equip cosmetic.
   # Drop: Drop the old item on the ground and equip cosmetic.
   Equip-Cosmetic-Item-To-Slot: WARN
+  # Sync player's selected cosmetics when they join the server.
+  # Set to 'false' to reduce server lag.
+  Sync-Cosmetics-On-Join: true
 
 # The menu selector settings.
 Menu-Item:
   # The name of the selector.
   Name: '&aGadgetsMenu'
   # The material of the selector.
-  Material: '399:0' 
+  Material: NETHER_STAR
   # Slot: 0-8
   Slot: 4
   # Should give player menu selector when they join the server.
@@ -138,10 +141,10 @@ Permission:
     # Sounds: https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds
     Play-Sound:
       Enabled: true
-      Sound: ENTITY_ENDERMEN_TELEPORT
+      Sound: ENTITY_ENDERMAN_TELEPORT
     Show-Custom-Item:
       Enabled: true
-      Material: '351:8'
+      Material: GRAY_DYE
  # When player have the permission of that item.
   Has-Permission:
     # Set to true will show the lore.
@@ -170,7 +173,7 @@ Back-To-Main-Menu:
 # Set to true will fill the blank slots of inventories with the item you set.
 Fill-Empty-Slot-With-Item:
   Enabled: false
-  Material: '160:15'
+  Material: BLACK_STAINED_GLASS_PANE
 
 # List of commands that won't work when equip a cosmetic.
 # Type commands in lowercase without slashes.
@@ -185,7 +188,7 @@ Check-Update: true
 Auto-Update: true
 
 # Do not edit this.
-Config-Version: 1.0.6
+Config-Version: 1.0.8
 ```
 
 
@@ -218,7 +221,7 @@ Hamburger:
   # The lore of the item.
   Lore:
   - 'This is a hat with'
-  - 'A Hamburger texture'
+  - 'A Hamburger texture.'
 ```
 
 ### How can I use colored item names?
@@ -232,7 +235,7 @@ You can find a list with all the sound names [here](https://github.com/OnlyNoobD
 ```
 Play-Sound:
   Enabled: true
-  Sound: ENTITY_ENDERMEN_TELEPORT
+  Sound: ENTITY_ENDERMAN_TELEPORT
 ```
 
 Go to the [top](#gadgetsmenu-configuration) of the page
