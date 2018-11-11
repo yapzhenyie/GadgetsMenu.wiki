@@ -46,6 +46,37 @@ Custom-Hats:
     # The lore of hat.
     Lore: ''
 
+  # This name will store in GadgetsMenu cache and use for mystery boxes, 
+  # so do not use the same name!
+  # The permission of the hat is 'gadgetsmenu.hats.steve'.
+  Sponge:
+
+    # The name of hat.
+    Name: '&aSponge Hat'
+
+    # The price of hat.
+    Mystery Dust: 12
+
+    # The rarity of the hat.
+    # Rarity: Common, Rare, Epic, Legendary
+    Rarity: Common
+
+    # The material of hat.
+    # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+    # Material Format: [Material]:[Material Data]
+    Material: SPONGE
+
+    # Set to true will able player's to equip it.
+    Enabled: false
+
+    # Can this hat found in mystery boxes?
+    CanBeFound: true
+
+    # Can player get this hat by purchasing it using mystery dust?
+    Purchasable: true
+
+    # The lore of hat.
+    Lore: ''
 ```
 
 ## How to get a player's skin texture?
