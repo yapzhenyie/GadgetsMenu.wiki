@@ -28,6 +28,7 @@ YELLOW
 ```
 
 ## Patterns
+```
   Pattern  Name             Alias
     BASE                     b
     BORDER                   bo
@@ -68,3 +69,4 @@ YELLOW
     TRIANGLE_TOP             tt
     TRIANGLES_BOTTOM         bts
     TRIANGLES_TOP            tts
+```
