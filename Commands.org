@@ -15,7 +15,7 @@
 |/gmenu help [page]|gadgetsmenu.commands.help|Prints GadgetsMenu help message.|Yes|
 |/gmenu main|none|Bring up Main Menu.|No|
 |/gmenu menu <cosmetic> [page]| none|Bring up specified menu.|No|
-|/gmenu namepet <name>|gadgetsmenu.commands.namepet|Name your pet.|No|
+|/gmenu namepet [player] <name>|gadgetsmenu.commands.namepet|Name your pet.|Yes|
 |/gmenu permission <cosmetic, commands> [page]|gadgetsmenu.commands.permission|Gives a list of all permissions.|Yes|
 |/gmenu purge t:<1d/1w/1m/1y>|gadgetsmenu.commands.purge|Remove inactive player data files.|Yes|
 |/gmenu reload|gadgetsmenu.commands.reload|Reload the plugin.|Yes|
