@@ -4,6 +4,9 @@ You need to follow this syntax no matter what server version you're using.
 - [Examples](#examples-top)
 - [Materials](#materials-top)
 
+----
+</p>
+
 ### Examples ([top](#material-syntax))
 
 - Material
