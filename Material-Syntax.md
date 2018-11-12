@@ -1,10 +1,10 @@
 # Material Syntax
 You need to follow this syntax no matter what server version you're using.
 
-- [Examples](#examples)
-- [Materials](#materials)
+- [Examples](#examples-top)
+- [Materials](#materials-top)
 
-## Examples
+## Examples ([top](#material-syntax))
 
 - Material
 ```
@@ -29,7 +29,7 @@ Material: 'POTION:8193'
 
 
 
-## Materials
+## Materials ([top](#material-syntax))
 ```
 ACACIA_BOAT
 ACACIA_BUTTON
