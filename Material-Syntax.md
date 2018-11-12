@@ -4,7 +4,7 @@ You need to follow this syntax no matter what server version you're using.
 - [Examples](#examples-top)
 - [Materials](#materials-top)
 
-## Examples ([top](#material-syntax))
+### Examples ([top](#material-syntax))
 
 - Material
 ```
@@ -29,7 +29,7 @@ Material: 'POTION:8193'
 
 
 
-## Materials ([top](#material-syntax))
+### Materials ([top](#material-syntax))
 ```
 ACACIA_BOAT
 ACACIA_BUTTON
