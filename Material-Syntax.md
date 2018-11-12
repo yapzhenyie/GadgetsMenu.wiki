@@ -12,6 +12,7 @@ You need to follow this syntax no matter what server version you're using.
 - Material
 ```
 # Material Format: [Material]:[Material Data]
+# [test](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Material-Syntax#materials-top)
 Material: RED_STAINED_GLASS_PANE
 ```
 
