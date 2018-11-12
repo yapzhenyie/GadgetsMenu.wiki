@@ -17,7 +17,7 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 
 ## Features
 - 135 Hats
-- 20 Particles
+- 21 Particles
 - 15 Suits
 - 45 Gadgets
 - 130 Pets
