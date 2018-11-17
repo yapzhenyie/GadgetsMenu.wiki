@@ -55,7 +55,7 @@ YELLOW
     SQUARE_BOTTOM_RIGHT      br
     SQUARE_TOP_LEFT          tl
     SQUARE_TOP_RIGHT         tr
-    STRAIGHT_CROSS           cs
+    STRAIGHT_CROSS           sc
     STRIPE_BOTTOM            bs
     STRIPE_CENTER            cs
     STRIPE_DOWNLEFT          dls
