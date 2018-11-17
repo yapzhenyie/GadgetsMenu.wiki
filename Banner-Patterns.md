@@ -60,7 +60,7 @@ YELLOW
     STRIPE_CENTER            cs
     STRIPE_DOWNLEFT          dls
     STRIPE_DOWNRIGHT         drs
-    STRIPE_LEFT              dls
+    STRIPE_LEFT              ls
     STRIPE_MIDDLE            ms
     STRIPE_RIGHT             rs
     STRIPE_SMALL             ss
