@@ -46,5 +46,40 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |locked_banners|Gets the amount of banners that player hasn't unlocked.|
 |locked_emotes|Gets the amount of emotes that player hasn't unlocked.|
 |locked_cloaks|Gets the amount of cloaks that player hasn't unlocked.|
+|total_size|Get the amount of the cosmetics.|
+|hats_size|Get the amount of the hats.|
+|animated_hats_size|Get the amount of the animated hats.|
+|particles_size|Get the amount of the particles.|
+|suits_size|Get the amount of the suits.|
+|gadgets_size|Get the amount of the gadgets.|
+|pets_size|Get the amount of the pets.|
+|morphs_size|Get the amount of the morphs.|
+|banners_size|Get the amount of the banners.|
+|emotes_size|Get the amount of the emotes.|
+|cloaks_size|Get the amount of the cloaks.|
+|unlocked_total_percentages|Get the percentages of cosmetics that player has unlocked.|
+|unlocked_hats_percentages|Get the percentages of hats that player has unlocked.|
+|unlocked_animated_hats_percentages|Get the percentages of animated hats that player has unlocked.|
+|unlocked_particles_percentages|Get the percentages of particles that player has unlocked.|
+|unlocked_suits_percentages|Get the percentages of gadgets that player has unlocked.|
+|unlocked_gadgets_percentages|Get the percentages of gadgets that player has unlocked.|
+|unlocked_pets_percentages|Get the percentages of pets that player has unlocked.|
+|unlocked_morphs_percentages|Get the percentages of morphs that player has unlocked.|
+|unlocked_banners_percentages|Get the percentages of banners that player has unlocked.|
+|unlocked_emotes_percentages|Get the percentages of emotes that player has unlocked.|
+|unlocked_cloaks_percentages|Get the percentages of cloaks that player has unlocked.|
+|selected_hat|Get the hat that player is equip.|
+|selected_animated_hat|Get the animated hat that player is equip.|
+|selected_particle|Get the particle that player is equip.|
+|selected_suit_helmet|Get the suit helmet that player is equip.|
+|selected_suit_chestplate|Get the suit chestplate that player is equip.|
+|selected_suit_leggings|Get the suit leggings that player is equip.|
+|selected_suit_boots|Get the suit boots that player is equip.|
+|selected_gadget|Get the gadget that player is equip.|
+|selected_pet|Get the pet that player is equip.|
+|selected_morph|Get the morph that player is equip.|
+|selected_banner|Get the morph that player is equip.|
+|selected_emote|Get the emote that player is equip.|
+|selected_cloak|Get the cloak that player is equip.|
 
 Go to the [top](#gadgetsmenu-placeholders) of the page
