@@ -14,6 +14,7 @@
 
 **Custom Cosmetic Items**  
 * [Custom Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats)  
+* [Custom Animated Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Animated-Hats)
 * [Custom Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles)  
 * [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)  
 * [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)  
