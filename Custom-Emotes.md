@@ -45,10 +45,10 @@ Custom-Emotes:
     # Set to true will able player's to equip it.
     Enabled: false
 
-    # Can this particle found in mystery boxes?
+    # Can this emote found in mystery boxes?
     CanBeFound: true
 
-    # Can player get this hat by purchasing it using mystery dust?
+    # Can player get this emote by purchasing it using mystery dust?
     Purchasable: true
 
     # How many ticks should wait before shows the next frame?
