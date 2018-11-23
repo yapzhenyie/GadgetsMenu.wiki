@@ -13,6 +13,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 - [Mystery Vault Animations](#mystery-vault-animations-gadgetsmenuanimations-top)
 - [Open Multiple Mystery Boxes](#open-multiple-mystery-boxes-gadgetsmenumultipleboxes-top)
 - [Hats](#hats-gadgetsmenuhats-top)
+- [Animated Hats](#animated-hats-gadgetsmenuanimatedhats-top)
 - [Particles](#particles-gadgetsmenuparticles-top)
 - [Suits](#suits-gadgetsmenusuits-top)
 - [Gadgets](#gadgets-gadgetsmenugadgets-top)
@@ -127,9 +128,12 @@ Allows a player to open specified mystery boxes.
 
 ### Hats (gadgetsmenu.hats.*) ([top](#gadgetsmenu-permissions))
 ```
- gadgetsmenu.hats.hamburger
+  gadgetsmenu.hats.hamburger
  gadgetsmenu.hats.chocolatedonut
  gadgetsmenu.hats.sandwich
+ gadgetsmenu.hats.blackchocolatebar
+ gadgetsmenu.hats.whitechocolatebar
+ gadgetsmenu.hats.candycane
  gadgetsmenu.hats.computer
  gadgetsmenu.hats.goldstevehead
  gadgetsmenu.hats.diamondstevehead
@@ -161,6 +165,7 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.singapore
  gadgetsmenu.hats.france
  gadgetsmenu.hats.spain
+ gadgetsmenu.hats.australia
  gadgetsmenu.hats.letter_a
  gadgetsmenu.hats.letter_b
  gadgetsmenu.hats.letter_c
@@ -204,15 +209,20 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.blaze
  gadgetsmenu.hats.enderman
  gadgetsmenu.hats.slime
+ gadgetsmenu.hats.magmacube
  gadgetsmenu.hats.ocelot
  gadgetsmenu.hats.enderdragon
  gadgetsmenu.hats.cavespider
+ gadgetsmenu.hats.ghast
  gadgetsmenu.hats.pigzombie
  gadgetsmenu.hats.chicken
  gadgetsmenu.hats.pig
  gadgetsmenu.hats.cow
+ gadgetsmenu.hats.mushroomcow
  gadgetsmenu.hats.squid
+ gadgetsmenu.hats.irongolem
  gadgetsmenu.hats.horse
+ gadgetsmenu.hats.herobine
  gadgetsmenu.hats.bird
  gadgetsmenu.hats.pokeball
  gadgetsmenu.hats.mario
@@ -221,15 +231,18 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.jake
  gadgetsmenu.hats.doge
  gadgetsmenu.hats.polarbear
+ gadgetsmenu.hats.rabbit
  gadgetsmenu.hats.koala
  gadgetsmenu.hats.bee
  gadgetsmenu.hats.clownfish
  gadgetsmenu.hats.ferret
  gadgetsmenu.hats.walrus
+ gadgetsmenu.hats.tiger
  gadgetsmenu.hats.monkey
  gadgetsmenu.hats.cactus
  gadgetsmenu.hats.duck
  gadgetsmenu.hats.earth
+ gadgetsmenu.hats.beachball
  gadgetsmenu.hats.snowglobe
  gadgetsmenu.hats.toaster
  gadgetsmenu.hats.cheese
@@ -251,8 +264,6 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.ghost
  gadgetsmenu.hats.scarecrow
  gadgetsmenu.hats.fox
- gadgetsmenu.hats.ghast
- gadgetsmenu.hats.candycane
  gadgetsmenu.hats.pug
  gadgetsmenu.hats.owl
  gadgetsmenu.hats.panda
@@ -261,6 +272,18 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.snowman
  gadgetsmenu.hats.reindeer
  gadgetsmenu.hats.shulker
+ gadgetsmenu.hats.turtle
+ gadgetsmenu.hats.solvedrubikscube
+ gadgetsmenu.hats.scrambledrubikscube
+ gadgetsmenu.hats.rainbowglitch
+```
+
+### Animated Hats (gadgetsmenu.animatedhats.*) ([top](#gadgetsmenu-permissions))
+```
+ gadgetsmenu.animatedhats.siren
+ gadgetsmenu.animatedhats.sammythecookie
+ gadgetsmenu.animatedhats.chromaslime
+ gadgetsmenu.animatedhats.colorblock
 ```
 
 ### Particles (gadgetsmenu.particles.*) ([top](#gadgetsmenu-permissions))
