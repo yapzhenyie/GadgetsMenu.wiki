@@ -113,6 +113,11 @@ playerManager.goBackToMainMenu();
 playerManager.openHatsMenu(page);
 ```
 
+## Open the animated hats menu
+```
+playerManager.openAnimatedHatsMenu(page);
+```
+
 ## Open the particles menu
 ```
 playerManager.openParticlesMenu(page);
@@ -196,6 +201,20 @@ playerManager.openCloaksMenu();
    * Unequip hat.
    */
    playerManager.unequipHat();
+```
+
+## Equip & Unequip Animatedhat
+```
+  /**
+   * Equip animated hat.
+   * @param type The AnimatedHatType.
+   */
+   playerManager.equipAnimatedHat(type);
+
+  /**
+   * Unequip animatedhat.
+   */
+   playerManager.unequipAnimatedHat();
 ```
 
 ## Equip & Unequip particle
