@@ -16,7 +16,8 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 <p> </p>
 
 ## Features
-- 135 Hats
+- 148 Hats
+- 4 Animated Hats
 - 21 Particles
 - 15 Suits
 - 45 Gadgets
@@ -30,6 +31,7 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 - Nameable pet
 - Purchase system
 - Customizable messages
+- Open Multiple Boxes at the same time
 - Supported Vault, PlayerPoints, CoinsAPI and more
 - Easy configuration (read [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config))
 - Supported Placeholders (Required [PlaceholderAPI](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders))
@@ -37,11 +39,11 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 - Often updates
 - Basic API
 - MySQL database
-- Compatible with 1.8~1.12 Spigot
+- Compatible with 1.8~1.13 Spigot
 - FREE
 
 ## Download
-Check the latest updates [here](https://www.spigotmc.org/resources/gadgetsmenu-1-8-1-12.10885/history).
+Check the latest updates [here](https://www.spigotmc.org/resources/gadgetsmenu-1-8-1-13.10885/history).
 
 ## Suggestions
 Do you think we're missing something? Suggest a new feature [here](https://github.com/OnlyNoobDied/GadgetsMenu/issues).
