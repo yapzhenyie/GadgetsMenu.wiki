@@ -29,3 +29,5 @@
 * [Texture Head](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Texture-Head)  
 * [Potions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Potions)  
 
+**Discord**
+[![Discord](https://discordapp.com/api/guilds/352732697971654657/widget.json)](https://discord.gg/hVhkMqh)  
