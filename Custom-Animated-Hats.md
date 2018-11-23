@@ -67,7 +67,7 @@ Custom-Animated-Hats:
 Let's say we have 5 frames: frame 1, 2, 3, 4, and 5.  
 The animation will be played as:  
 `1 -> 2 -> 3 -> 4 -> 5 -> 1 -> 2 -> 3 -> 4 -> 5`  
-The animation will repeat after completion follow the sequence. 
+The animation will repeat after completion follow by a sequence. 
 
 ## How to get a player's skin texture?
 You can get a player's skin texture using "Skin Texture finder".
