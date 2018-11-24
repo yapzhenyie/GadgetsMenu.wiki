@@ -128,7 +128,7 @@ Allows a player to open specified mystery boxes.
 
 ### Hats (gadgetsmenu.hats.*) ([top](#gadgetsmenu-permissions))
 ```
-  gadgetsmenu.hats.hamburger
+ gadgetsmenu.hats.hamburger
  gadgetsmenu.hats.chocolatedonut
  gadgetsmenu.hats.sandwich
  gadgetsmenu.hats.blackchocolatebar
