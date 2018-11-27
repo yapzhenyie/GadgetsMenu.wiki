@@ -148,7 +148,8 @@ Here is a sample of an URL
 ### Q: Non-op players can't open Mystery Vault?
  - "Set "spawn-protection" to '0' in your server.properties file"
 
-### Q: Why player unable to open mystery box?
+### Q: Why player unable to open Mystery Box?
  - Situation 1: Player do not have the permission to open that box. ([Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-boxes-gadgetsmenumysteryboxesopen-top))
  - Situation 2: Player do not have the permission to use that mystery vault animation. ([Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-vault-animations-gadgetsmenuanimations-top))
 
+### Q: Why player get Mystery Box randomly?
