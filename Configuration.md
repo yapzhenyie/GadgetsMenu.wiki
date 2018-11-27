@@ -57,35 +57,48 @@ Cosmetic-Item-Purchase:
 Settings:
   # The default pet's name.
   Default-Pet-Name: '&b{PLAYER}''s pet'
+  
   # The mystery dust amount of the player who join the server first time.
   Starting-Mystery-Dust: 0
+  
   # The maximum characters that player can set the pet name.
   Max-Pet-Name-Characters: 20
+  
   # The slot when player equip gadget, emote or morph.
   Gadget-Slot: 5
+  
   # The default self morph view setting.
   Default-Self-Morph-View: true
+  
   # Do you want to enable self morph view?
   Enabled-Self-Morph-View: true
+  
   # Auto equip cosmetic after player purchased.
   Auto-Equip-After-Purchase: true
+  
   # Auto equip cosmetic when player found loot from mystery box.
   Auto-Equip-On-Loot-Found: true
+  
   # Set to true will shows particle effect to everyone,
   # otherwise will only show to the player itself.
   Show-Particle-Effect-To-Everyone: true
+  
   # Set to true will shows cloak effect to everyone,
   # otherwise will only show to the player itself.
   Show-Cloak-Effect-To-Everyone: true
+  
   # Set to true will hide particle effect for vanished player.
   Hide-Particle-Effect-For-Vanished-Player: true
+  
   # Set to true will hide cloak effect for vanished player.
   Hide-Cloak-Effect-For-Vanished-Player: true
+  
   # Do action when player equip cosmetic.
   # Replace: Replace the old item with equipped cosmetic.
   # Warn: Send a warning message to the player and reject to equip cosmetic.
   # Drop: Drop the old item on the ground and equip cosmetic.
   Equip-Cosmetic-Item-To-Slot: WARN
+  
   # Sync player's selected cosmetics when they join the server.
   # Set to 'false' to reduce server lag.
   Sync-Cosmetics-On-Join: true
