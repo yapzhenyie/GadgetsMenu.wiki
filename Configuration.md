@@ -38,6 +38,7 @@ Cosmetic-Item-Purchase:
   # Set to true will allows player to purchase specified cosmetic.
   Enabled-Cosmetics:
     Hats: true
+    Animated Hats: true
     Particles: true
     Suits: true
     Gadgets: true
@@ -76,6 +77,10 @@ Settings:
   # Set to true will shows cloak effect to everyone,
   # otherwise will only show to the player itself.
   Show-Cloak-Effect-To-Everyone: true
+  # Set to true will hide particle effect for vanished player.
+  Hide-Particle-Effect-For-Vanished-Player: true
+  # Set to true will hide cloak effect for vanished player.
+  Hide-Cloak-Effect-For-Vanished-Player: true
   # Do action when player equip cosmetic.
   # Replace: Replace the old item with equipped cosmetic.
   # Warn: Send a warning message to the player and reject to equip cosmetic.
@@ -90,6 +95,7 @@ Menu-Item:
   # The name of the selector.
   Name: '&aGadgetsMenu'
   # The material of the selector.
+  # Material: https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Material-Syntax
   Material: NETHER_STAR
   # Slot: 0-8
   Slot: 4
@@ -115,6 +121,7 @@ Enabled-Worlds:
 # Set to true to disable it.
 Disabled-Cosmetics:
   Hats: false
+  Animated Hats: false
   Particles: false
   Suits: false
   Gadgets: false
@@ -161,6 +168,66 @@ Permission:
       Enabled: true
       Sound: ENTITY_EXPERIENCE_ORB_PICKUP
 
+# Discount the cost of an item when player purchase.
+Item-Cost-Discount:
+  # Set to true will enable item cost discount.
+  Enabled: true
+  # Which item do you want to enable item cost discount?
+  Discount:
+    Cosmetic-Item: true
+    Crafting-Mystery-Box: true
+  # You can add more discount rate by reference example.
+  Discount-Rates:
+    # The name of the discount group.
+    # The name is use for placeholder to get the cost after discount.
+    # Placeholder Syntax: {<name>_MYSTERY_DUST}
+    # Get the cost of that discount rate.
+    VIP:
+      # Higher numbers override.
+      Priority: 1
+      # The permission to granted discount.
+      Permission: gadgetsmenu.discount.VIP
+      # Discount rates.
+      Rate: 20
+      Lore:
+        Enough-Mystery-Dust:
+        - ''
+        - '&8&mRegular: {MYSTERY_DUST} Mystery Dust!'
+        - "&aVIP&7: &a{VIP_MYSTERY_DUST} &7Mystery Dust (&a20% &7OFF!) &e\u25C0"
+        - '&cMVP: {MVP_MYSTERY_DUST} Mystery Dust (40% OFF!)'
+        - ''
+        - '&7Your Cost: &a{VIP_MYSTERY_DUST} &7Mystery Dust'
+        - '&eClick to craft!'
+        Not-Enough-Mystery-Dust:
+        - ''
+        - '&8&mRegular: {MYSTERY_DUST} Mystery Dust!'
+        - "&aVIP&7: &a{VIP_MYSTERY_DUST} &7Mystery Dust (&a20% &7OFF!) &e\u25C0"
+        - '&cMVP: {MVP_MYSTERY_DUST} Mystery Dust (40% OFF!)'
+        - ''
+        - '&7Your Cost: &c{VIP_MYSTERY_DUST} &7Mystery Dust'
+        - '&cYou need &b{SURPLUS_MYSTERY_DUST} &cmore mystery dust!'
+    MVP:
+      Priority: 2
+      Permission: gadgetsmenu.discount.MVP
+      Rate: 40
+      Lore:
+        Enough-Mystery-Dust:
+        - ''
+        - '&8&mRegular: {MYSTERY_DUST} Mystery Dust!'
+        - '&8&mVIP: {VIP_MYSTERY_DUST} Mystery Dust (20% OFF!)'
+        - "&bMVP&7: &a{MVP_MYSTERY_DUST} &7Mystery Dust (&a40% &7OFF!) &e\u25C0"
+        - ''
+        - '&7Your Cost: &a{MVP_MYSTERY_DUST} &7Mystery Dust'
+        - '&eClick to craft!'
+        Not-Enough-Mystery-Dust:
+        - ''
+        - '&8&mRegular: {MYSTERY_DUST} Mystery Dust!'
+        - '&8&mVIP: {VIP_MYSTERY_DUST} Mystery Dust (20% OFF!)'
+        - "&bMVP&7: &a{MVP_MYSTERY_DUST} &7Mystery Dust (&a40% &7OFF!) &e\u25C0"
+        - ''
+        - '&7Your Cost: &a{MVP_MYSTERY_DUST} &7Mystery Dust'
+        - '&cYou need &b{SURPLUS_MYSTERY_DUST} &cmore mystery dust!'
+
 # When player clicks 'Go Back' button will execute these commands.
 # If you enabled this option, it won't open the main menu of GadgetsMenu.
 # Variables: {PLAYER}
@@ -188,7 +255,7 @@ Check-Update: true
 Auto-Update: true
 
 # Do not edit this.
-Config-Version: 1.0.8
+Config-Version: 1.0.9
 ```
 
 
