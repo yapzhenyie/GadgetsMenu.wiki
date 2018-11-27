@@ -21,6 +21,7 @@ Cosmetic-Item-Purchase:
   # Set to true will allows player to purchase specified cosmetic.
   Enabled-Cosmetics:
     Hats: true
+    Animated Hats: true
     Particles: true
     Suits: true
     Gadgets: true
