@@ -1,19 +1,19 @@
-Mystery box just like loot box. You can find cosmetic items in mystery boxes.
+Mystery Box just like loot box. You can find cosmetic items in mystery boxes.
 
 There variety of mystery box.
-1. Crafted Mystery Box
-1. Gifted Mystery Box
-1. Mystery Box
+1. *Crafted Mystery Box*
+1. *Gifted Mystery Box*
+1. *Mystery Box*
 
-In mystery box, there're 4 types of rarity.
-1. Common
-1. Rare
-1. Epic
-1. Legendary
-Every mystery box has different quality. The higher quality may have more chance to get a good loot.
+In Mystery Box, there're 4 types of rarity.
+1. *Common*
+1. *Rare*
+1. *Epic*
+1. *Legendary*
+Every Mystery Box has different quality. The higher quality may have more chance to get a good loot.
 
 First, you need to create a Mystery Vault that allows player to open mystery box.
-To create Mystery Vault, you need to execute this command "/gmysteryboxes mode add-vault <name>" and looking at a block.
+To create Mystery Vault, you need to execute this command "/gmysteryboxes mode add-vault <name>" by looking at a block.
 
 Secondly, you need to setup the command that depends on your permission plugin.
 LINK
