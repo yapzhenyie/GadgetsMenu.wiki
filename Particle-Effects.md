@@ -11,7 +11,7 @@ These are the particle effects supported in GadgetsMenu.</p>
 
  
 ## 1.8 Particle Effects
-If you using spigot 1.8, you are not able to use 1.9 particle effects or higher.
+If you're using spigot 1.8, you are not able to use 1.9+ particle effects.
 ```
 BARRIER
 BLOCK_CRACK
