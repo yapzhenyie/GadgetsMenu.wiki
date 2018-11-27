@@ -17,6 +17,7 @@ Every Mystery Box has different quality. The higher quality may have more chance
 First, you need to create a Mystery Vault that allows player to open mystery box. </p>
 To create Mystery Vault, you need to execute this command "/gmysteryboxes mode add-vault <name>" by looking at a block.
 <p> </p>
+
 Secondly, you need to setup the command that depends on your permission plugin.
 [LINK](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions#q-what-is-the-problem-when-player-failed-to-get-cosmetics-item-from-opening-mystery-boxes-or-purchase-it-using-mystery-dust)
 <p> </p>
