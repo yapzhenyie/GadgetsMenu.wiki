@@ -14,7 +14,7 @@ In Mystery Box, there're 4 types of rarity.
 Every Mystery Box has different quality. The higher quality may have more chance to get a good loot.
 
 <p> </p>
-First, you need to create a Mystery Vault that allows player to open mystery box. </p>
+First, you need to create a Mystery Vault that allows player to open mystery box.<p> </p>
 To create Mystery Vault, you need to execute this command "/gmysteryboxes mode add-vault <name>" by looking at a block.
 <p> </p>
 
