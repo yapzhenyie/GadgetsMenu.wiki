@@ -38,7 +38,7 @@ Custom-Emotes:
       Enabled: false
       Text: ''
 
-    # This is the texture of the hat that are stored in Mojang's database.
+    # This is the texture of the head that are stored in Mojang's database.
     # Simply paste the url right here.
     Texture: 60c432cbc490a8af6e9dfeb28095c0a0ec79fff705fb184674d1e743bd05baa
 
