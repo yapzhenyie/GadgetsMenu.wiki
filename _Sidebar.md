@@ -9,7 +9,7 @@
 
 **Features**  
 * [Cosmetic Item Purchase](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Cosmetic-Item-Purchase)
-* [Item Cost Discount (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+* [Item Cost Discount (CS)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
 * [Mystery Boxes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Mystery-Boxes)
 * [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 
