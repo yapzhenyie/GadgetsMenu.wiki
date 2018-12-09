@@ -153,3 +153,26 @@ Here is a sample of an URL
  - Situation 2: Player do not have the permission to use that mystery vault animation. ([Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-vault-animations-gadgetsmenuanimations-top))
 
 ### Q: Why player get Mystery Box randomly?
+ - There's a mystery box reward system which give player's mystery boxes.
+ - You can find this in `mystery boxes.yml` file.
+```
+  Mystery-Boxes-Reward:
+    Enabled: true
+    Chance-To-Get-Mystery-Box: 60
+    Chance:
+      One-Star: 5
+      Two-Star: 10
+      Three-Star: 60
+      Four-Star: 20
+      Five-Star: 5
+    Play-Time:
+      Hours: 0
+      Minutes: 60
+      Seconds: 0
+    Message:
+      One-Star: '&fYou found a &e✰&7✰✰✰✰ &fMystery Box!'
+      Two-Star: '&fYou found a &e✰✰&7✰✰✰ &fMystery Box!'
+      Three-Star: '&fYou found a &e✰✰✰&7✰✰ &fMystery Box!'
+      Four-Star: '&fYou found a &e✰✰✰✰&7✰ &fMystery Box!'
+      Five-Star: '&fYou found a &e✰✰✰✰✰ &fMystery Box!'
+```
