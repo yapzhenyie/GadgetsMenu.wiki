@@ -85,11 +85,11 @@ or send money(Pay for goods or services) via paypal to this email: yapzhenyie201
 
 ## Screenshots
 Main Page: </p>
-![Main Page](http://i.imgur.com/oo5LcHb.png)
+![Main Page](https://i.imgur.com/a6mJX0T.png)
 <p> </p>
 
 Hats: </p>
-![Hats](http://i.imgur.com/cCj6BgG.png)
+![Hats](https://i.imgur.com/F7wOqVg.png)
 <p> </p>
 
 Particles: </p>
@@ -117,10 +117,10 @@ Banners: </p>
 <p> </p>
 
 Emotes: </p>
-![Emotes](https://i.imgur.com/kRRH9Oq.png)
+![Emotes](https://i.imgur.com/MibemIL.png)
 <p> </p>
 
 Cloaks: </p>
-![Cloaks](https://i.imgur.com/jUfKECo.png)
+![Cloaks](https://i.imgur.com/fLVtLMl.png)
 
 Go to the [top](#gadgetsmenu-wiki) of the page
