@@ -18,6 +18,7 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 - [Suits](#suits-gadgetsmenusuits-top)
 - [Gadgets](#gadgets-gadgetsmenugadgets-top)
 - [Pets](#pets-gadgetsmenupets-top)
+- [Miniatures](#miniatures-gadgetsmenuminiatures-top)
 - [Morphs](#morphs-gadgetsmenumorphs-top)
 - [Banners](#banners-gadgetsmenubanners-top)
 - [Emotes](#emotes-gadgetsmenuemotes-top)
@@ -37,10 +38,12 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 ### Cosmetics (gadgetsmenu.cosmetics.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.hats.*
+ gadgetsmenu.animatedhats.*
  gadgetsmenu.particles.*
  gadgetsmenu.suits.*
  gadgetsmenu.gadgets.*
  gadgetsmenu.pets.*
+ gadgetsmenu.miniatures.*
  gadgetsmenu.morphs.*
  gadgetsmenu.banners.*
  gadgetsmenu.emotes.*
@@ -634,6 +637,29 @@ Visual
    gadgetsmenu.pets.babygrayllama
    gadgetsmenu.pets.whitellama
    gadgetsmenu.pets.babywhitellama
+```
+
+### Miniatures (gadgetsmenu.miniatures.*) ([top](#gadgetsmenu-permissions))
+```
+ gadgetsmenu.miniatures.doge
+ gadgetsmenu.miniatures.mrsmiley
+ gadgetsmenu.miniatures.devil
+ gadgetsmenu.miniatures.astronaut
+ gadgetsmenu.miniatures.zombie
+ gadgetsmenu.miniatures.enderman
+ gadgetsmenu.miniatures.irongolem
+ gadgetsmenu.miniatures.witch
+ gadgetsmenu.miniatures.swampmonster
+ gadgetsmenu.miniatures.scarecrow
+ gadgetsmenu.miniatures.clown
+ gadgetsmenu.miniatures.ghost
+ gadgetsmenu.miniatures.grimreaper
+ gadgetsmenu.miniatures.miner
+ gadgetsmenu.miniatures.santa
+ gadgetsmenu.miniatures.reindeer
+ gadgetsmenu.miniatures.lantern
+ gadgetsmenu.miniatures.present
+ gadgetsmenu.miniatures.snowglobe
 ```
 
 ### Morphs (gadgetsmenu.morphs.*) ([top](#gadgetsmenu-permissions))
