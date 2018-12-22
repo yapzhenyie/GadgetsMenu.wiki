@@ -12,7 +12,7 @@ You need to follow this syntax no matter what server version you're using.
 - Material
 ```
 # Material Format: [Material]:[Material Data]
-# Only the material type that show at the below are available to use.
+# Only the material types that show at the below are available to use.
 Material: RED_STAINED_GLASS_PANE
 ```
 
