@@ -141,6 +141,8 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.goldstevehead
  gadgetsmenu.hats.diamondstevehead
  gadgetsmenu.hats.emeraldstevehead
+ gadgetsmenu.hats.goldblock
+ gadgetsmenu.hats.diamondblock
  gadgetsmenu.hats.scared
  gadgetsmenu.hats.angel
  gadgetsmenu.hats.embarrassed
@@ -155,6 +157,8 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.mustache
  gadgetsmenu.hats.bigsmile
  gadgetsmenu.hats.smile
+ gadgetsmenu.hats.neutral
+ gadgetsmenu.hats.fallinlove
  gadgetsmenu.hats.netherlands
  gadgetsmenu.hats.norway
  gadgetsmenu.hats.sweden
@@ -169,6 +173,7 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.france
  gadgetsmenu.hats.spain
  gadgetsmenu.hats.australia
+ gadgetsmenu.hats.china
  gadgetsmenu.hats.letter_a
  gadgetsmenu.hats.letter_b
  gadgetsmenu.hats.letter_c
@@ -195,6 +200,32 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.letter_x
  gadgetsmenu.hats.letter_y
  gadgetsmenu.hats.letter_z
+ gadgetsmenu.hats.rainbowletter_a
+ gadgetsmenu.hats.rainbowletter_b
+ gadgetsmenu.hats.rainbowletter_c
+ gadgetsmenu.hats.rainbowletter_d
+ gadgetsmenu.hats.rainbowletter_e
+ gadgetsmenu.hats.rainbowletter_f
+ gadgetsmenu.hats.rainbowletter_g
+ gadgetsmenu.hats.rainbowletter_h
+ gadgetsmenu.hats.rainbowletter_i
+ gadgetsmenu.hats.rainbowletter_j
+ gadgetsmenu.hats.rainbowletter_k
+ gadgetsmenu.hats.rainbowletter_l
+ gadgetsmenu.hats.rainbowletter_m
+ gadgetsmenu.hats.rainbowletter_n
+ gadgetsmenu.hats.rainbowletter_o
+ gadgetsmenu.hats.rainbowletter_p
+ gadgetsmenu.hats.rainbowletter_q
+ gadgetsmenu.hats.rainbowletter_r
+ gadgetsmenu.hats.rainbowletter_s
+ gadgetsmenu.hats.rainbowletter_t
+ gadgetsmenu.hats.rainbowletter_u
+ gadgetsmenu.hats.rainbowletter_v
+ gadgetsmenu.hats.rainbowletter_w
+ gadgetsmenu.hats.rainbowletter_x
+ gadgetsmenu.hats.rainbowletter_y
+ gadgetsmenu.hats.rainbowletter_z
  gadgetsmenu.hats.number_0
  gadgetsmenu.hats.number_1
  gadgetsmenu.hats.number_2
@@ -209,6 +240,18 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.symbol_poundkey
  gadgetsmenu.hats.symbol_question
  gadgetsmenu.hats.symbol_exclamation
+ gadgetsmenu.hats.aquarius
+ gadgetsmenu.hats.pisces
+ gadgetsmenu.hats.aries
+ gadgetsmenu.hats.taurus
+ gadgetsmenu.hats.gemini
+ gadgetsmenu.hats.cancer
+ gadgetsmenu.hats.leo
+ gadgetsmenu.hats.virgo
+ gadgetsmenu.hats.libra
+ gadgetsmenu.hats.scorpio
+ gadgetsmenu.hats.sagittarius
+ gadgetsmenu.hats.capricorn
  gadgetsmenu.hats.blaze
  gadgetsmenu.hats.enderman
  gadgetsmenu.hats.slime
@@ -229,10 +272,12 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.bird
  gadgetsmenu.hats.pokeball
  gadgetsmenu.hats.mario
+ gadgetsmenu.hats.nurse
  gadgetsmenu.hats.freddyfazbear
  gadgetsmenu.hats.bonnie
  gadgetsmenu.hats.jake
  gadgetsmenu.hats.doge
+ gadgetsmenu.hats.cooldoge
  gadgetsmenu.hats.polarbear
  gadgetsmenu.hats.rabbit
  gadgetsmenu.hats.koala
@@ -265,6 +310,8 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.pirate
  gadgetsmenu.hats.odin
  gadgetsmenu.hats.ghost
+ gadgetsmenu.hats.skull
+ gadgetsmenu.hats.pumpkin
  gadgetsmenu.hats.scarecrow
  gadgetsmenu.hats.fox
  gadgetsmenu.hats.pug
@@ -279,6 +326,7 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.hats.solvedrubikscube
  gadgetsmenu.hats.scrambledrubikscube
  gadgetsmenu.hats.rainbowglitch
+ gadgetsmenu.hats.pacman
 ```
 
 ### Animated Hats (gadgetsmenu.animatedhats.*) ([top](#gadgetsmenu-permissions))
@@ -287,6 +335,8 @@ Allows a player to open specified mystery boxes.
  gadgetsmenu.animatedhats.sammythecookie
  gadgetsmenu.animatedhats.chromaslime
  gadgetsmenu.animatedhats.colorblock
+ gadgetsmenu.animatedhats.joethepenguin
+ gadgetsmenu.animatedhats.cometthereindeer
 ```
 
 ### Particles (gadgetsmenu.particles.*) ([top](#gadgetsmenu-permissions))
@@ -656,9 +706,12 @@ Visual
  gadgetsmenu.miniatures.grimreaper
  gadgetsmenu.miniatures.miner
  gadgetsmenu.miniatures.santa
+ gadgetsmenu.miniatures.snowman
  gadgetsmenu.miniatures.reindeer
  gadgetsmenu.miniatures.lantern
  gadgetsmenu.miniatures.present
+ gadgetsmenu.miniatures.globe
+ gadgetsmenu.miniatures.mars
  gadgetsmenu.miniatures.snowglobe
 ```
 
@@ -693,7 +746,14 @@ Visual
  gadgetsmenu.banners.redpool
  gadgetsmenu.banners.pengu
  gadgetsmenu.banners.pug
+ gadgetsmenu.banners.tryhard
+ gadgetsmenu.banners.pumpkin
+ gadgetsmenu.banners.crown
+ gadgetsmenu.banners.firecreeper
+ gadgetsmenu.banners.portal
+ gadgetsmenu.banners.rainbowwall
  gadgetsmenu.banners.skullking
+ gadgetsmenu.banners.devourer
 ```
 
 ### Emotes (gadgetsmenu.emotes.*) ([top](#gadgetsmenu-permissions))
@@ -728,6 +788,7 @@ Visual
  gadgetsmenu.cloaks.shaman
  gadgetsmenu.cloaks.firerings
  gadgetsmenu.cloaks.scanner
+ gadgetsmenu.cloaks.archangel
 ```
 
 Go to the [top](#gadgetsmenu-permissions) of the page
