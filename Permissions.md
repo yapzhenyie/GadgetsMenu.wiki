@@ -332,11 +332,13 @@ Allows a player to open specified mystery boxes.
 ### Animated Hats (gadgetsmenu.animatedhats.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.animatedhats.siren
+ gadgetsmenu.animatedhats.trafficlight
  gadgetsmenu.animatedhats.sammythecookie
  gadgetsmenu.animatedhats.chromaslime
  gadgetsmenu.animatedhats.colorblock
  gadgetsmenu.animatedhats.joethepenguin
  gadgetsmenu.animatedhats.cometthereindeer
+ gadgetsmenu.animatedhats.brokentv
 ```
 
 ### Particles (gadgetsmenu.particles.*) ([top](#gadgetsmenu-permissions))
