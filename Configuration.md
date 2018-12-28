@@ -43,62 +43,64 @@ Cosmetic-Item-Purchase:
     Suits: true
     Gadgets: true
     Pets: true
+    Miniatures: true
     Morphs: true
     Banners: true
     Emotes: true
     Cloaks: true
   # Reopen GUI menu after player purchase item.
   Reopen-GUI-Menu-After-Purchase: true
-  # This is the player's order to buy cosmetics.
-  # This command depends on your permission plugin.
-  Execute-Command: pex user {PLAYER} add {PERMISSION}
 
 # General settings.
 Settings:
   # The default pet's name.
   Default-Pet-Name: '&b{PLAYER}''s pet'
-  
+
   # The mystery dust amount of the player who join the server first time.
   Starting-Mystery-Dust: 0
-  
+
   # The maximum characters that player can set the pet name.
   Max-Pet-Name-Characters: 20
-  
+
   # The slot when player equip gadget, emote or morph.
   Gadget-Slot: 5
-  
+
+  # The default value of Mystery Vault animation.
+  # The value of the player who join the server first time.
+  Default-Mystery-Vault-Animation: NORMAL
+
   # The default self morph view setting.
   Default-Self-Morph-View: true
-  
+
   # Do you want to enable self morph view?
   Enabled-Self-Morph-View: true
-  
+
   # Auto equip cosmetic after player purchased.
   Auto-Equip-After-Purchase: true
-  
+
   # Auto equip cosmetic when player found loot from mystery box.
   Auto-Equip-On-Loot-Found: true
-  
+
   # Set to true will shows particle effect to everyone,
   # otherwise will only show to the player itself.
   Show-Particle-Effect-To-Everyone: true
-  
+
   # Set to true will shows cloak effect to everyone,
   # otherwise will only show to the player itself.
   Show-Cloak-Effect-To-Everyone: true
-  
+
   # Set to true will hide particle effect for vanished player.
   Hide-Particle-Effect-For-Vanished-Player: true
-  
+
   # Set to true will hide cloak effect for vanished player.
   Hide-Cloak-Effect-For-Vanished-Player: true
-  
+
   # Do action when player equip cosmetic.
   # Replace: Replace the old item with equipped cosmetic.
   # Warn: Send a warning message to the player and reject to equip cosmetic.
   # Drop: Drop the old item on the ground and equip cosmetic.
   Equip-Cosmetic-Item-To-Slot: WARN
-  
+
   # Sync player's selected cosmetics when they join the server.
   # Set to 'false' to reduce server lag.
   Sync-Cosmetics-On-Join: true
@@ -139,6 +141,7 @@ Disabled-Cosmetics:
   Suits: false
   Gadgets: false
   Pets: false
+  Miniatures: false
   Morphs: false
   Banners: false
   Emotes: false
@@ -260,15 +263,32 @@ Fill-Empty-Slot-With-Item:
 Disabled-Commands:
 - hat
 
+# Anti Lag System.
+# Activate these actions if server TPS is below the minimum TPS.
+Anti-Lag:
+  Enabled: false
+  Minimum-TPS: 17
+  Action:
+    # Unequip online players cosmetics.
+    Clear-Cosmetics: true
+    # Disable the usage of cosmetics.
+    Disable-Usage: true
+
+# Player does not allow to use cosmetics in these regions.
+Blacklisted-Regions:
+- region1
+- region2
+- region3
+
 # Check for updates if you set to true.
 Check-Update: true
 
 # Set to true will automatic download 
 # the latest plugin when it's released.
-Auto-Update: true
+Auto-Update: false
 
 # Do not edit this.
-Config-Version: 1.0.9
+Config-Version: 1.0.11
 ```
 
 
