@@ -31,6 +31,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |unlocked_suits|Gets the amount of suits that player has unlocked.|
 |unlocked_gadgets|Gets the amount of gadgets that player has unlocked.|
 |unlocked_pets|Gets the amount of pets that player has unlocked.|
+|unlocked_miniatures|Gets the amount of miniatures that player has unlocked.|
 |unlocked_morphs|Gets the amount of morphs that player has unlocked.|
 |unlocked_banners|Gets the amount of banners that player has unlocked.|
 |unlocked_emotes|Gets the amount of emotes that player has unlocked.|
@@ -42,6 +43,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |locked_suits|Gets the amount of suits that player hasn't unlocked.|
 |locked_gadgets|Gets the amount of gadgets that player hasn't unlocked.|
 |locked_pets|Gets the amount of pets that player hasn't unlocked.|
+|locked_miniatures|Gets the amount of miniaturesthat player hasn't unlocked.|
 |locked_morphs|Gets the amount of pets that player hasn't unlocked.|
 |locked_banners|Gets the amount of banners that player hasn't unlocked.|
 |locked_emotes|Gets the amount of emotes that player hasn't unlocked.|
@@ -53,6 +55,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |suits_size|Get the amount of the suits.|
 |gadgets_size|Get the amount of the gadgets.|
 |pets_size|Get the amount of the pets.|
+|miniatures_size|Get the amount of the miniatures.|
 |morphs_size|Get the amount of the morphs.|
 |banners_size|Get the amount of the banners.|
 |emotes_size|Get the amount of the emotes.|
@@ -62,6 +65,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |unlocked_animated_hats_percentages|Get the percentages of animated hats that player has unlocked.|
 |unlocked_particles_percentages|Get the percentages of particles that player has unlocked.|
 |unlocked_suits_percentages|Get the percentages of gadgets that player has unlocked.|
+|unlocked_miniatures_percentages|Get the percentages of miniatures that player has unlocked.|
 |unlocked_gadgets_percentages|Get the percentages of gadgets that player has unlocked.|
 |unlocked_pets_percentages|Get the percentages of pets that player has unlocked.|
 |unlocked_morphs_percentages|Get the percentages of morphs that player has unlocked.|
@@ -77,6 +81,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |selected_suit_boots|Get the suit boots that player is equip.|
 |selected_gadget|Get the gadget that player is equip.|
 |selected_pet|Get the pet that player is equip.|
+|selected_miniature|Get the miniature that player is equip.|
 |selected_morph|Get the morph that player is equip.|
 |selected_banner|Get the morph that player is equip.|
 |selected_emote|Get the emote that player is equip.|
