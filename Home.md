@@ -85,11 +85,15 @@ or send money(Pay for goods or services) via paypal to this email: yapzhenyie201
 
 ## Screenshots
 Main Page: </p>
-![Main Page](https://i.imgur.com/a6mJX0T.png)
+![Main Page](https://i.imgur.com/IJCJob0.png)
 <p> </p>
 
 Hats: </p>
-![Hats](https://i.imgur.com/F7wOqVg.png)
+![Hats](https://i.imgur.com/qUZQLOT.png)
+<p> </p>
+
+Animated Hats: </p>
+![Animated Hats](https://i.imgur.com/x05wjTZ.png)
 <p> </p>
 
 Particles: </p>
@@ -108,12 +112,16 @@ Pets: </p>
 ![Pets](https://i.imgur.com/3fbKAZI.png)
 <p> </p>
 
+Miniatures </p>
+![Miniatures](https://i.imgur.com/dqr0ZPX.png)
+<p> </p>
+
 Morphs: </p>
 ![Morphs](http://i.imgur.com/r5sM6YE.png)
 <p> </p>
 
 Banners: </p>
-![Banners](http://i.imgur.com/Pd8UvFI.png)
+![Banners](https://i.imgur.com/xF0GpKF.png)
 <p> </p>
 
 Emotes: </p>
@@ -121,6 +129,6 @@ Emotes: </p>
 <p> </p>
 
 Cloaks: </p>
-![Cloaks](https://i.imgur.com/fLVtLMl.png)
+![Cloaks](https://i.imgur.com/mSrUlCl.png)
 
 Go to the [top](#gadgetsmenu-wiki) of the page
