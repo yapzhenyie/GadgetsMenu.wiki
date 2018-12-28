@@ -1,4 +1,78 @@
 # GadgetsMenu Changelog
+  - 4.3.1  ([top](#gadgetsmenu-changelog))
+    - Fixed ISSUES-634 - Item purchase system broken if no discount.
+  - 4.3.0  ([top](#gadgetsmenu-changelog))
+    - Added Animated Hats. YEAHHH!!:LOL:
+    - Added 4 Animated Hats.
+    - Added new placeholders.
+    - Added 13 Hats.
+    - Added an option to hide particle effect & cloak effect for vanished player.
+    - 'CUSTOM_MATERIAL2' has been removed from the plugin and main menu file.
+    - Modified Cowboy gadget.
+    - Change the way to access MySQL data. (Please inform me if you have lag issue)
+    - You can now modify cosmetics item material.
+    - You can now rename Scarecrow Jack o Lantern display name in config.
+    - Updated Metrics.
+    - Crafting Mystery Boxes lore has been reset due to format changes.
+    - Purchasing cosmetic items and crafting mystery box is now able to discount the cost with 'item cost discount' in config.yml file.
+    - You can now give offline player mystery boxes.
+    - Fixed ISSUES-619 - SQLException occur every 8 minutes.
+    - Fixed ISSUES-624 - Halloween animation mini block facing the wrong direction.
+    - Fixed ISSUES-626 - Tic Tac Toc Gadget stopped when more than 2 groups of players playing.
+    - Fixed ISSUES-627 - "Go back" button and "Previous Page" button collide in 1.8 server caused both buttons not function correctly.
+    - Fixed ISSUES-629 - Players able to pass through the worldborder with Teleport Stick Gadget.
+    - Fixed ISSUES-630 - The first recent loot shows nothing instead of shows 'none' while using MySQL.
+    - Fixed bug - Unable to remove flower(Flower Giver Gadget) under some condition.
+    - Fixed bug - 'Normal' & 'Crafting' mystery vault animation sounds weird.
+    - Fixed bug - Server timezone being changed when player craft mystery box.
+    - Fixed bug - Flower Giver Gadget and Tic Tac Toe Gadget no longer need to pointing target player head to send request.
+  - 4.2.3  ([top](#gadgetsmenu-changelog))
+    - Display 'none' instead of display nothing when player no recent loot has found.
+    - Fixed ISSUES-614 - Cowboy gadget able to ride vanished player.
+    - Fixed ISSUES-616 - MobGun gadget items does not according to the launched mob.
+    - Fixed ISSUES-617 - Mystery Vault holograms shows the same amount of the mystery boxes to players.
+    - Fixed bug - Occur NoSuchFieldError: entityList when using paper server.
+    - Fixed some minor bugs.
+  - 4.2.2  ([top](#gadgetsmenu-changelog))
+    - Fixed some minor bugs.
+  - 4.2.1  ([top](#gadgetsmenu-changelog))
+    - Fixed bug - Occur MySQLSyntaxErrorException while enabling MySQL.
+  - 4.2.0  ([top](#gadgetsmenu-changelog))
+    - Added 1.13 support. (BETA)
+    - ISSUES-547 - Added Akarin support.
+    - ISSUES-588 - Custom hats are now supported normal material block.
+    - Added an option to set Teleport Stick gadget range.
+    - "/gmenu namepet" command are now able to execute from console.
+    - Material format has changed, you need to follow the new format no matter what version you're using.
+    - Command block are now available to execute "/gmenu" commands.
+    - Mystery Boxes broadcast messages only send to worlds that are enabled in config instead of all worlds.
+    - Fixed ISSUES-568 - Memory leaks while using MySQL.
+    - Fixed ISSUES-584 - Player glitch in the wool block while Trampoline gadget activated nearby the player.
+    - Fixed ISSUES-586 - MobGun Gadget occur error while spawning witch.
+    - Fixed ISSUES-587 - Some gadget items shown lore in player's inventory when selected.
+    - Fixed ISSUES-589 - Display banner lore in player's inventory when selected.
+    - Fixed ISSUES-597 - When "Able-To-Move" set to true, player still unable to move menu selector.
+    - Fixed ISSUES-602 - Gadget categories item does not unlock when player had one of the gadget.
+    - Fixed ISSUES-603 - Player able to open any type of Mystery Box when open multiple boxes at once.
+    - Fixed ISSUES-605 - Cooldown with suits not working.
+    - Fixed ISSUES-610 - Custom mob name in MobGun gadget does not appear in action bar.
+    - Fixed ISSUES-611 - Occur IllegalStateException while resetting gadget.
+    - Fixed a bunch of minor bugs.
+  - 4.1.23  ([top](#gadgetsmenu-changelog))
+    - Fixed ISSUES-573 - Occur error when player switching world.
+    - Fixed ISSUES-596 - "/gmb giveall 1 c:(1:40,2:30,3:25,4:15,5:10)" command not working.
+  - 4.1.22  ([top](#gadgetsmenu-changelog))
+    - Added an option to execute custom command when player found a loot that he already have.
+    - Added an option to modify mystery vault menu items slot.
+    - Fixed ISSUES-560 - More than one player can open boxes at the same time.
+    - Fixed bug - Occur IllegalStateException when unequip gadget.
+  - 4.1.21  ([top](#gadgetsmenu-changelog))
+    - Added an option to disable sync selected cosmetics on player join.
+    - Fixed ISSUES-555 - Items can be duplicated while in Creative mode.
+    - Fixed bug - Plugin doesn't load on startup. (Only affect the servers who using Turkish.)
+  - 4.1.20  ([top](#gadgetsmenu-changelog))
+    - Fixed ISSUES-548 - JSON message not working on spigot 1.11 and 1.12.
+    - Fixed bug - Occur error when some mystery vault animations disabled in config.
   - 4.1.19  ([top](#gadgetsmenu-changelog))
     - Fixed bug - mysterybox give command not working. (since version 4.1.17)
   - 4.1.18  ([top](#gadgetsmenu-changelog))
