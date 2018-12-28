@@ -10,6 +10,7 @@
 |Command|Permission|Description|Usable in Console?| 
 |-+-+-|
 |/gmenu about|gadgetsmenu.commands.about|About the plugin.|Yes|
+|/gmenu addperm <cosmetic> <type> <player>|gadgetsmenu.commands.addpermission|Give player's permission to access cosmetic items.|Yes|
 |/gmenu checkupdate|gadgetsmenu.commands.checkupdate|Check latest version of plugin.|Yes|
 |/gmenu equip <cosmetic> <type> [player]|gadgetsmenu.commands.equip|Equip the cosmetic specified for the player.|No|
 |/gmenu help [page]|gadgetsmenu.commands.help|Prints GadgetsMenu help message.|Yes|
@@ -19,8 +20,10 @@
 |/gmenu permission <cosmetic, commands> [page]|gadgetsmenu.commands.permission|Gives a list of all permissions.|Yes|
 |/gmenu purge t:<1d/1w/1m/1y>|gadgetsmenu.commands.purge|Remove inactive player data files.|Yes|
 |/gmenu reload|gadgetsmenu.commands.reload|Reload the plugin.|Yes|
+|/gmenu removeperm <cosmetic> <type> <player>|gadgetsmenu.commands.removepermission|Remove the permission to access cosmetic item from a player.|Yes|
 |/gmenu reset <all, cosmetic> <all, player>|gadgetsmenu.commands.reset|Reset active cosmetic.|Yes|
 |/gmenu settings <setting> <value>|gadgetsmenu.commands.settings|Modify personal settings.|No|
+|/gmenu status <player>|gadgetsmenu.commands.status|Check player's data.|Yes|
 
 ** Mystery Dust Commands
 |Command|Permission|Description|Usable in Console?| 
