@@ -14,7 +14,7 @@
 |/gmenu checkupdate|gadgetsmenu.commands.checkupdate|Check latest version of plugin.|Yes|
 |/gmenu equip <cosmetic> <type> [player]|gadgetsmenu.commands.equip|Equip the cosmetic specified for the player.|No|
 |/gmenu help [page]|gadgetsmenu.commands.help|Prints GadgetsMenu help message.|Yes|
-|/gmenu main|none|Bring up Main Menu.|No|
+|/gmenu main|none|Bring up main menu.|No|
 |/gmenu menu <cosmetic> [page]| none|Bring up specified menu.|No|
 |/gmenu namepet [player] <name>|gadgetsmenu.commands.namepet|Name your pet.|Yes|
 |/gmenu permission <cosmetic, commands> [page]|gadgetsmenu.commands.permission|Gives a list of all permissions.|Yes|
