@@ -16,11 +16,12 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 <p> </p>
 
 ## Features
-- Contains lots of cosmetics such as **Hats**, **Animated Hats**, **Particles**, **Suits**, **Gadgets**, **Pets**, **Morphs**, **Banners**, **Emotes** & **Cloaks**.
-- More than **460+** cosmetic items can be unlocked.
+- Contains lots of cosmetics such as **Hats**, **Animated Hats**, **Particles**, **Suits**, **Gadgets**, **Pets**, **Miniatures**, **Morphs**, **Banners**, **Emotes** & **Cloaks**.
+- More than **530+** cosmetic items can be unlocked.
 - You can create your **own cosmetic items**! ([Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats), [Animated Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Animated-Hats), [Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles), [Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners) & [Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes))
 - Cosmetic items have 4 different types of rarity: **Common**, **Rare**, **Epic**, **Legendary**.
 - Included a great **purchase system**, able to unlock cosmetic items with **Mystery Dust**.
+- Unlocked cosmetic item will be saved in MySQL/File. (Highly recommended use MySQL to store player data)
 - **Auto equip** cosmetic item after purchased.
 - Display custom item if player do no have permission.
 - **Item cost discount** with specific permission.
@@ -31,11 +32,13 @@ Welcome to the GadgetsMenu Wiki. You can find all info about the plugin here.
 - More than **7 Mystery Vault Animations** can be used.
 - You can send **Mystery Gifts** to online players.
 - Give player's **menu selector** when they join the server.
+- The **anti lag system** keeps your server lag free. Unequip online players cosmetics and disable the usage of cosmetics if server is running on low TPS.
 - You can rename your pet's name.
 - Most of the settings can be modified in configurations. (read [Config](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Config))
 - All messages can be customized.
 - Supported **3rd currency system**. (Vault, PlayerPoints, CoinsAPI) You can create your own custom currency system via [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage) too.
-- Supported for **multi-worlds**. Can be modify in config.
+- Supported for **multi-worlds**. (Can be modify in config)
+- Cosmetics can be disable in certain regions. (Can be modify in config)
 - Automatically **sync selected cosmetics** when player log into the server. Supported for multiple servers too. (Required MySQL enabled)
 - 2 different ways to store player data. (File & MySQL)
 - Supported for [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders). (Required [PlaceholderAPI](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders) installed)
@@ -69,7 +72,7 @@ To handle Mystery Dust.
 Placeholders - Shows information of GadgetsMenu.
  - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
 
-WorldGuard - To block accessing specific cosmetic in region.
+WorldGuard - To block player accessing specific cosmetics in certain region.
  - **[WorldGuard](https://dev.bukkit.org/projects/worldguard)**
 
 ## Donate
