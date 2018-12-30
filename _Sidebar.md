@@ -20,9 +20,11 @@
 * [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)
 * [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)
 
-**Misc**  
+**Developers **  
 * [Developer API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Developer-API)  
 * [Custom Economy Storage](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage)  
+
+**Misc**  
 * [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)  
 * [Particle Effects](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Particle-Effects)  
 * [Banner Patterns](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Banner-Patterns)  
