@@ -21,7 +21,7 @@
 * [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)
 
 **Misc**  
-* [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API)  
+* [Developer API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Developer-API)  
 * [Custom Economy Storage](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage)  
 * [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)  
 * [Particle Effects](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Particle-Effects)  
