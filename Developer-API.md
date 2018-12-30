@@ -1,6 +1,6 @@
- GadgetsMenu API
+ Developer API
 ===
-Here is the official API that you can use. Please do not use the method that didn't list here, because it may cause some unstable issue and may crash the plugin.
+Here is the official API that you can use. Please do not use the method that didn't list here, it may cause some unstable issue and may crash the plugin.
 
 - [General Player Settings](#general-player-settings-top)
 - [Open Specific Menu](#open-specific-menu-top)
@@ -22,7 +22,7 @@ public static void getPlayerManager(Player player) {
 
 
 
-# General player settings.  ([top](#gadgetsmenu-api))
+# General player settings.  ([top](#developer-api))
 
 ## Get player's Mystery Dust
 ```
@@ -101,7 +101,7 @@ playerManager.giveMenuSelector();
 
 
 
-# Open Specific menu  ([top](#gadgetsmenu-api))
+# Open Specific menu  ([top](#developer-api))
 
 ## Open the main menu
 ```
@@ -187,7 +187,7 @@ playerManager.openCloaksMenu();
 
 
 
-# Equip & Unequip cosmetic  ([top](#gadgetsmenu-api))
+# Equip & Unequip cosmetic  ([top](#developer-api))
 
 ## Equip & Unequip hat
 ```
@@ -329,6 +329,6 @@ playerManager.openCloaksMenu();
    playerManager.unequipCloak();
 ```
 
-Go to the [top](#gadgetsmenu-api) of the page.
+Go to the [top](#developer-api) of the page.
 
 
