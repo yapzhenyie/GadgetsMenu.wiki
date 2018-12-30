@@ -20,7 +20,7 @@
 * [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)
 * [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)
 
-**Developers **  
+**Developers**  
 * [Developer API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Developer-API)  
 * [Custom Economy Storage](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage)  
 
