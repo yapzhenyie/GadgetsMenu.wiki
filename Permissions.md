@@ -27,6 +27,13 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 ----
 </p>
 
+A normal player might need these permissions.
+ - gadgetsmenu.menuselector
+ - gadgetsmenu.mysteryboxes.open.*
+ - gadgetsmenu.animations.normal
+
+</p>
+
 ### GadgetsMenu (gadgetsmenu.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.cosmetics.*
@@ -86,19 +93,6 @@ You can also check permission in-game by using command /gmenu permissions <cosme
  gadgetsmenu.bypassduration.djbooth
 ```
 
-### Bypass Region (gadgetsmenu.bypassregion.*) ([top](#gadgetsmenu-permissions))
-Allows a player to use specified cosmetic in region which is disabled that cosmetic.
-```
- gadgetsmenu.bypassregion.hat
- gadgetsmenu.bypassregion.particle
- gadgetsmenu.bypassregion.suit
- gadgetsmenu.bypassregion.gadget
- gadgetsmenu.bypassregion.pet
- gadgetsmenu.bypassregion.morph
- gadgetsmenu.bypassregion.banner
- gadgetsmenu.bypassregion.emote
- gadgetsmenu.bypassregion.cloak
-```
 ### Mystery Boxes (gadgetsmenu.mysteryboxes.open.*) ([top](#gadgetsmenu-permissions))
 Allows a player to open specified mystery boxes.
 ```
