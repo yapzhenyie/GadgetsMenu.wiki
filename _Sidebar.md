@@ -1,5 +1,7 @@
+## Contents
 **Getting Started**  
 * [Welcome](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
+* [Why Premium?](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Why-Premium%3F)
 * [Changelog](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Changelog)  
 * [Installation](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Installation)
 * [Configuration](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Configuration)
