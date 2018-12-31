@@ -1,7 +1,7 @@
 **Getting Started**  
 * [Welcome](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)  
 * [Changelog](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Changelog)  
-* [Installation (Coming Soon)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki)
+* [Installation](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Installation)
 * [Configuration](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Configuration)
 * [Commands](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands)
 * [Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)
