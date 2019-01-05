@@ -1,4 +1,4 @@
-An item discount reduces the price of crafted Mystery Boxes for the players who have the permission.
+An item discount reduces the price of crafted Mystery Boxes & cosmetic items for the players who have the permission.
 Here is the part of the config in which you can change these discounts.
 ```
 # Discount the cost of an item when player purchase.
