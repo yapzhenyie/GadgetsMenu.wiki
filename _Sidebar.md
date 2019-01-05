@@ -7,7 +7,7 @@
 * [Configuration](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Configuration)
 * [Commands](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands)
 * [Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)
-* [Languages](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Languages)
+* [Translations](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Translations)
 * [FAQ](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions)
 
 **Features**  
