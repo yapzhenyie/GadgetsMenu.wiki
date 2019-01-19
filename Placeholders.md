@@ -1,7 +1,7 @@
  GadgetsMenu Placeholders
 ===
 
-Required [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin installed. </p>
+Required [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin. </p>
 
 These placeholders only available for those plugin who are supported PlaceholderAPI for placeholders, like Featherboard plugin.<p>
 To use a placeholder, the syntax is `%gadgetsmenu_<placeholder>%.` 
