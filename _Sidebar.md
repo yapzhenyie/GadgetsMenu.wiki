@@ -14,6 +14,7 @@
 * [Cosmetic Item Purchase](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Cosmetic-Item-Purchase)
 * [Item Cost Discount](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Item-Cost-Discount)
 * [Mystery Boxes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Mystery-Boxes)
+* [Custom Mystery Boxes Loot](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Mystery-Boxes-Loot)
 * [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 
 **Custom Cosmetic Items**  
