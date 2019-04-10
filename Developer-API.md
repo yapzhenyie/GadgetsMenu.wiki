@@ -2,9 +2,9 @@
 ===
 Here is the official API that you can use. Please do not use the method that didn't list here, it may cause some unstable issue and may crash the plugin.
 
-- [General Player Settings](#general-player-settings-top-developer-api)
-- [Open Specific Menu](#open-specific-menu-top-developer-api)
-- [Equip & Unequip Cosmetic](#equip--unequip-cosmetic-top-developer-api)
+- [General Player Settings](#general-player-settings-top--developer-api)
+- [Open Specific Menu](#open-specific-menu-top--developer-api)
+- [Equip & Unequip Cosmetic](#equip--unequip-cosmetic-top--developer-api)
 
 
 
