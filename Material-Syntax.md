@@ -31,6 +31,14 @@ Material: 'head:292009a4925b58f02c77dadc3ecef07ea4c7472f64e0fdc32ce5522489362680
 Material: 'POTION:8193'
 ```
 
+- Colored Leather Armor
+```
+# Material Format: [Leather Armor]:[Hex Color Code]
+# Material: LEATHER_HELMET, LEATHER_CHESTPLATE, LEATHER_LEGGINGS, LEATHER_BOOTS
+https://htmlcolorcodes.com/
+Material: 'LEATHER_HELMET:#FF0000'
+```
+
 
 
 ### Materials ([top](#material-syntax))
