@@ -1,3 +1,5 @@
+For those who're using the premium version are able to create custom mystery boxes loot. Custom command will be execute When player found the certain loot.
+
 ```
 Custom-Loots:
   # The name that saved in database.
