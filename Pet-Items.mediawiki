@@ -6,7 +6,7 @@
 
 {| class="article-table"
 ! colspan="1" rowspan="2"|Pet Type
-! colspan="3" rowspan="1" style="text-align:center;"|Favourite
+! colspan="3" rowspan="1" style="text-align:center;"|Favourite Item
 |-
 !Food
 !Drink
