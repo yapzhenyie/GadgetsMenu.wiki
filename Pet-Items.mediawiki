@@ -1,0 +1,79 @@
+= Pet Items =
+
+
+
+
+
+{| class="article-table"
+! colspan="1" rowspan="2"|Pet Type
+! colspan="3" rowspan="1" style="text-align:center;"|Favourite
+|-
+!Food
+!Drink
+!Toy
+|-
+|Cow
+|Wheat
+|Milk
+|Feather
+|-
+|Chicken
+|Flower
+|Water
+|Frisbee
+|-
+|Wolf
+|Bone
+|Water
+|Leash
+|-
+|Pig
+|
+|Water
+|Frisbee
+|-
+|Silverfish
+|
+|Water
+|Stick
+|-
+|Zombie
+|Rotten Flesh
+|Lava
+|Sparring Sword
+|-
+|Cat Black
+|Raw Fish
+|Milk
+|Ball
+|-
+|Cat Red
+|Raw Fish
+|Milk
+|Ball
+|-
+|Cat Siamese
+|Raw Fish
+|Milk
+|Ball
+|-
+|White Sheep
+|Wheat
+|Water
+|Leash
+|-
+|Grey Sheep
+|Wheat
+|Water
+|Leash
+|-
+|Silver Sheep
+|Wheat
+|Water
+|Leash
+|-
+|Horse Brown
+|Apple
+|Water
+|Leash
+|}
