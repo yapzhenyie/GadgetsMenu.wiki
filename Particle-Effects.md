@@ -5,7 +5,8 @@ These are the particle effects supported in GadgetsMenu.</p>
 - [1.8 Particle Effects](#18-particle-effects)
 - [1.9 Particle Effects](#19-particle-effects)
 - [1.11 Particle Effects](#111-particle-effects)
-- [1.13 Particle Effects](#111-particle-effects)
+- [1.13 Particle Effects](#113-particle-effects)
+- [1.14 Particle Effects](#114-particle-effects)
 
 ---
 
@@ -76,5 +77,16 @@ CURRENT_DOWN
 DOLPHIN
 NAUTILUS
 SQUID_INK
+```
+
+## 1.13 Particle Effects
+```
+CAMPFIRE_COSY_SMOKE
+CAMPFIRE_SIGNAL_SMOKE
+COMPOSTER
+FALLING_LAVA
+FALLING_WATER
+LANDING_LAVA
+SNEEZE
 ```
 Go to the [top](#gadgetsmenu-particle-effects) of the page
