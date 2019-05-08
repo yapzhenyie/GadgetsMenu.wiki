@@ -72,19 +72,19 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |unlocked_banners_percentages|Get the percentages of banners that player has unlocked.|
 |unlocked_emotes_percentages|Get the percentages of emotes that player has unlocked.|
 |unlocked_cloaks_percentages|Get the percentages of cloaks that player has unlocked.|
-|selected_hat|Get the hat that player is equip.|
-|selected_animated_hat|Get the animated hat that player is equip.|
-|selected_particle|Get the particle that player is equip.|
-|selected_suit_helmet|Get the suit helmet that player is equip.|
-|selected_suit_chestplate|Get the suit chestplate that player is equip.|
-|selected_suit_leggings|Get the suit leggings that player is equip.|
-|selected_suit_boots|Get the suit boots that player is equip.|
-|selected_gadget|Get the gadget that player is equip.|
-|selected_pet|Get the pet that player is equip.|
-|selected_miniature|Get the miniature that player is equip.|
-|selected_morph|Get the morph that player is equip.|
-|selected_banner|Get the morph that player is equip.|
-|selected_emote|Get the emote that player is equip.|
-|selected_cloak|Get the cloak that player is equip.|
+|equipped_hat|Get the hat that player is equip.|
+|equipped_animated_hat|Get the animated hat that player is equip.|
+|equipped_particle|Get the particle that player is equip.|
+|equipped_suit_helmet|Get the suit helmet that player is equip.|
+|equipped_suit_chestplate|Get the suit chestplate that player is equip.|
+|equipped_suit_leggings|Get the suit leggings that player is equip.|
+|equipped_suit_boots|Get the suit boots that player is equip.|
+|equipped_gadget|Get the gadget that player is equip.|
+|equipped_pet|Get the pet that player is equip.|
+|equipped_miniature|Get the miniature that player is equip.|
+|equipped_morph|Get the morph that player is equip.|
+|equipped_banner|Get the morph that player is equip.|
+|equipped_emote|Get the emote that player is equip.|
+|equipped_cloak|Get the cloak that player is equip.|
 
 Go to the [top](#gadgetsmenu-placeholders) of the page
