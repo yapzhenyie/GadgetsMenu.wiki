@@ -67,18 +67,17 @@ To handle Mystery Dust.
  - **[Vault](https://www.spigotmc.org/resources/vault.41918/)**
  - **[PlayerPoints](https://dev.bukkit.org/projects/playerpoints)**
  - **[CoinsAPI](https://www.spigotmc.org/resources/coinsapi-1-8-1-9-1-10-1-11.35150/)**
- - **[Coins-JasperJH](https://www.spigotmc.org/resources/coins.6169/)**
 
 Placeholders - Shows information of GadgetsMenu.
  - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
 
-WorldGuard - To block player accessing specific cosmetics in certain region.
+WorldGuard - To block player accessing cosmetics in certain region.
  - **[WorldGuard](https://dev.bukkit.org/projects/worldguard)**
 
 ## Donate
 If you like this plugin, please consider giving us a donation to help keep the project alive. </p>
 
-**[Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3FMZVYYZJ64JE)**
+**[Donate](https://paypal.me/zhenyie)**
 
 or send money(Pay for goods or services) via paypal to this email: yapzhenyie2014@gmail.com
 
