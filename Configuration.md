@@ -33,7 +33,7 @@ Cosmetic-Item-Purchase:
   # Set to true allows player to purchase cosmetic items.
   Enabled: true
   # Set the storage where do you want to save mystery dust.
-  # Available storages: 'file', 'mysql', 'coins-jasperjh', 'coinsapi', 'playerpoints', 'vault'.
+  # Available storages: 'file', 'mysql', 'coinsapi', 'playerpoints', 'vault'.
   Mystery-Dust-Storage: file
   # Set to true will allows player to purchase specified cosmetic.
   Enabled-Cosmetics:
@@ -53,9 +53,6 @@ Cosmetic-Item-Purchase:
 
 # General settings.
 Settings:
-  # The default pet's name.
-  Default-Pet-Name: '&b{PLAYER}''s pet'
-
   # The mystery dust amount of the player who join the server first time.
   Starting-Mystery-Dust: 0
 
@@ -64,6 +61,10 @@ Settings:
 
   # The slot when player equip gadget, emote or morph.
   Gadget-Slot: 5
+
+  # Set how items are sorted in the menus.
+  # Sorting Types: DEFAULT, RARITY, NAME
+  Inventory-Sorting: DEFAULT
 
   # The default value of Mystery Vault animation.
   # The value of the player who join the server first time.
@@ -146,6 +147,20 @@ Disabled-Cosmetics:
   Banners: false
   Emotes: false
   Cloaks: false
+
+# Sync the last equipped cosmetics when player join the server.
+Cosmetics-Sync-On-Join:
+  Hats: true
+  Animated Hats: true
+  Particles: true
+  Suits: true
+  Gadgets: true
+  Pets: true
+  Miniatures: true
+  Morphs: true
+  Banners: true
+  Emotes: true
+  Cloaks: true
 
 Permission:
   # When player doesn't have the permission of that item.
@@ -283,12 +298,8 @@ Blacklisted-Regions:
 # Check for updates if you set to true.
 Check-Update: true
 
-# Set to true will automatic download 
-# the latest plugin when it's released.
-Auto-Update: false
-
 # Do not edit this.
-Config-Version: 1.0.11
+Config-Version: 1.0.14
 ```
 
 
