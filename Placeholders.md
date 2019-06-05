@@ -43,7 +43,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |locked_suits|Gets the amount of suits that player hasn't unlocked.|
 |locked_gadgets|Gets the amount of gadgets that player hasn't unlocked.|
 |locked_pets|Gets the amount of pets that player hasn't unlocked.|
-|locked_miniatures|Gets the amount of miniaturesthat player hasn't unlocked.|
+|locked_miniatures|Gets the amount of miniatures that player hasn't unlocked.|
 |locked_morphs|Gets the amount of pets that player hasn't unlocked.|
 |locked_banners|Gets the amount of banners that player hasn't unlocked.|
 |locked_emotes|Gets the amount of emotes that player hasn't unlocked.|
