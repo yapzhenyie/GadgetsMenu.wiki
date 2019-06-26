@@ -89,6 +89,7 @@ A normal player might need these permissions.
 
 ### Mystery Boxes (gadgetsmenu.mysteryboxes.open.*) ([top](#gadgetsmenu-permissions))
 Allows a player to open specified mystery boxes.
+Crafted Mystery Box will not be affected by these permissions.
 ```
  gadgetsmenu.mysteryboxes.open.1
  gadgetsmenu.mysteryboxes.open.2
