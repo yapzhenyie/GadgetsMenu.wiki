@@ -93,7 +93,7 @@ cperms user {PLAYER} add permission {PERMISSION}
 ```
 Cosmetic-Item-Purchase: (config.yml)
   # Set the storage where do you want to save mystery dust.
-  # Available storages: 'file', 'mysql', 'coins-jasperjh', 'coinsapi', 'playerpoints', 'vault'.
+  # Available storages: 'file', 'mysql', 'coinsapi', 'playerpoints', 'vault'.
   Mystery-Dust-Storage: file
 ```
 Link: [Coins-JasperJH](https://www.spigotmc.org/resources/coins.6169/), [CoinsAPI](https://www.spigotmc.org/resources/coinsapi-1-8-1-9-1-10-1-11-1-12.35150/), [PlayerPoints](https://dev.bukkit.org/projects/playerpoints), [Vault](https://dev.bukkit.org/projects/vault)
@@ -137,6 +137,14 @@ Here is a sample of an URL
  - Require Permission: true or false. Set to true will required for permission to open mystery box.
 ```
 /gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false] [reqperm=false]
+```
+
+### Q: How to give a player random quality Mystery Boxes?
+ - Syntax: c:(<quality>:<chances>)
+The quality of the box following by the chances to get it.
+Note that you must fill up all the quality which is 1 to 5. Missing any of it will causing error.
+```
+/gmysteryboxes give <player> <amount> c:(1:40,2:30,3:25,4:15,5:10)
 ```
 
 ### Q: How to give a player mystery gifts ?
