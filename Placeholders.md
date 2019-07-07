@@ -5,6 +5,7 @@ Required [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245
 
 These placeholders only available for those plugin who are supported PlaceholderAPI for placeholders, like Featherboard plugin.<p>
 To use a placeholder, the syntax is `%gadgetsmenu_<placeholder>%.` 
+Example: `%gadgetsmenu_mystery_dust%`
 
 If you using FeatherBoard, you have different placeholder syntax. </p>
 
