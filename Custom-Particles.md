@@ -24,8 +24,9 @@ Custom-Particles:
     Name: '&5End Rod Particle'
     
     # The material of particle that will show in gui menu.
-    # Material syntax: 'id:data'
-    Material: '198:0'
+    # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+    # Material Format: [Material]:[Material Data]
+    Material: END_ROD
 
     # The price of particle.
     Mystery Dust: 32
