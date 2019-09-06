@@ -10,22 +10,22 @@
 ## Color
 | Color | Id |
 |-|-|
-|WHITE|0|
-|ORANGE|1|
-|MAGENTA|2|
-|LIGHT_BLUE|3|
-|YELLOW|4|
-|LIME|5|
-|PINK|6|
-|GRAY|7|
-|LIGHT_GRAY|8|
-|CYAN|9|
-|PURPLE|10|
-|BLUE|11|
-|BROWN|12|
-|GREEN|13|
-|RED|14|
-|BLACK|15|
+|BLACK|0|
+|RED|1|
+|GREEN|2|
+|BROWN|3|
+|BLUE|4|
+|PURPLE|5|
+|CYAN|6|
+|LIGHT_GRAY|7|
+|GRAY|8|
+|PINK|9|
+|LIME|10|
+|YELLOW|11|
+|LIGHT_BLUE|12|
+|MAGENTA|13|
+|ORANGE|14|
+|WHITE|15|
 
 ## Patterns
 | Pattern Name | Alias |
