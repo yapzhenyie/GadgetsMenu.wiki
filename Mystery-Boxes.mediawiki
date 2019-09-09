@@ -3,11 +3,13 @@ GadgetsMenu have built-in Mystery Boxes System. Player can find cosmetic items i
 Currently, only three type of Mystery Box available:<br/>
 #'''Crafted Mystery Box''' - Mystery Box that craft with Mystery Dust.<br/>
 
-#'''Gifted Mystery Box''' - Only get from friends. Player gain Gift Packs that used to send Gifted Mystery Boxes to others. Staff can give player Gift Packs by using command `/gmysteryboxes gift`<br/>
+#'''Gifted Mystery Box''' - Only get from friends. Player gain Gift Packs that used to send Gifted Mystery Boxes to others. Staff can give player Gift Packs by using command '''/gmysteryboxes gift'''<br/>
 
-#'''Mystery Box''' - Normal Mystery Box that can gain from playing in the server or get it by command `/gmysteryboxes give`
+#'''Mystery Box''' - Normal Mystery Box that can gain from playing in the server or get it by command '''/gmysteryboxes give'''
 
-Every Mystery Box contains 7 loots with different rarity.
+
+Cosmetic items were categorized into 4 type of rarity which are '''Common''', '''Rare''', '''Epic''' and '''Legendary'''.<br/>
+Every Mystery Box contains 7 different loots with different rarity. The higher quality Mystery Box contains more rarer items inside.
 {|
 |-
 ! Quality
@@ -47,20 +49,9 @@ Every Mystery Box contains 7 loots with different rarity.
 ! 4
 |}
 
-In Mystery Box, there're 4 types of rarity.
-# '''Common'''
-# '''Rare'''
-# '''Epic'''
-# '''Legendary'''
 <p> </p>
-Every Mystery Box has different quality. The higher quality may have more chance to get a good loot.
-
-<p> </p>
-First, you need to create a Mystery Vault that allows player to open mystery box.<p> </p>
-To create Mystery Vault, you need to execute this command "/gmysteryboxes mode add-vault <name>" by looking at a block.
+===How to setup Mystery Vault?===
+To open a Mystery Box, you need to find a Mystery Vault. Mystery Vault can be created by using '''/gmysteryboxes mode add-vault''' command.
 <p> </p>
 
-Secondly, you need to setup the command that depends on your permission plugin.
-[LINK](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions#q-what-is-the-problem-when-player-failed-to-get-cosmetics-item-from-opening-mystery-boxes-or-purchase-it-using-mystery-dust)
-<p> </p>
-Lastly, use this command(/gmysteryboxes give <player> <amount> <quality>) to give player's Mystery Boxes.
+After creating a Mystery Vault, there is some '''[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions#q-what-is-the-problem-when-player-fails-to-get-a-cosmetic-item-from-opening-mystery-boxes-or-purchase-it-using-mystery-dust setup]''' need to be done inside mysteryboxes.yml file in order to save unlocked cosmetic items in permission plugin. Unlocked cosmetic items were saved inside permission plugin instead of built-in database if you're using the Free version.
