@@ -1,4 +1,4 @@
-GadgetsMenu have built-in Mystery Boxes System. Player can find cosmetic items in Mystery Boxes.
+GadgetsMenu has built-in Mystery Boxes System. Player can find cosmetic items in Mystery Boxes.
 
 Currently, only three type of Mystery Box available:<br/>
 #'''Crafted Mystery Box''' - Mystery Box that craft with Mystery Dust.<br/>
@@ -9,7 +9,7 @@ Currently, only three type of Mystery Box available:<br/>
 
 
 Cosmetic items were categorized into 4 type of rarity which are '''Common''', '''Rare''', '''Epic''' and '''Legendary'''.<br/>
-Every Mystery Box contains 7 different loots with different rarity. The higher quality Mystery Box contains more rarer items inside.
+Every Mystery Box contains 7 different loots with different rarity. The higher quality Mystery Box contains rarer items inside. Open a Mystery Box will gain a random loot from 7 loots and the chances getting a rarer items will depends on the quality of Mystery Box. When you get an item that you already have, you will receive Mystery Dust for exchange. You will get differ amount of Mystery Dust depending on how rare the item you received.
 {|
 |-
 ! Quality
@@ -55,3 +55,5 @@ To open a Mystery Box, you need to find a Mystery Vault. Mystery Vault can be cr
 <p> </p>
 
 After creating a Mystery Vault, there is some '''[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions#q-what-is-the-problem-when-player-fails-to-get-a-cosmetic-item-from-opening-mystery-boxes-or-purchase-it-using-mystery-dust setup]''' need to be done inside mysteryboxes.yml file in order to save unlocked cosmetic items in permission plugin. Unlocked cosmetic items were saved inside permission plugin instead of built-in database if you're using the Free version.
+
+Now you can open Mystery Box at a Mystery Vault. 
