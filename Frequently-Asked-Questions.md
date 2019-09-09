@@ -15,20 +15,20 @@ Unsupported major.minor version 52.0
 ```
  - You may have using Java 1.7 or below, please install Java 1.8.
 
-### Q: Morphs is not working ?
+### Q: Morphs is not working?
  - To enable Morphs, you need to install these plugins. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 
-### Q: Why player doesn't get menu selector on join ?
+### Q: Why player doesn't get menu selector on join?
  - Players are required a permission to get menu selector. (gadgetsmenu.menuselector)
 
-### Q: What are the commands ?
+### Q: What are the commands?
  - Commands [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands)
 
-### Q: What are the permissions ?
+### Q: What are the permissions?
  - Permissions [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)
  - Check permissions in-game by using command /gmenu permissions <commands|cosmetics>
 
-### Q: How to enable MySQL database ?
+### Q: How to enable MySQL database?
 ```
 # This option allows you to set where
 # player's data do you want to save.
@@ -47,14 +47,14 @@ Player-Data:
 ```
  - Set the storage to 'mysql' and setup MySQL infos.
 
-### Q: How can I use placeholders ?
+### Q: How can I use placeholders?
  - You need to install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin on your server.
  - [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)
 
-### Q: Can I run this plugin on a CraftBukkit server or any other server ?
+### Q: Can I run this plugin on a CraftBukkit server or any other server?
  - No, you can only run this plugin on a Spigot server.
 
-### Q: What is the problem when player fails to get a cosmetic item from opening mystery boxes or purchase it using mystery dust ?
+### Q: What is the problem when player fails to get a cosmetic item from opening mystery boxes or purchase it using mystery dust?
  - You need to change the command that depends on your permissions plugin.
  - There's two parts of the command you need to change.
 ```
@@ -88,7 +88,7 @@ lp user {PLAYER} permission set {PERMISSION}
 cperms user {PLAYER} add permission {PERMISSION}
 ```
 
-### Q: How can I change the mystery dust storage ?
+### Q: How can I change the mystery dust storage?
  - Set the storage you want to use.
 ```
 Cosmetic-Item-Purchase: (config.yml)
@@ -98,7 +98,7 @@ Cosmetic-Item-Purchase: (config.yml)
 ```
 Link: [Coins-JasperJH](https://www.spigotmc.org/resources/coins.6169/), [CoinsAPI](https://www.spigotmc.org/resources/coinsapi-1-8-1-9-1-10-1-11-1-12.35150/), [PlayerPoints](https://dev.bukkit.org/projects/playerpoints), [Vault](https://dev.bukkit.org/projects/vault)
 
-### Q: How to get a player's skin texture ?
+### Q: How to get a player's skin texture?
 You can get a player's skin texture using "Skin Texture finder".
  1) Install this software in your computer. [Link](https://www.dropbox.com/s/0kq5eelmw4vqefs/Skin%20Texture%20Finder.jar?dl=1)
  2) Type player's username or paste the "Give-Code" copied from [minecraft-heads.com](https://minecraft-heads.com).
@@ -110,7 +110,7 @@ Here is a sample of an URL
  http://textures.minecraft.net/texture/eb7af9e4411217c7de9c60acbd3c3fd6519783332a1b3bc56fbfce90721ef35
 </p>
 
-### Q: Found a bug ?
+### Q: Found a bug?
  - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
 
 <p> </p>
@@ -119,13 +119,13 @@ Here is a sample of an URL
 
 <p> </p>
 
-### Q: How to create a Mystery Vault ?
+### Q: How to create a Mystery Vault?
  - Look at a block that you want be a Mystery Vault and run this command. 
 ```
 /gmysteryboxes mode add-vault <name>
 ```
 
-### Q: How to remove Mystery Vault ?
+### Q: How to remove Mystery Vault?
  - Look at the block that you have created and run this command 
 ```
 /gmysteryboxes mode remove-vault [vaultName|r={radius}]
@@ -147,7 +147,7 @@ Note that you must fill up all the quality which is 1 to 5. Missing any of it wi
 /gmysteryboxes give <player> <amount> c:(1:40,2:30,3:25,4:15,5:10)
 ```
 
-### Q: How to give a player mystery gifts ?
+### Q: How to give a player mystery gifts?
  - Each pack contains 5 mystery boxes.
 ```
 /gmysteryboxes gift <player> <pack>
@@ -156,11 +156,11 @@ Note that you must fill up all the quality which is 1 to 5. Missing any of it wi
 ### Q: Why can't non-op players open Mystery Vault?
  - "Set "spawn-protection" to '0' in your server.properties file"
 
-### Q: Why are players unable to open a Mystery Box ?
+### Q: Why are players unable to open a Mystery Box?
  - Situation 1: Player do not have the permission to open that box. ([Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-boxes-gadgetsmenumysteryboxesopen-top))
  - Situation 2: Player do not have the permission to use that mystery vault animation. ([Permissions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-vault-animations-gadgetsmenuanimations-top))
 
-### Q: Why do players get Mystery Boxes randomly ?
+### Q: Why do players get Mystery Boxes randomly?
  - There's a mystery box reward system which give player's mystery boxes every hour by default.
  - You can find this in `mystery boxes.yml` file.
 ```
