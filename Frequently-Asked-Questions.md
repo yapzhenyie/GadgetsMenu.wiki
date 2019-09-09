@@ -55,7 +55,7 @@ Player-Data:
  - No, you can only run this plugin on a Spigot server.
 
 ### Q: What is the problem when player fails to get a cosmetic item from opening mystery boxes or purchase it using mystery dust?
- - You need to change the command that depends on your permissions plugin.
+ - GadgetsMenu Free version doesn't save unlocked cosmetic items in it's database, it only runs a command to add permission to that particular player. In order to do that, you need to change the command which depends on your permission plugin.
  - There's two parts of the command you need to change.
 ```
 1) Cosmetic-Item-Purchase:(Can be found in 'config.yml' file)
