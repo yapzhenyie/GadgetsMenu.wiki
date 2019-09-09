@@ -1,0 +1,64 @@
+GadgetsMenu have built-in Mystery Boxes System. Player can find cosmetic items in Mystery Boxes.
+
+Currently, only three type of Mystery Box available
+1. **Crafted Mystery Box**: Mystery Box that craft with Mystery Dust.
+1. **Gifted Mystery Box**: Only get from friends. Player gain Gift Packs that used to send Gifted Mystery Boxes to others. Staff can give player Gift Packs by using command `/gmysteryboxes gift`
+1. **Mystery Box**: Normal Mystery Box that can gain from playing in the server or get it by command `/gmysteryboxes give`
+
+Every Mystery Box contains 7 loots with different rarity.
+{| border="0" cellpadding="1" cellspacing="1" class="article-table" style="width: 500px;"
+|-
+! scope="row" style="text-align:center;"|
+! scope="col" style="text-align:center;"|Common
+! scope="col" style="text-align:center;"|Rare
+! scope="col" style="text-align:center;"|Epic
+! scope="col" style="text-align:center;"|Legendary
+|-
+! scope="row" style="text-align:center;"|⭐
+| style="text-align:center;"|4
+| style="text-align:center;"|1
+| style="text-align:center;"|1
+| style="text-align:center;"|1
+|-
+! scope="row" style="text-align:center;"|⭐⭐
+| style="text-align:center;"|3
+| style="text-align:center;"|2
+| style="text-align:center;"|1
+| style="text-align:center;"|1
+|-
+! scope="row" style="text-align:center;"|⭐⭐⭐
+| style="text-align:center;"|2
+| style="text-align:center;"|2
+| style="text-align:center;"|2
+| style="text-align:center;"|1
+|-
+! scope="row" style="text-align:center;"|⭐⭐⭐⭐
+| style="text-align:center;"|1
+| style="text-align:center;"|1
+| style="text-align:center;"|2
+| style="text-align:center;"|3
+|-
+! scope="row" style="text-align:center;"|⭐⭐⭐⭐⭐
+| style="text-align:center;"|0
+| style="text-align:center;"|1
+| style="text-align:center;"|2
+| style="text-align:center;"|4
+|}
+
+In Mystery Box, there're 4 types of rarity.
+1. **Common**
+1. **Rare**
+1. **Epic**
+1. **Legendary**
+<p> </p>
+Every Mystery Box has different quality. The higher quality may have more chance to get a good loot.
+
+<p> </p>
+First, you need to create a Mystery Vault that allows player to open mystery box.<p> </p>
+To create Mystery Vault, you need to execute this command "/gmysteryboxes mode add-vault <name>" by looking at a block.
+<p> </p>
+
+Secondly, you need to setup the command that depends on your permission plugin.
+[LINK](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions#q-what-is-the-problem-when-player-failed-to-get-cosmetics-item-from-opening-mystery-boxes-or-purchase-it-using-mystery-dust)
+<p> </p>
+Lastly, use this command(/gmysteryboxes give <player> <amount> <quality>) to give player's Mystery Boxes.
