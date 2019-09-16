@@ -1,3 +1,5 @@
+These're some of the translations which translated by other people. If you think that is useful for you, you may download it from here and use it in your server. If you have translated a different translations that is not in the list or not up-to-date and you would like to share it, please let us know.
+
 * Simplified Chinese (Made by 爱国民主)
 
      [LINK](https://www.dropbox.com/s/j6n9j91hbplp0wa/GadgetsMenu-Chinese.zip?dl=0)
