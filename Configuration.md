@@ -2,7 +2,7 @@
 
 Here you can find the default config of GadgetsMenu.
 - [Sample Config](#gadgetsmenu-sample-config)
-- [Cosmetic settings](#how-to-edit-cosmetic-settings)
+- [Cosmetic item settings](#how-to-edit-cosmetic-item-settings)
 - [Sounds](#sounds)
 
 
@@ -15,7 +15,7 @@ Here you can find the default config of GadgetsMenu.
 https://pastebin.com/5cFmWJxQ
 
 
-### How to edit cosmetic settings?
+### How to edit cosmetic item settings?
 
 In this sample I used the 'Hamburger Hat'. You can find related cosmetic file in 'categories' folder.
 ```
