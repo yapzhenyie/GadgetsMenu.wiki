@@ -13,7 +13,7 @@
 *Permission:* gadgetsmenu.commands.about
 
 *Usable in Console:* Yes
-#+HTML: <br>
+#+HTML: <br> (Back to Top)
 *** /gmenu addperm <cosmetic> <type> <player>
 *Description:* Give player's permission to access cosmetic items.
 
