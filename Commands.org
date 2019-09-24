@@ -7,23 +7,166 @@
 
 
 ** Main Commands
-|Command|Permission|Description|Usable in Console?| 
-|-+-+-|
-|/gmenu about|gadgetsmenu.commands.about|About the plugin.|Yes|
-|/gmenu addperm <cosmetic> <type> <player>|gadgetsmenu.commands.addpermission|Give player's permission to access cosmetic items.|Yes|
-|/gmenu checkupdate|gadgetsmenu.commands.checkupdate|Check latest version of plugin.|Yes|
-|/gmenu equip <cosmetic> <type> [player]|gadgetsmenu.commands.equip|Equip the cosmetic specified for the player.|No|
-|/gmenu help [page]|gadgetsmenu.commands.help|Prints GadgetsMenu help message.|Yes|
-|/gmenu main|none|Bring up main menu.|No|
-|/gmenu menu <cosmetic> [page]| none|Bring up specified menu.|No|
-|/gmenu namepet [player] <name>|gadgetsmenu.commands.namepet|Name your pet.|Yes|
-|/gmenu permission <cosmetic, commands> [page]|gadgetsmenu.commands.permission|Gives a list of all permissions.|Yes|
-|/gmenu purge t:<1d/1w/1m/1y>|gadgetsmenu.commands.purge|Remove inactive player data files.|Yes|
-|/gmenu reload|gadgetsmenu.commands.reload|Reload the plugin.|Yes|
-|/gmenu removeperm <cosmetic> <type> <player>|gadgetsmenu.commands.removepermission|Remove the permission to access cosmetic item from a player.|Yes|
-|/gmenu reset <all, cosmetic> <all, player>|gadgetsmenu.commands.reset|Reset active cosmetic.|Yes|
-|/gmenu settings <setting> <value>|gadgetsmenu.commands.settings|Modify personal settings.|No|
-|/gmenu status <player>|gadgetsmenu.commands.status|Check player's data.|Yes|
+*** /gmenu about
+*Description:* Display information about the plugin.
+
+*Permission:* gadgetsmenu.commands.about
+
+*Usable in Console:* Yes
+#+HTML: <br>
+*** /gmenu addperm <cosmetic> <type> <player>
+*Description:* Give player's permission to access cosmetic items.
+
+*Permission:* gadgetsmenu.commands.addpermission
+
+*Usable in Console:* Yes
+
+*Example:* 
+#+BEGIN_EXAMPLE
+/gmenu addperm Gadget MobGun Notch
+#+END_EXAMPLE
+#+HTML: <br>
+*** /gmenu checkupdate
+*Description:* Check latest version of plugin.
+
+*Permission:* gadgetsmenu.commands.checkupdate
+
+*Usable in Console:* Yes
+#+HTML: <br>
+*** /gmenu equip <cosmetic> <type> [player]
+*Description:* Equip the cosmetic specified for the player.
+
+*Permission:* gadgetsmenu.commands.equip
+
+*Usable in Console:* No
+
+*Example:* 
+#+BEGIN_EXAMPLE
+/gmenu equip Gadget MobGun
+/gmenu equip Gadget MobGun Notch
+#+END_EXAMPLE
+#+HTML: <br>
+*** /gmenu help [page]
+*Description:* Prints GadgetsMenu help message.
+
+*Permission:* gadgetsmenu.commands.help
+
+*Usable in Console:* Yes
+#+HTML: <br>
+*** /gmenu main
+*Description:* Bring up main menu.
+
+*Permission:* none
+
+*Usable in Console:* No
+#+HTML: <br>
+*** /gmenu menu <cosmetic> [page]
+*Description:* Bring up specified menu.
+
+*Permission:* none
+
+*Usable in Console:* No
+
+*Example:* 
+#+BEGIN_EXAMPLE
+/gmenu menu Particles 1
+/gmenu menu Hats 3
+#+END_EXAMPLE
+#+HTML: <br>
+*** /gmenu namepet <name>
+*Description:* Name your pet.
+
+*Permission:* gadgetsmenu.commands.namepet
+
+*Usable in Console:* Yes
+
+*Example:* 
+#+BEGIN_EXAMPLE
+/gmenu namepet &cWosh
+#+END_EXAMPLE
+#+HTML: <br>
+*** /gmenu permission <cosmetic|commands> [page]
+*Description:* Gives a list of all permissions.
+
+*Permission:* gadgetsmenu.commands.permission
+
+*Usable in Console:* Yes
+
+*Example:* 
+#+BEGIN_EXAMPLE
+/gmenu permission Hats
+/gmenu permission Hats 2
+#+END_EXAMPLE
+#+HTML: <br>
+*** /gmenu purge t:<1d|1w|1m|1y>
+(deprecated)
+*Description:* Remove inactive player data files.
+
+*Permission:* gadgetsmenu.commands.purge
+
+*Usable in Console:* Yes
+
+*Example:* 
+#+BEGIN_EXAMPLE
+/gmenu purge t:1y
+#+END_EXAMPLE
+#+HTML: <br>
+*** /gmenu reload
+*Description:* Reload the plugin.
+
+*Permission:* gadgetsmenu.commands.reload
+
+*Usable in Console:* Yes
+#+HTML: <br>
+*** /gmenu removeperm <cosmetic> <type> <player>
+*Description:* Remove the permission to access cosmetic item from a player.
+
+*Permission:* gadgetsmenu.commands.removepermission
+
+*Usable in Console:* Yes
+
+*Example:* 
+#+BEGIN_EXAMPLE
+/gmenu removeperm Emote RIP Notch
+#+END_EXAMPLE
+#+HTML: <br>
+*** /gmenu reset <all|cosmetic> <all|player>
+*Description:* Reset active cosmetics.
+
+*Permission:* gadgetsmenu.commands.reset
+
+*Aliases:* remove, unequip
+
+*Usable in Console:* Yes
+
+*Example:* 
+#+BEGIN_EXAMPLE
+/gmenu reset all all
+/gmenu reset Hat Notch
+#+END_EXAMPLE
+#+HTML: <br>
+*** /gmenu settings <setting> <value>
+*Description:* Modify personal settings.
+
+*Permission:* gadgetsmenu.commands.settings
+
+*Usable in Console:* No
+
+*Example:* 
+#+BEGIN_EXAMPLE
+/gmenu settings bypasscooldown true
+/gmenu settings selfmorphview false
+#+END_EXAMPLE
+#+HTML: <br>
+#+HTML: <br>
+*** /gmenu status <player>
+*Description:* Check player's data.
+
+*Permission:* gadgetsmenu.commands.status
+
+*Usable in Console:* Yes
+#+HTML: <br>
+
 
 ** Mystery Dust Commands
 |Command|Permission|Description|Usable in Console?| 
