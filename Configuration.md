@@ -3,7 +3,6 @@
 Here you can find the default config of GadgetsMenu.
 - [Sample Config](#gadgetsmenu-sample-config)
 - [Cosmetic settings](#how-to-edit-cosmetic-settings-categories-folder)
-- [Colored item names](#how-can-i-use-colored-item-names)
 - [Sounds](#sounds)
 
 
@@ -44,15 +43,16 @@ Hamburger:
 
   # The lore of the item.
   Lore:
-  - 'This is a hat with'
-  - 'A Hamburger texture.'
+    Locked:
+    - 'Display this lore if'
+    - 'player have not unlock'
+    - 'this item.'
+    Unlocked:
+    - 'Display this lore if'
+    - 'player unlocked this item.'
 ```
 
-### How can I use colored item names?
-```
-# Instead of just 'Hamburger Hat', put it between '' and enter your colorcode
-Name: '&aHamburger Hat'
-```
+
 
 ### Sounds
 You can find a list with all the sound names [here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Sounds)
