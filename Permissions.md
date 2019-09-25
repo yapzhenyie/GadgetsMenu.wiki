@@ -27,7 +27,8 @@ You can also check permission in-game by using command /gmenu permissions <cosme
 ----
 </p>
 
-A normal player might need these permissions.
+If you do not know how to setup permission for a "default" rank player, here's an example.
+A player might need these permissions to use GadgetsMenu smoothly.
  - gadgetsmenu.menuselector
  - gadgetsmenu.mysteryboxes.open.*
  - gadgetsmenu.animations.normal
