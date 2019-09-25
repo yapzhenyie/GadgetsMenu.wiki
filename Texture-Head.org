@@ -1,4 +1,4 @@
-* How to get a player's head texture?
+** How to get a player's head texture?
 
 *** minecraft-heads.com website contain thousands of player head and you can freely use it.
  1) Find a head you like and click into it.
