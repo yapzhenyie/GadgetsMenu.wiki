@@ -48,7 +48,9 @@ Custom-Particles:
     Purchasable: true
 
     # The lore of particle.
-    Lore: ''
+    Lore:
+      Locked: ''
+      Unlocked: ''
 ```
 
 ## Particle Effects
