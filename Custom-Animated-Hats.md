@@ -35,7 +35,7 @@ Custom-Animated-Hats:
     # Simply paste the url right here.
     Texture: 41ac21d93ce17f2b7ee2e0e07a983eeb4a539e341ce5c77c36c722f77a2235
 
-    # Set to true will able player's to equip it.
+    # Set to true will able player to equip it.
     Enabled: false
 
     # Can this animated hat found in mystery boxes?
@@ -58,7 +58,9 @@ Custom-Animated-Hats:
     - 3:41ac21d93ce17f2b7ee2e0e07a983eeb4a539e341ce5c77c36c722f77a2235
 
     # The lore of animated hat.
-    Lore: ''
+    Lore: 
+      Locked: ''
+      Unlocked: ''
 ```
 
 ## How are animations played?
