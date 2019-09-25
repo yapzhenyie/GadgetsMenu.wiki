@@ -11,8 +11,14 @@ Here you can find the default config of GadgetsMenu.
 
 
 
-### GadgetsMenu Sample Config
-https://pastebin.com/5cFmWJxQ
+### GadgetsMenu config.yml
+* database settings
+* general settings
+* menu selector
+* item purchase settings
+* discount rate settings
+
+[config.yml](https://pastebin.com/5cFmWJxQ)
 
 
 ### How to edit cosmetic item settings?
