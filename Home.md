@@ -23,7 +23,7 @@ Welcome to the GadgetsMenu Wiki. You can find all information about the plugin h
 - Included a great **purchase system**, able to unlock cosmetic items with **Mystery Dust**.
 - Unlocked cosmetic item will be saved in MySQL/File. (Highly recommended use MySQL to store player data)
 - **Auto equip** cosmetic item after purchased.
-- Display custom item if player do no have permission.
+- Display custom item if player do not have permission.
 - **Item cost discount** with specific permission.
 - Unlock cosmetic items with **Mystery Boxes**.
 - Open **Multiple Mystery Boxes** at the same time.
