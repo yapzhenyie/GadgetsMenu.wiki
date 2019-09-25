@@ -1,17 +1,16 @@
 # GadgetsMenu Configuration
 
 Here you can find the default config of GadgetsMenu.
-- [Sample Config](#gadgetsmenu-sample-config)
+- [Config.yml file](#configyml)
+- [Messages.yml file](#messagesyml)
+- [Mystery Boxes.yml file](#mystery-boxesyml)
 - [Cosmetic item settings](#how-to-edit-cosmetic-item-settings)
 - [Sounds](#sounds)
 
 
 ----
 
-
-
-
-### GadgetsMenu config.yml
+### config.yml
 * database settings
 * general settings
 * menu selector
@@ -20,6 +19,21 @@ Here you can find the default config of GadgetsMenu.
 
 [config.yml](https://pastebin.com/5cFmWJxQ)
 
+
+### messages.yml
+Here's the list of settings in the `messages.yml` file.
+* Prefix
+* GUI menus
+* Common items
+* All the messages
+
+### mystery boxes.yml
+This file contains the settings & messages related to Mystery Boxes and Mystery Vault.
+* Mystery Box chances
+* Broadcast messages
+* Hologram settings
+* Mystery Boxes Reward
+-----
 
 ### How to edit cosmetic item settings?
 
