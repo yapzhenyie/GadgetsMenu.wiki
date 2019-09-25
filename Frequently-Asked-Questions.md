@@ -16,17 +16,17 @@ Unsupported major.minor version 52.0
  - You may have using Java 1.7 or below, please install Java 1.8.
 
 ### Q: Morphs is not working?
- - To enable Morphs, you need to install these plugins. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
+ - See the article [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 
 ### Q: Why player doesn't get menu selector on join?
- - Players are required a permission to get menu selector. (gadgetsmenu.menuselector)
+ - Players are required a permission to get menu selector. `gadgetsmenu.menuselector`
 
 ### Q: What are the commands?
  - Commands [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands)
 
 ### Q: What are the permissions?
  - Permissions [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions)
- - Check permissions in-game by using command /gmenu permissions <commands|cosmetics>
+ - Check permissions in-game by using command `/gmenu permissions <commands|cosmetics>`
 
 ### Q: How to enable MySQL database?
 ```
@@ -47,12 +47,9 @@ Player-Data:
 ```
  - Set the storage to 'mysql' and setup MySQL infos.
 
-### Q: How can I use placeholders?
- - You need to install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin on your server.
+### Q: How can I use placeholders in xxx plugin?
+ - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin is required.
  - [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders)
-
-### Q: Can I run this plugin on a CraftBukkit server or any other server?
- - No, you can only run this plugin on a Spigot server.
 
 ### Q: What is the problem when player fails to get a cosmetic item from opening mystery boxes or purchase it using mystery dust?
  - GadgetsMenu Free version doesn't save unlocked cosmetic items in it's database, it only runs a command to add permission to that particular player. In order to do that, you need to change the command which depends on your permission plugin.
@@ -67,20 +64,11 @@ Player-Data:
      Execute-Command: pex user {PLAYER} add {PERMISSION}
 ```
 
- - For GroupManager plugin.
-`manuaddp {PLAYER} {PERMISSION}`
-
- - For PermissionsEx plugin
-`pex user {PLAYER} add {PERMISSION}`
-
- - For PowerfulPerms plugin
-`pp user {PLAYER} add {PERMISSION}`
-
- - For LuckPerms plugin
-`lp user {PLAYER} permission set {PERMISSION}`
-
- - For CloudNet permissions plugin
-`cperms user {PLAYER} add permission {PERMISSION}`
+ - For GroupManager plugin: `manuaddp {PLAYER} {PERMISSION}`
+ - For PermissionsEx plugin: `pex user {PLAYER} add {PERMISSION}`
+ - For PowerfulPerms plugin: `pp user {PLAYER} add {PERMISSION}`
+ - For LuckPerms plugin: `lp user {PLAYER} permission set {PERMISSION}`
+ - For CloudNet permissions plugin: `cperms user {PLAYER} add permission {PERMISSION}`
 
 ### Q: How can I change the mystery dust storage?
  - Set the storage you want to use.
@@ -94,9 +82,6 @@ Link: [Coins-JasperJH](https://www.spigotmc.org/resources/coins.6169/), [CoinsAP
 
 ### Q: How to get a player's skin texture?
  - See the article [How to get player skin texture](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Texture-Head)
-
-### Q: Found a bug?
- - Report here. [Click-Here](https://github.com/OnlyNoobDied/GadgetsMenu/issues/new)
 
 <p> </p>
 
