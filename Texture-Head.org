@@ -1,16 +1,17 @@
-# How to get a player's head texture?
+* How to get a player's head texture?
 
-minecraft-heads.com website contain thousands of player head and you can freely use it.
- 1) Find the head you like and click into it.
+*** minecraft-heads.com website contain thousands of player head and you can freely use it.
+ 1) Find a head you like and click into it.
  2) Scroll down and look for =Minecraft-URL=
  3) That's the player texture URL, just copy it.
 
 
-Deprecated Method
+
+*** Deprecated Method
 
 You can get a player's skin texture using "Skin Texture finder".
- 1) Install this software in your computer. [Link](https://www.dropbox.com/s/0kq5eelmw4vqefs/Skin%20Texture%20Finder.jar?dl=1)
- 2) Type player's username or paste the "Give-Code" copied from [minecraft-heads.com](https://minecraft-heads.com/custom/heads).
+ 1) Install this software in your computer. [[https://www.dropbox.com/s/0kq5eelmw4vqefs/Skin%20Texture%20Finder.jar?dl=1][LINK]]
+ 2) Type player's username or paste the "Give-Code" copied from [[https://minecraft-heads.com/custom/heads][minecraft-heads.com]].
  3) Copy the URL and paste it into the file.
 
 Here is a sample of an URL:
