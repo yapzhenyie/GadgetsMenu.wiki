@@ -1,13 +1,13 @@
 # GadgetsMenu Cosmetic Item Purchase
 
-- [Config](#config)
+- [Settings](#settings)
 - [Screenshots](#screenshots)
 
 ----
 
 <p> </p>
 
-## Config
+## Settings
 ```
 Cosmetic-Item-Purchase:
 
@@ -43,22 +43,22 @@ Cosmetic-Item-Purchase:
 
 Step 1 (Choose a cosmetic):
 
-![Step 1](http://i.imgur.com/GeTv9Xa.jpg)
+![Step 1](https://i.imgur.com/dYtJb65.png)
 
 
 Step 2 (Select a item):
 
-![Step 2](http://i.imgur.com/HLasOLU.jpg)
+![Step 2](https://imgur.com/222pTtY.png)
 
 
 Step 3 (Confirm or Cancel purchasing):
 
-![Step 3](http://i.imgur.com/pgwA8DN.jpg)
-![Step 3](http://i.imgur.com/4WdoEjf.jpg)
+![Step 3](https://imgur.com/222pTtY.png)
+![Step 3](https://imgur.com/gFngP8l.png)
 
 
 Step 4 (Wear your new item):
 
-![Step 4](http://i.imgur.com/OEf2yDl.jpg)
+![Step 4](https://imgur.com/D7YlFT1.png)
 
 Go to the [top](#gadgetsmenu-cosmetic-item-purchase) of the page
