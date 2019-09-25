@@ -1,0 +1,145 @@
+* Frequently Asked Questions
+#+HTML: <br>
+
+1. [[#q-why-gadgetsmenu-not-working-for-me][Why GadgetsMenu not working for me?]]
+1. [[#q-why-morphs-is-not-working][Why Morphs is not working?]]
+1. [[#q-why-player-doesnt-get-menu-selector-on-join][Why player doesn't get menu selector on join?]]
+1. [[#q-how-can-i-enable-mysql-database][How can I enable MySQL database?]]
+1. [[#q-player-had-purchased-a-cosmetic-item-or-gain-from-mystery-boxes-but-they-still-cant-use-that-item][Player had purchased a cosmetic item or gain from mystery boxes but they still can't use that item?]]
+1. [[#q-how-can-i-change-the-mystery-dust-storage][How can I change the mystery dust storage?]]
+1. [[#q-how-to-create-a-mystery-vault][How to create a Mystery Vault?]]
+1. [[#q-how-to-remove-mystery-vault][How to remove Mystery Vault?]]
+1. [[#q-how-to-give-a-player-mystery-boxes][How to give a player Mystery Boxes?]]
+1. [[#q-how-to-give-a-player-random-quality-mystery-boxes][How to give a player random quality Mystery Boxes?]]
+1. [[#q-how-to-give-a-player-mystery-gifts][How to give a player mystery gifts?]]
+1. [[#q-why-nonop-players-cant-open-mystery-vault][Why non-op players can't open Mystery Vault?]]
+1. [[#q-why-are-the-players-unable-to-open-mystery-boxes][Why are the players unable to open Mystery Boxes?]]
+1. [[#q-why-do-players-get-mystery-boxes-randomly][Why do players get Mystery Boxes randomly?]]
+
+
+-----
+
+
+*** Q: Why GadgetsMenu not working for me?
+ - If you received this message =You don't have permission to do that on this world!=.
+ - What you need to do is just to setup the worlds you want to enable GadgetsMenu.
+ - Look for =Enabled-Worlds= in =config.yml=
+
+*** Q: Why Morphs is not working?
+ - See the article [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs][Morphs]]
+
+*** Q: Why player doesn't get menu selector on join?
+ - Players are required a permission to get menu selector. =gadgetsmenu.menuselector=
+
+*** Q: How can I enable MySQL database?
+```
+Player-Data:
+  Storage: mysql <-- set to 'mysql'
+  MySQL:
+    hostname: localhost
+    username: root
+    database: minecraft
+    port: '3306'
+    password: ''
+```
+ - Set the storage to =mysql= and setup MySQL infos.
+
+*** Q: How can I use placeholders in xxx plugin?
+ - [[https://www.spigotmc.org/resources/placeholderapi.6245/][PlaceholderAPI]] plugin is required before you can use GadgetsMenu placeholders. Make sure the plugin you're using is supported PlaceholderAPI and has enabled PlaceholderAPI usage.
+ - Here is the list of [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders][Placeholders]]
+
+*** Q: Player had purchased a cosmetic item or gain from mystery boxes but they still can't use that item?
+ - GadgetsMenu Free version does not save unlocked cosmetic items in it's database. It only runs a command to add permission to that particular player. In order to do that, you need to change the command which depends on your permission plugin.
+ - If you're using premium version, you will not face this issue.
+ - There's two parts of the command you need to change.
+```
+1) Cosmetic-Item-Purchase:(Can be found in 'config.yml' file)
+     # This is the command when player purchase cosmetic items.
+     # This command is depends on your permission plugin.
+     Execute-Command: pex user {PLAYER} add {PERMISSION}
+
+2) Mystery-Boxes: (Can be found in 'mystery boxes.yml' file)
+     Execute-Command: pex user {PLAYER} add {PERMISSION}
+```
+
+ - For GroupManager plugin: =manuaddp {PLAYER} {PERMISSION}=
+ - For PermissionsEx plugin: =pex user {PLAYER} add {PERMISSION}=
+ - For PowerfulPerms plugin: =pp user {PLAYER} add {PERMISSION}=
+ - For LuckPerms plugin: =lp user {PLAYER} permission set {PERMISSION}=
+ - For CloudNet permissions plugin: =cperms user {PLAYER} add permission {PERMISSION}=
+
+*** Q: How can I change the mystery dust storage?
+ - Look for =Mystery-Dust-Storage= in =config.yml= file. Set the storage you like to use.
+```
+Cosmetic-Item-Purchase:
+  # Set the storage where do you want to save mystery dust.
+  # Available storages: 'file', 'mysql', 'coinsapi', 'playerpoints', 'vault'.
+  Mystery-Dust-Storage: file
+```
+Link: [[https://www.spigotmc.org/resources/coinsapi-1-8-1-9-1-10-1-11-1-12.35150/][CoinsAPI]], [[https://dev.bukkit.org/projects/playerpoints][PlayerPoints]], [[https://dev.bukkit.org/projects/vault][Vault]]
+
+*** Q: How to create a Mystery Vault?
+ - Look at a block that you want be a Mystery Vault and run this command. 
+ Command: =/gmysteryboxes mode add-vault <name>=
+
+*** Q: How to remove Mystery Vault?
+ - Look at the block that you have created and run this command.
+ Command: =/gmysteryboxes mode remove-vault [vaultName|r={radius}]=
+
+*** Q: How to give a player Mystery Boxes?
+ - Quality: between 1 to 5.
+ - Expiry Date: =h= for hours, =d= for days, =m= for months, =false= for no expired date.
+ - Require Permission: =true= or =false=. Set to true will required for permission to open mystery box.
+=/gmysteryboxes give <player> <amount> [quality] [ex=7h|d|m|false] [reqperm=false]=
+
+
+*** Q: How to give a player random quality Mystery Boxes?
+ - Syntax: =c:(<quality>:<chances>)=
+The quality of the box following by the chances to get it.
+Note that you must fill up all the quality which is 1 to 5. Missing any of it will causing error.
+=/gmysteryboxes give <player> <amount> c:(1:40,2:30,3:25,4:15,5:10)=
+
+*** Q: How to give a player mystery gifts?
+ - Each pack contains 5 mystery boxes.
+=/gmysteryboxes gift <player> <pack>=
+
+*** Q: Why non-op players can't open Mystery Vault?
+ - Set =spawn-protection= to =0= in your server.properties file.
+
+*** Q: Why are the players unable to open Mystery Boxes?
+ - Situation 1: Player do not have the permission to open that box. [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-boxes-gadgetsmenumysteryboxesopen-top][Permissions]]
+ - Situation 2: Player do not have the permission to use that mystery vault animation. [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-vault-animations-gadgetsmenuanimations-top][Permissions]]
+
+*** Q: Why do players get Mystery Boxes randomly?
+ - There's a mystery box reward system which give player mystery boxes each hour by default.
+ - You can find this in =mystery boxes.yml= file.
+```
+  Mystery-Boxes-Reward:
+    Enabled: true
+    # Chances that a player will gain a Mystery Box when achieve certain play time.
+    Chance-To-Get-Mystery-Box: 60
+    # What quality of Mystery Box the player will get.
+    Chance:
+      One-Star: 5
+      Two-Star: 10
+      Three-Star: 60
+      Four-Star: 20
+      Five-Star: 5
+    # How long the Mystery Box will expired?
+    Expiry-Date-In-Days: 7
+    Play-Time:
+      Hours: 0
+      Minutes: 60
+      Seconds: 0
+    # Which world you want player's play time to be count.
+    Enabled-Worlds:
+    - '*'
+    Message:
+      One-Star: '&fYou found a &e✰&7✰✰✰✰ &fMystery Box!'
+      Two-Star: '&fYou found a &e✰✰&7✰✰✰ &fMystery Box!'
+      Three-Star: '&fYou found a &e✰✰✰&7✰✰ &fMystery Box!'
+      Four-Star: '&fYou found a &e✰✰✰✰&7✰ &fMystery Box!'
+      Five-Star: '&fYou found a &e✰✰✰✰✰ &fMystery Box!'
+```
+
+[[#frequently-asked-auestions][(Back to Top)]]
