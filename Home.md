@@ -16,7 +16,7 @@ Welcome to the GadgetsMenu Wiki. You can find all information about the plugin h
 <p> </p>
 
 ## Features
-- Contains lots of cosmetics such as **Hats**, **Animated Hats**, **Particles**, **Suits**, **Gadgets**, **Pets**, **Miniatures** [PREMIUM], **Morphs**, **Banners**, **Emotes** & **Cloaks**.
+- Contains lots of cosmetics such as **Hats**, **Animated Hats**, **Particles**, **Suits**, **Gadgets**, **Pets**, **Miniatures [PREMIUM]**, **Morphs**, **Banners**, **Emotes** & **Cloaks**.
 - More than **530+** cosmetic items can be unlocked.
 - You can create your **own cosmetic items**! ([Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats), [Animated Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Animated-Hats), [Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles), [Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners) & [Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes))
 - Cosmetic items have 4 different types of rarity: **Common**, **Rare**, **Epic**, **Legendary**.
