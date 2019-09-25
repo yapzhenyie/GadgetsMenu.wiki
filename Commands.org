@@ -4,7 +4,7 @@
 - <argument> indicates the argument is required.
 - [argument] indicates the argument is optional.
 
-Tips:
+*Tips:*
  1. Point your cursor at in-game command description will display more details about the command.
  2. You can use ''Tab'' to auto fill missing arguments.
 
