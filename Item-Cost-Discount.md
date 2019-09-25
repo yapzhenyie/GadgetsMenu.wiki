@@ -13,7 +13,7 @@ Item-Cost-Discount:
   Discount-Rates:
     # The name of the discount group.
     # The name is use for placeholder to get the cost after discount.
-    # Placeholder Syntax: {<name>_MYSTERY_DUST}
+    # Placeholder Syntax: {<name>_COST}
     # Get the cost of that discount rate.
     VIP:
       # Higher numbers override.
@@ -25,20 +25,20 @@ Item-Cost-Discount:
       Lore:
         Enough-Mystery-Dust:
         - ''
-        - '&8&mRegular: {MYSTERY_DUST} Mystery Dust!'
-        - "&aVIP&7: &a{VIP_MYSTERY_DUST} &7Mystery Dust (&a20% &7OFF!) &e\u25C0"
-        - '&cMVP: {MVP_MYSTERY_DUST} Mystery Dust (40% OFF!)'
+        - '&8&mRegular: {COST} Mystery Dust!'
+        - "&aVIP&7: &a{VIP_COST} &7Mystery Dust (&a20% &7OFF!) &e\u25C0"
+        - '&cMVP: {MVP_COST} Mystery Dust (40% OFF!)'
         - ''
-        - '&7Your Cost: &a{VIP_MYSTERY_DUST} &7Mystery Dust'
+        - '&7Your Cost: &a{VIP_COST} &7Mystery Dust'
         - '&eClick to craft!'
         Not-Enough-Mystery-Dust:
         - ''
-        - '&8&mRegular: {MYSTERY_DUST} Mystery Dust!'
-        - "&aVIP&7: &a{VIP_MYSTERY_DUST} &7Mystery Dust (&a20% &7OFF!) &e\u25C0"
-        - '&cMVP: {MVP_MYSTERY_DUST} Mystery Dust (40% OFF!)'
+        - '&8&mRegular: {COST} Mystery Dust!'
+        - "&aVIP&7: &a{VIP_COST} &7Mystery Dust (&a20% &7OFF!) &e\u25C0"
+        - '&cMVP: {MVP_COST} Mystery Dust (40% OFF!)'
         - ''
-        - '&7Your Cost: &c{VIP_MYSTERY_DUST} &7Mystery Dust'
-        - '&cYou need &b{SURPLUS_MYSTERY_DUST} &cmore mystery dust!'
+        - '&7Your Cost: &c{VIP_COST} &7Mystery Dust'
+        - '&cYou need &b{COST_LEFT} &cmore mystery dust!'
     MVP:
       Priority: 2
       Permission: gadgetsmenu.discount.MVP
@@ -46,23 +46,23 @@ Item-Cost-Discount:
       Lore:
         Enough-Mystery-Dust:
         - ''
-        - '&8&mRegular: {MYSTERY_DUST} Mystery Dust!'
-        - '&8&mVIP: {VIP_MYSTERY_DUST} Mystery Dust (20% OFF!)'
-        - "&bMVP&7: &a{MVP_MYSTERY_DUST} &7Mystery Dust (&a40% &7OFF!) &e\u25C0"
+        - '&8&mRegular: {COST} Mystery Dust!'
+        - '&8&mVIP: {VIP_COST} Mystery Dust (20% OFF!)'
+        - "&bMVP&7: &a{MVP_COST} &7Mystery Dust (&a40% &7OFF!) &e\u25C0"
         - ''
-        - '&7Your Cost: &a{MVP_MYSTERY_DUST} &7Mystery Dust'
+        - '&7Your Cost: &a{MVP_COST} &7Mystery Dust'
         - '&eClick to craft!'
         Not-Enough-Mystery-Dust:
         - ''
-        - '&8&mRegular: {MYSTERY_DUST} Mystery Dust!'
-        - '&8&mVIP: {VIP_MYSTERY_DUST} Mystery Dust (20% OFF!)'
-        - "&bMVP&7: &a{MVP_MYSTERY_DUST} &7Mystery Dust (&a40% &7OFF!) &e\u25C0"
+        - '&8&mRegular: {COST} Mystery Dust!'
+        - '&8&mVIP: {VIP_COST} Mystery Dust (20% OFF!)'
+        - "&bMVP&7: &a{MVP_COST} &7Mystery Dust (&a40% &7OFF!) &e\u25C0"
         - ''
-        - '&7Your Cost: &a{MVP_MYSTERY_DUST} &7Mystery Dust'
-        - '&cYou need &b{SURPLUS_MYSTERY_DUST} &cmore mystery dust!'
+        - '&7Your Cost: &a{MVP_COST} &7Mystery Dust'
+        - '&cYou need &b{COST_LEFT} &cmore mystery dust!'
 ```
 
-The lower the `Priority` value is, the higher the discount will be placed. For example, a discount with priority 2 will override a discount with priority 1 if a player has both permissions.
+The higher the `Priority` value is, the higher discount rate will be placed. For example, a discount with `priority 2` will override a discount with `priority 1` if a player has both permissions.
 
-- The `{MYSTERY_DUST}` value represents the regular cost
-- The `{SURPLUS_MYSTERY_DUST}` value represents the mystery dust that the player still needs to get to buy the item
+- The `{COST}` value represents the regular cost.
+- The `{COST_LEFT}` value represents the cost that the player still needs to get in order to buy the item.
