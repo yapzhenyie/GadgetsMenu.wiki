@@ -13,7 +13,9 @@
 *Permission:* gadgetsmenu.commands.about
 
 *Usable in Console:* Yes
-#+HTML: <br> [[#gadgetsmenu-commands][(Back to Top)]]
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu addperm <cosmetic> <type> <player>
 *Description:* Give player's permission to access cosmetic items.
 
@@ -21,18 +23,19 @@
 
 *Usable in Console:* Yes
 
-*Example:* 
-#+BEGIN_EXAMPLE
-/gmenu addperm Gadget MobGun Notch
-#+END_EXAMPLE
-#+HTML: <br>
+*Example:* =/gmenu addperm Gadget MobGun Notch=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu checkupdate
 *Description:* Check latest version of plugin.
 
 *Permission:* gadgetsmenu.commands.checkupdate
 
 *Usable in Console:* Yes
-#+HTML: <br>
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu equip <cosmetic> <type> [player]
 *Description:* Equip the cosmetic specified for the player.
 
@@ -40,26 +43,29 @@
 
 *Usable in Console:* No
 
-*Example:* 
-#+BEGIN_EXAMPLE
-/gmenu equip Gadget MobGun
-/gmenu equip Gadget MobGun Notch
-#+END_EXAMPLE
-#+HTML: <br>
+*Example:* =/gmenu equip Gadget MobGun=, 
+           =/gmenu equip Gadget MobGun Notch=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu help [page]
 *Description:* Prints GadgetsMenu help message.
 
 *Permission:* gadgetsmenu.commands.help
 
 *Usable in Console:* Yes
-#+HTML: <br>
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu main
 *Description:* Bring up main menu.
 
 *Permission:* none
 
 *Usable in Console:* No
-#+HTML: <br>
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu menu <cosmetic> [page]
 *Description:* Bring up specified menu.
 
@@ -67,12 +73,11 @@
 
 *Usable in Console:* No
 
-*Example:* 
-#+BEGIN_EXAMPLE
-/gmenu menu Particles 1
-/gmenu menu Hats 3
-#+END_EXAMPLE
-#+HTML: <br>
+*Example:* =/gmenu menu Particles 1=, 
+           =/gmenu menu Hats 3=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu namepet <name>
 *Description:* Name your pet.
 
@@ -80,11 +85,10 @@
 
 *Usable in Console:* Yes
 
-*Example:* 
-#+BEGIN_EXAMPLE
-/gmenu namepet &cWosh
-#+END_EXAMPLE
-#+HTML: <br>
+*Example:* =/gmenu namepet &cWosh=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu permission <cosmetic|commands> [page]
 *Description:* Gives a list of all permissions.
 
@@ -92,32 +96,32 @@
 
 *Usable in Console:* Yes
 
-*Example:* 
-#+BEGIN_EXAMPLE
-/gmenu permission Hats
-/gmenu permission Hats 2
-#+END_EXAMPLE
-#+HTML: <br>
+*Example:* =/gmenu permission Hats=, 
+           =/gmenu permission Hats 2=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu purge t:<1d|1w|1m|1y>
-(deprecated)
+(deprecated)\\
 *Description:* Remove inactive player data files.
 
 *Permission:* gadgetsmenu.commands.purge
 
 *Usable in Console:* Yes
 
-*Example:* 
-#+BEGIN_EXAMPLE
-/gmenu purge t:1y
-#+END_EXAMPLE
-#+HTML: <br>
+*Example:* =/gmenu purge t:1y=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu reload
 *Description:* Reload the plugin.
 
 *Permission:* gadgetsmenu.commands.reload
 
 *Usable in Console:* Yes
-#+HTML: <br>
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu removeperm <cosmetic> <type> <player>
 *Description:* Remove the permission to access cosmetic item from a player.
 
@@ -125,26 +129,24 @@
 
 *Usable in Console:* Yes
 
-*Example:* 
-#+BEGIN_EXAMPLE
-/gmenu removeperm Emote RIP Notch
-#+END_EXAMPLE
-#+HTML: <br>
+*Example:* =/gmenu removeperm Emote RIP Notch=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu reset <all|cosmetic> <all|player>
 *Description:* Reset active cosmetics.
 
 *Permission:* gadgetsmenu.commands.reset
 
-*Aliases:* remove, unequip
+*Aliases:* =remove, unequip=
 
 *Usable in Console:* Yes
 
-*Example:* 
-#+BEGIN_EXAMPLE
-/gmenu reset all all
-/gmenu reset Hat Notch
-#+END_EXAMPLE
-#+HTML: <br>
+*Example:* =/gmenu reset all all=, 
+           =/gmenu reset Hat Notch=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu settings <setting> <value>
 *Description:* Modify personal settings.
 
@@ -152,13 +154,11 @@
 
 *Usable in Console:* No
 
-*Example:* 
-#+BEGIN_EXAMPLE
-/gmenu settings bypasscooldown true
-/gmenu settings selfmorphview false
-#+END_EXAMPLE
-#+HTML: <br>
-#+HTML: <br>
+*Example:* =/gmenu settings bypasscooldown true=, 
+           =/gmenu settings selfmorphview false=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu status <player>
 *Description:* Check player's data.
 
@@ -169,18 +169,67 @@
 
 
 ** Mystery Dust Commands
-|Command|Permission|Description|Usable in Console?| 
-|-+-+-|
-|/mysterydust add <player> <amount>|gadgetsmenu.mysterydust.add|Add mystery dust to a player.|Yes|
-|/mysterydust check <player>|gadgetsmenu.mysterydust.check|Check current mystery dust of a player.|Yes|
-|/mysterydust pay <player> <amount>|gadgetsmenu.mysterydust.pay|Transfer mystery dust to a player.|No|
-|/mysterydust remove <player> <amount>|gadgetsmenu.mysterydust.remove|Remove mystery dust from a player.|Yes|
-|/mysterydust set <player> <amount>|gadgetsmenu.mysterydust.set|Sets a player's mystery dust.|Yes|
+*** /mysterydust add <player> <amount>
+*Description:* Add mystery dust to a player.
+
+*Permission:* gadgetsmenu.mysterydust.add
+
+*Aliases:* =give=
+
+*Usable in Console:* Yes
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
+*** /mysterydust check <player>
+*Description:* Check current mystery dust of a player.
+
+*Permission:* gadgetsmenu.mysterydust.check
+
+*Usable in Console:* Yes
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
+*** /mysterydust pay <player> <amount>
+*Description:* Transfer mystery dust to a player.
+
+*Permission:* gadgetsmenu.mysterydust.pay
+
+*Aliases:* =transfer=
+
+*Usable in Console:* No
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
+*** /mysterydust remove <player> <amount>
+*Description:* Remove mystery dust from a player.
+
+*Permission:* gadgetsmenu.mysterydust.remove
+
+*Usable in Console:* Yes
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
+*** /mysterydust set <player> <amount>
+*Description:* Sets a player's mystery dust.
+
+*Permission:* gadgetsmenu.mysterydust.set
+
+*Usable in Console:* Yes
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+#+HTML: <br>
 
 
 ** Mystery Boxes Commands
-|Command|Permission|Description|Usable in Console?| 
-|-+-+-|
+*** /gmysteryboxes check [player]
+*Description:* Check player's mystery boxes amount.
+
+*Permission:* gadgetsmenu.mysterydust.check
+
+*Usable in Console:* Yes
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 |/gmysteryboxes check [player]|gadgetsmenu.mysteryboxes.check|Check player's mystery boxes amount.|Yes|
 |/gmysteryboxes gift <player> <pack>|gadgetsmenu.mysteryboxes.gift|Give mystery gifts to a player.|Yes|
 |/gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false] [reqperm=false]|gadgetsmenu.mysteryboxes.give|Give mystery boxes to a player.|Yes|
