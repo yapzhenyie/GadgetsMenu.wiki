@@ -1,10 +1,13 @@
-Supported 1.8~1.12 spigot.
+GadgetsMenu does not have built-in Morphs, 3rd plugin is required to enable Morphs.
 
 To enable Morphs, you need to install the plugins Lib's Disguises and ProtocolLib! If you have installed the wrong version of the plugins on your server, you will get errors.
 
 ## Plugin Page:
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.81/)
  - ProtocolLib: [LINK](https://www.spigotmc.org/resources/protocollib.1997/)
+
+## 1.13 & 1.14+
+ - Lib's Disguises is now premium plugin. If you wouldn't like to use Lib's Disguises, you can choose [iDisguises](https://www.spigotmc.org/resources/idisguise.5509/) instead.
 
 ## 1.12:
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.32453/)
