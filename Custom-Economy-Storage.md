@@ -1,7 +1,7 @@
- - First, we need to open the plugin.yml and add the "depend" or "softdepend" entry so the server knows that your plugin depends on GadgetsMenu.
+ - First, you need to open `plugin.yml` file in your plugin and add `depend` or `softdepend` entry so the server knows that your plugin depends on GadgetsMenu.
 ```
 name: CustomEconomy
-main: com.yapzhenyie.CustomEconomy.CustomEconomyMain
+main: com.yapzhenyie.customeconomy.CustomEconomyMain
 version: 1.0.0
 author: yapzhenyie
 softdepend: [GadgetsMenu]
@@ -15,37 +15,37 @@ softdepend: [GadgetsMenu]
 ```
 import com.yapzhenyie.GadgetsMenu.economy.GEconomyProvider;
 import com.yapzhenyie.GadgetsMenu.economy.GStorage;
-import com.yapzhenyie.GadgetsMenu.player.PlayerManager;
+import com.yapzhenyie.GadgetsMenu.player.OfflinePlayerManager;
 
 public class Economy_CustomEconomy extends GEconomyProvider {
 
 	public Economy_CustomEconomy(CustomEconomyMain yourPlugin) {
-                //Plugin plugin, String storage
+                //Plugin plugin, your storage name
 		super(yourPlugin, "Custom-Storage");
 	}
 
 	@Override
-	public int getMysteryDust(PlayerManager pManager) {
+	public int getMysteryDust(OfflinePlayerManager pManager) {
 		return 0;
 	}
 
 	@Override
-	public void addMysteryDust(PlayerManager pManager, int amount) {
+	public void addMysteryDust(OfflinePlayerManager pManager, int amount) {
                // Add your code here.
 	}
 
 	@Override
-	public void setMysteryDust(PlayerManager pManager, int amount) {
+	public void setMysteryDust(OfflinePlayerManager pManager, int amount) {
                // Add your code here.
 	}
 
 	@Override
-	public void removeMysteryDust(PlayerManager pManager, int amount) {
+	public void removeMysteryDust(OfflinePlayerManager pManager, int amount) {
                // Add your code here.
 	}
 
 	@Override
-	public int syncMysteryDust(PlayerManager pManager) {
+	public int syncMysteryDust(OfflinePlayerManager pManager) {
 		return 0;
 	}
 }
