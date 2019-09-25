@@ -24,7 +24,9 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |-|-|
 |mystery_dust|Gets the player's mystery dust.|
 |mystery_boxes|Gets the player's mystery boxes.|
-|pet_name|Gets the name of the pet.|
+|<pet>_pet_name Ex:baby_pig_pet_name|Gets the name of the pet.|
+|current_pet_name|Gets the name of current spawned pet.|
+|pet_name (Deprecated)|Gets the name of the pet.|
 |unlocked_total|Gets the amount of cosmtics that player has unlocked.|
 |unlocked_hats|Gets the amount of hats that player has unlocked.|
 |unlocked_animated_hats|Gets the amount of animated hats that player has unlocked.|
@@ -73,6 +75,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 |unlocked_banners_percentages|Get the percentages of banners that player has unlocked.|
 |unlocked_emotes_percentages|Get the percentages of emotes that player has unlocked.|
 |unlocked_cloaks_percentages|Get the percentages of cloaks that player has unlocked.|
+|equipped_cosmetics|Get the cosmetics that player equipped.|
 |equipped_hat|Get the hat that player is equip.|
 |equipped_animated_hat|Get the animated hat that player is equip.|
 |equipped_particle|Get the particle that player is equip.|
