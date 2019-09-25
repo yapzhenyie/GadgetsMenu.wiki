@@ -4,7 +4,16 @@
 - <argument> indicates the argument is required.
 - [argument] indicates the argument is optional.
 
+Tips:
+ 1. Point your cursor at in-game command description will display more details about the command.
+ 2. You can use ''Tab'' to auto fill missing arguments.
 
+
+-----
+
+- [[#main-commands][Main Commands]]
+- [[#mystery-dust-commands][Mystery Dust Commands]]
+- [[#mystery-boxes-commands][Mystery Boxes Commands]]
 
 ** Main Commands
 *** /gmenu about
