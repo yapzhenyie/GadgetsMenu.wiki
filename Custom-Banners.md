@@ -56,7 +56,9 @@ Custom-Banners:
     - LIGHT_BLUE:TRIANGLE_TOP
 
     # The lore of banner.
-    Lore: ''
+    Lore:
+      Locked: ''
+      Unlocked: ''
 
 ```
 
