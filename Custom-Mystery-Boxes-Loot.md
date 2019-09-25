@@ -1,4 +1,4 @@
-For those who're using the premium version are able to create custom mystery boxes loot. Custom command will be execute When player found the certain loot.
+Custom Loots only available for premium version. With premium version, you will be able to create custom mystery boxes loot.
 
 ```
 Custom-Loots:
@@ -10,10 +10,25 @@ Custom-Loots:
     Rarity: Common
     # The category of custom loot.
     Category: '&cMoney'
+    # Can this item can be found in mystery boxes.
+    CanBeFound: true
     Execute-Command:
       # Set to true will execute the command when player found loot.
       Enabled: true
       # The command that execute when player found loot.
       # Placeholder: {PLAYER}
-      Command: eco give {PLAYER} 10
+      Commands:
+      - eco give {PLAYER} 10
+  Diamond-Suit:
+    Name: '&6Diamond Armor'
+    Rarity: Legendary
+    Category: '&cArmor'
+    CanBeFound: true
+    Execute-Command:
+      Enabled: true
+      Commands:
+      - give {PLAYER} minecraft:diamond_helmet 1
+      - give {PLAYER} minecraft:diamond_chestplate 1
+      - give {PLAYER} minecraft:diamond_leggings 1
+      - give {PLAYER} minecraft:diamond_boots 1
 ```
