@@ -34,7 +34,7 @@ Custom-Hats:
     # Simply paste the url right here.
     Texture: http://textures.minecraft.net/texture/eb7af9e4411217c7de9c60acbd3c3fd6519783332a1b3bc56fbfce90721ef35
 
-    # Set to true will able player's to equip it.
+    # Set to true will able player to equip it.
     Enabled: false
 
     # Can this hat found in mystery boxes?
@@ -44,7 +44,9 @@ Custom-Hats:
     Purchasable: true
 
     # The lore of hat.
-    Lore: ''
+    Lore:
+      Locked: ''
+      Unlocked: ''
 
   # This name will store in GadgetsMenu cache and use for mystery boxes, 
   # so do not use the same name!
@@ -76,7 +78,9 @@ Custom-Hats:
     Purchasable: true
 
     # The lore of hat.
-    Lore: ''
+    Lore: 
+      Locked: ''
+      Unlocked: ''
 ```
 
 ## How to get a player's skin texture?
