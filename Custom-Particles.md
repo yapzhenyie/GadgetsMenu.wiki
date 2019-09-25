@@ -55,6 +55,6 @@ Custom-Particles:
 
 ## Particle Effects
 Here is a list of particle effects.</p>
-Particle Effects are depends on your server version. If you're using spigot 1.8, you're not able to use 1.9 particle effects.
+You can only use the particle effects that are available in your server. If you're using spigot 1.8 server, you're not able to use 1.9 particle effects.
 https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Particle-Effects
 
