@@ -136,17 +136,24 @@ Note that you must fill up all the quality which is 1 to 5. Missing any of it wi
 ```
   Mystery-Boxes-Reward:
     Enabled: true
+    # Chances that a player will gain a Mystery Box when achieve certain play time.
     Chance-To-Get-Mystery-Box: 60
+    # What quality of Mystery Box the player will get.
     Chance:
       One-Star: 5
       Two-Star: 10
       Three-Star: 60
       Four-Star: 20
       Five-Star: 5
+    # How long the Mystery Box will expired?
+    Expiry-Date-In-Days: 7
     Play-Time:
       Hours: 0
       Minutes: 60
       Seconds: 0
+    # Which world you want player's play time to be count.
+    Enabled-Worlds:
+    - '*'
     Message:
       One-Star: '&fYou found a &e✰&7✰✰✰✰ &fMystery Box!'
       Two-Star: '&fYou found a &e✰✰&7✰✰✰ &fMystery Box!'
