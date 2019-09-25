@@ -67,7 +67,9 @@ Custom-Emotes:
     - 3:41ac21d93ce17f2b7ee2e0e07a983eeb4a539e341ce5c77c36c722f77a2235
 
     # The lore of emote.
-    Lore: ''
+    Lore:
+      Locked: ''
+      Unlocked: ''
 ```
 
 ## How to get a player's skin texture?
