@@ -1,7 +1,7 @@
 # GadgetsMenu Cosmetic Item Purchase
 
 - [Settings](#settings)
-- [Screenshots](#screenshots)
+- [Step to purchase cosmetic item](#step-to-purchase-cosmetic-item)
 
 ----
 
@@ -39,26 +39,21 @@ Cosmetic-Item-Purchase:
   Execute-Command: pex user {PLAYER} add {PERMISSION}
 ```
 
-## Screenshots
+## Step to purchase cosmetic item
 
-Step 1 (Choose a cosmetic):
+Step 1 (Choose a cosmetic item that you want to purchase):
 
 ![Step 1](https://i.imgur.com/dYtJb65.png)
 
 
-Step 2 (Select a item):
-
-![Step 2](https://imgur.com/222pTtY.png)
-
-
-Step 3 (Confirm or Cancel purchasing):
+Step 2 (Click `Confirm` or `Cancel` purchasing):
 
 ![Step 3](https://imgur.com/222pTtY.png)
 ![Step 3](https://imgur.com/gFngP8l.png)
 
 
-Step 4 (Wear your new item):
+Step 3 (You have your item now):
 
 ![Step 4](https://imgur.com/D7YlFT1.png)
 
-Go to the [top](#gadgetsmenu-cosmetic-item-purchase) of the page
+[Go to Top](#gadgetsmenu-cosmetic-item-purchase)
