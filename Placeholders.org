@@ -42,6 +42,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 
 *** current_pet_name
 (Required 4.5.0+)
+
 *Description:* Gets the name of current spawned pet.
 
 *** pet_name
