@@ -90,7 +90,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 *Description:* Get the percentages of cosmetics that player has unlocked.
 
 *** unlocked_<cosmetic>_percentages
-*Description:* Get the percentages of hats that player has unlocked.
+*Description:* Get the percentages of specific cosmetic that player has unlocked.
 
 *Example:* =unlocked_hats_percentages=, =unlocked_animated_hats_percentages=, =unlocked_particles_percentages=, =unlocked_suits_percentages=, =unlocked_gadgets_percentages=, =unlocked_pets_percentages=, =unlocked_miniatures_percentages=, =unlocked_morphs_percentages=, =unlocked_banners_percentages=, =unlocked_emotes_percentages=, =unlocked_cloaks_percentages=
 
@@ -101,7 +101,7 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 *Description:* Get the cosmetics that player equipped.
 
 *** equipped_<cosmetic>
-*Description:* Get the hat that player is equip.
+*Description:* Get the specific cosmetic that player equipped.
 
 *Example:* =equipped_hat=, =equipped_animated_hat=, =equipped_particle=, =equipped_suit_helmet=, =equipped_suit_chestplate=, =equipped_suit_leggings=, =equipped_suit_boots=, =equipped_gadget=, =equipped_pet=, =equipped_miniature=, =equipped_morph=, =equipped_banner=, =equipped_emote=, =equipped_cloak=
 
