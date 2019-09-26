@@ -3,40 +3,40 @@
 You can also check permission in-game by using command /gmenu permissions <cosmetic|commands>
 <p> </p>
 
-- [GadgetsMenu](#gadgetsmenu-gadgetsmenu-top)
-- [Cosmetics](#cosmetics-gadgetsmenucosmetics-top)
-- [Commands](#commands-gadgetsmenucommands-top)
-- [Auto Equip Cosmetic](#auto-equip-cosmetic-gadgetsmenuautoequip-top)
-- [Bypass Duration](#bypass-duration-gadgetsmenubypassduration-top)
-- [Bypass Region](#bypass-region-gadgetsmenubypassregion-top)
-- [Mystery Boxes](#mystery-boxes-gadgetsmenumysteryboxesopen-top)
-- [Mystery Vault Animations](#mystery-vault-animations-gadgetsmenuanimations-top)
-- [Open Multiple Mystery Boxes](#open-multiple-mystery-boxes-gadgetsmenumultipleboxes-top)
-- [Hats](#hats-gadgetsmenuhats-top)
-- [Animated Hats](#animated-hats-gadgetsmenuanimatedhats-top)
-- [Particles](#particles-gadgetsmenuparticles-top)
-- [Suits](#suits-gadgetsmenusuits-top)
-- [Gadgets](#gadgets-gadgetsmenugadgets-top)
-- [Pets](#pets-gadgetsmenupets-top)
-- [Miniatures](#miniatures-gadgetsmenuminiatures-top)
-- [Morphs](#morphs-gadgetsmenumorphs-top)
-- [Banners](#banners-gadgetsmenubanners-top)
-- [Emotes](#emotes-gadgetsmenuemotes-top)
-- [Cloaks](#cloaks-gadgetsmenucloaks-top)
+- [GadgetsMenu](#gadgetsmenu-gadgetsmenu)
+- [Cosmetics](#cosmetics-gadgetsmenucosmetics)
+- [Commands](#commands-gadgetsmenucommands)
+- [Auto Equip Cosmetic](#auto-equip-cosmetic-gadgetsmenuautoequip)
+- [Bypass Duration](#bypass-duration-gadgetsmenubypassduration)
+- [Bypass Region](#bypass-region-gadgetsmenubypassregion)
+- [Mystery Boxes](#mystery-boxes-gadgetsmenumysteryboxesopen)
+- [Mystery Vault Animations](#mystery-vault-animations-gadgetsmenuanimations)
+- [Open Multiple Mystery Boxes](#open-multiple-mystery-boxes-gadgetsmenumultipleboxes)
+- [Hats](#hats-gadgetsmenuhats)
+- [Animated Hats](#animated-hats-gadgetsmenuanimatedhats)
+- [Particles](#particles-gadgetsmenuparticles)
+- [Suits](#suits-gadgetsmenusuits)
+- [Gadgets](#gadgets-gadgetsmenugadgets)
+- [Pets](#pets-gadgetsmenupets)
+- [Miniatures](#miniatures-gadgetsmenuminiatures)
+- [Morphs](#morphs-gadgetsmenumorphs)
+- [Banners](#banners-gadgetsmenubanners)
+- [Emotes](#emotes-gadgetsmenuemotes)
+- [Cloaks](#cloaks-gadgetsmenucloaks)
 
 ----
 </p>
 
 If you do not know how to setup permission for a "default" rank player, here's an example.
 A player might need these permissions to use GadgetsMenu smoothly.
- - gadgetsmenu.menuselector
- - gadgetsmenu.mysteryboxes.open.*
- - gadgetsmenu.animations.normal
- - gadgetsmenu.summonpet (Optional)
+ - `gadgetsmenu.menuselector`
+ - `gadgetsmenu.mysteryboxes.open.*`
+ - `gadgetsmenu.animations.normal`
+ - `gadgetsmenu.summonpet` (Optional)
 
 </p>
 
-### GadgetsMenu (gadgetsmenu.*) ([top](#gadgetsmenu-permissions))
+### GadgetsMenu (gadgetsmenu.*)
 * `gadgetsmenu.cosmetics.*` - Granted permission to access to all cosmetics items.
 * `gadgetsmenu.commands.*` - Granted permission to access to all commands.
 * `gadgetsmenu.menuselector` - Give player's menu selector on join.
@@ -46,7 +46,9 @@ A player might need these permissions to use GadgetsMenu smoothly.
 * `gadgetsmenu.summonpet` - Allows the player to summon pet.
 * `gadgetsmenu.discount.*` - Granted player to have the highest discount rate.
 
-### Cosmetics (gadgetsmenu.cosmetics.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Cosmetics (gadgetsmenu.cosmetics.*)
 ```
  gadgetsmenu.hats.*
  gadgetsmenu.animatedhats.*
@@ -61,7 +63,9 @@ A player might need these permissions to use GadgetsMenu smoothly.
  gadgetsmenu.cloaks.*
 ```
 
-### Commands (gadgetsmenu.commands.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Commands (gadgetsmenu.commands.*)
 ```
  gadgetsmenu.commands.about
  gadgetsmenu.commands.addpermission
@@ -88,15 +92,22 @@ A player might need these permissions to use GadgetsMenu smoothly.
  gadgetsmenu.mysteryboxes.giveall
  gadgetsmenu.mysteryboxes.mode
 ```
-### Auto Equip Cosmetic (gadgetsmenu.autoequip.*) ([top](#gadgetsmenu-permissions))
+
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Auto Equip Cosmetic (gadgetsmenu.autoequip.*)
 * `gadgetsmenu.autoequip.purchase` - Equip purchased cosmetic item automatically.
 * `gadgetsmenu.autoequip.foundloot` - Equip cosmetic item found from mystery boxes.
 
-### Bypass Duration (gadgetsmenu.bypassduration.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Bypass Duration (gadgetsmenu.bypassduration.*)
 * `gadgetsmenu.bypassduration.discoball` - Bypass the duration of Disco Ball Gadget.
 * `gadgetsmenu.bypassduration.djbooth` - Bypass the duration of DJBooth Gadget.
 
-### Mystery Boxes (gadgetsmenu.mysteryboxes.open.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Mystery Boxes (gadgetsmenu.mysteryboxes.open.*)
 Allows a player to open specified mystery boxes.
 Crafted Mystery Box will not be affected by these permissions.
 ```
@@ -107,7 +118,9 @@ Crafted Mystery Box will not be affected by these permissions.
  gadgetsmenu.mysteryboxes.open.5
 ```
 
-### Mystery Vault Animations (gadgetsmenu.animations.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Mystery Vault Animations (gadgetsmenu.animations.*)
 ```
  gadgetsmenu.animations.random
  gadgetsmenu.animations.none
@@ -120,14 +133,18 @@ Crafted Mystery Box will not be affected by these permissions.
  gadgetsmenu.animations.holiday
 ```
 
-### Open Multiple Mystery Boxes (gadgetsmenu.multipleboxes.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Open Multiple Mystery Boxes (gadgetsmenu.multipleboxes.*)
 ```
  gadgetsmenu.multipleboxes.20
  gadgetsmenu.multipleboxes.50
  gadgetsmenu.multipleboxes.250
 ```
 
-### Hats (gadgetsmenu.hats.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Hats (gadgetsmenu.hats.*)
 ```
  gadgetsmenu.hats.hamburger
  gadgetsmenu.hats.chocolatedonut
@@ -327,7 +344,9 @@ Crafted Mystery Box will not be affected by these permissions.
  gadgetsmenu.hats.pacman
 ```
 
-### Animated Hats (gadgetsmenu.animatedhats.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Animated Hats (gadgetsmenu.animatedhats.*)
 ```
  gadgetsmenu.animatedhats.siren
  gadgetsmenu.animatedhats.trafficlight
@@ -339,7 +358,9 @@ Crafted Mystery Box will not be affected by these permissions.
  gadgetsmenu.animatedhats.brokentv
 ```
 
-### Particles (gadgetsmenu.particles.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Particles (gadgetsmenu.particles.*)
 ```
  gadgetsmenu.particles.watersplash
  gadgetsmenu.particles.dripwater
@@ -363,7 +384,9 @@ Crafted Mystery Box will not be affected by these permissions.
  gadgetsmenu.particles.smoke
 ```
 
-### Suits (gadgetsmenu.suits.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Suits (gadgetsmenu.suits.*)
 ```
  gadgetsmenu.suits.frog.*
    gadgetsmenu.suits.frog.helmet
@@ -462,7 +485,9 @@ Crafted Mystery Box will not be affected by these permissions.
    gadgetsmenu.suits.vampire.boots
 ```
 
-### Gadgets (gadgetsmenu.gadgets.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Gadgets (gadgetsmenu.gadgets.*)
 ```
 Fun and Games
  gadgetsmenu.gadgets.magic9ball
@@ -523,7 +548,9 @@ Visual
  gadgetsmenu.gadgets.dracula
 ```
 
-### Pets (gadgetsmenu.pets.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Pets (gadgetsmenu.pets.*)
 ```
  gadgetsmenu.pets.cow.*
    gadgetsmenu.pets.cow
@@ -696,7 +723,9 @@ Visual
    gadgetsmenu.pets.babywhitellama
 ```
 
-### Miniatures (gadgetsmenu.miniatures.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Miniatures (gadgetsmenu.miniatures.*)
 ```
  gadgetsmenu.miniatures.doge
  gadgetsmenu.miniatures.mrsmiley
@@ -722,7 +751,9 @@ Visual
  gadgetsmenu.miniatures.snowglobe
 ```
 
-### Morphs (gadgetsmenu.morphs.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Morphs (gadgetsmenu.morphs.*)
 ```
  gadgetsmenu.morphs.pig
  gadgetsmenu.morphs.cow
@@ -740,7 +771,9 @@ Visual
  gadgetsmenu.morphs.guardian
 ```
 
-### Banners (gadgetsmenu.banners.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Banners (gadgetsmenu.banners.*)
 ```
  gadgetsmenu.banners.snowbunny
  gadgetsmenu.banners.reindeer
@@ -763,7 +796,9 @@ Visual
  gadgetsmenu.banners.devourer
 ```
 
-### Emotes (gadgetsmenu.emotes.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Emotes (gadgetsmenu.emotes.*)
 ```
  gadgetsmenu.emotes.smile
  gadgetsmenu.emotes.cool
@@ -784,7 +819,9 @@ Visual
  gadgetsmenu.emotes.dealwithit
 ```
 
-### Cloaks (gadgetsmenu.cloaks.*) ([top](#gadgetsmenu-permissions))
+[(Back to Top)](#gadgetsmenu-permissions)
+
+### Cloaks (gadgetsmenu.cloaks.*)
 ```
  gadgetsmenu.cloaks.superhero
  gadgetsmenu.cloaks.mystical
@@ -798,4 +835,4 @@ Visual
  gadgetsmenu.cloaks.archangel
 ```
 
-Go to the [top](#gadgetsmenu-permissions) of the page
+[(Back to Top)](#gadgetsmenu-permissions)
