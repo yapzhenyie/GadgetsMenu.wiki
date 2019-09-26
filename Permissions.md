@@ -552,11 +552,8 @@ Visual
 
 ### Pets (gadgetsmenu.pets.*)
 ```
- gadgetsmenu.pets.cow.*
-   gadgetsmenu.pets.cow
-   gadgetsmenu.pets.babycow
-   gadgetsmenu.pets.mushroomcow
-   gadgetsmenu.pets.babymushroomcow
+ gadgetsmenu.pets.silverfish.*
+   gadgetsmenu.pets.silverfish
 
  gadgetsmenu.pets.chicken.*
    gadgetsmenu.pets.chicken
@@ -565,26 +562,6 @@ Visual
  gadgetsmenu.pets.wolf.*
    gadgetsmenu.pets.wolf
    gadgetsmenu.pets.babywolf
-
- gadgetsmenu.pets.pig.*
-   gadgetsmenu.pets.pig
-   gadgetsmenu.pets.babypig
-   gadgetsmenu.pets.pigzombie
-   gadgetsmenu.pets.babypigzombie
-
- gadgetsmenu.pets.silverfish.*
-   gadgetsmenu.pets.silverfish
-
- gadgetsmenu.pets.endermite.*
-   gadgetsmenu.pets.endermite
-
- gadgetsmenu.pets.zombie.*
-   gadgetsmenu.pets.zombie
-   gadgetsmenu.pets.babyzombie
-   gadgetsmenu.pets.husk
-   gadgetsmenu.pets.babyhusk
-   gadgetsmenu.pets.redlittlehelper
-   gadgetsmenu.pets.greenlittlehelper
 
  gadgetsmenu.pets.cat.*
    gadgetsmenu.pets.blackcat
@@ -595,6 +572,25 @@ Visual
    gadgetsmenu.pets.babysiamesecat
    gadgetsmenu.pets.wildocelot
    gadgetsmenu.pets.babywildocelot
+
+
+ gadgetsmenu.pets.zombie.*
+   gadgetsmenu.pets.zombie
+   gadgetsmenu.pets.babyzombie
+   gadgetsmenu.pets.husk
+   gadgetsmenu.pets.babyhusk
+   gadgetsmenu.pets.redlittlehelper
+   gadgetsmenu.pets.greenlittlehelper
+
+ gadgetsmenu.pets.bat.*
+   gadgetsmenu.pets.bat
+
+ gadgetsmenu.pets.spider.*
+   gadgetsmenu.pets.spider
+   gadgetsmenu.pets.cavespider
+
+ gadgetsmenu.pets.snowman.*
+   gadgetsmenu.pets.snowman
 
  gadgetsmenu.pets.rabbit.*
    gadgetsmenu.pets.blackrabbit
@@ -609,6 +605,76 @@ Visual
    gadgetsmenu.pets.babysaltandpepperrabbit
    gadgetsmenu.pets.whiterabbit
    gadgetsmenu.pets.babywhiterabbit
+
+ gadgetsmenu.pets.villager.*
+   gadgetsmenu.pets.blacksmithvillager
+   gadgetsmenu.pets.babyblacksmithvillager
+   gadgetsmenu.pets.butchervillager
+   gadgetsmenu.pets.babybutchervillager
+   gadgetsmenu.pets.farmervillager
+   gadgetsmenu.pets.babyfarmervillager
+   gadgetsmenu.pets.librarianvillager
+   gadgetsmenu.pets.babylibrarianvillager
+   gadgetsmenu.pets.priestvillager
+   gadgetsmenu.pets.babypriestvillager
+   gadgetsmenu.pets.zombievillager
+   gadgetsmenu.pets.babyzombievillager
+   gadgetsmenu.pets.witch
+   gadgetsmenu.pets.evoker
+   gadgetsmenu.pets.vindicator
+   gadgetsmenu.pets.illusioner
+
+ gadgetsmenu.pets.golem.*
+   gadgetsmenu.pets.golem
+
+ gadgetsmenu.pets.enderman.*
+   gadgetsmenu.pets.enderman
+
+ gadgetsmenu.pets.blaze.*
+   gadgetsmenu.pets.blaze
+
+ gadgetsmenu.pets.endermite.*
+   gadgetsmenu.pets.endermite
+
+ gadgetsmenu.pets.cow.*
+   gadgetsmenu.pets.cow
+   gadgetsmenu.pets.babycow
+   gadgetsmenu.pets.mushroomcow
+   gadgetsmenu.pets.babymushroomcow
+
+ gadgetsmenu.pets.creeper.*
+   gadgetsmenu.pets.creeper
+   gadgetsmenu.pets.poweredcreeper
+
+ gadgetsmenu.pets.horse.*
+   gadgetsmenu.pets.blackhorse
+   gadgetsmenu.pets.babyblackhorse
+   gadgetsmenu.pets.brownhorse
+   gadgetsmenu.pets.babybrownhorse
+   gadgetsmenu.pets.chestnuthorse
+   gadgetsmenu.pets.babychestnuthorse
+   gadgetsmenu.pets.creamyhorse
+   gadgetsmenu.pets.babycreamyhorse
+   gadgetsmenu.pets.darkbrownhorse
+   gadgetsmenu.pets.babydarkbrownhorse
+   gadgetsmenu.pets.grayhorse
+   gadgetsmenu.pets.babygrayhorse
+   gadgetsmenu.pets.whitehorse
+   gadgetsmenu.pets.babywhitehorse
+   gadgetsmenu.pets.donkey
+   gadgetsmenu.pets.babydonkey
+   gadgetsmenu.pets.mule
+   gadgetsmenu.pets.babymule
+   gadgetsmenu.pets.skeletonhorse
+   gadgetsmenu.pets.babyskeletonhorse
+   gadgetsmenu.pets.undeadhorse
+   gadgetsmenu.pets.babyundeadhorse
+
+ gadgetsmenu.pets.pig.*
+   gadgetsmenu.pets.pig
+   gadgetsmenu.pets.babypig
+   gadgetsmenu.pets.pigzombie
+   gadgetsmenu.pets.babypigzombie
 
  gadgetsmenu.pets.sheep.*
    gadgetsmenu.pets.blacksheep
@@ -643,70 +709,22 @@ Visual
    gadgetsmenu.pets.babywhitesheep
    gadgetsmenu.pets.yellowsheep
    gadgetsmenu.pets.babyyellowsheep
-
- gadgetsmenu.pets.horse.*
-   gadgetsmenu.pets.blackhorse
-   gadgetsmenu.pets.babyblackhorse
-   gadgetsmenu.pets.brownhorse
-   gadgetsmenu.pets.babybrownhorse
-   gadgetsmenu.pets.chestnuthorse
-   gadgetsmenu.pets.babychestnuthorse
-   gadgetsmenu.pets.creamyhorse
-   gadgetsmenu.pets.babycreamyhorse
-   gadgetsmenu.pets.darkbrownhorse
-   gadgetsmenu.pets.babydarkbrownhorse
-   gadgetsmenu.pets.grayhorse
-   gadgetsmenu.pets.babygrayhorse
-   gadgetsmenu.pets.whitehorse
-   gadgetsmenu.pets.babywhitehorse
-   gadgetsmenu.pets.donkey
-   gadgetsmenu.pets.babydonkey
-   gadgetsmenu.pets.mule
-   gadgetsmenu.pets.babymule
-   gadgetsmenu.pets.skeletonhorse
-   gadgetsmenu.pets.babyskeletonhorse
-   gadgetsmenu.pets.undeadhorse
-   gadgetsmenu.pets.babyundeadhorse
-
- gadgetsmenu.pets.villager.*
-   gadgetsmenu.pets.blacksmithvillager
-   gadgetsmenu.pets.babyblacksmithvillager
-   gadgetsmenu.pets.butchervillager
-   gadgetsmenu.pets.babybutchervillager
-   gadgetsmenu.pets.farmervillager
-   gadgetsmenu.pets.babyfarmervillager
-   gadgetsmenu.pets.librarianvillager
-   gadgetsmenu.pets.babylibrarianvillager
-   gadgetsmenu.pets.priestvillager
-   gadgetsmenu.pets.babypriestvillager
-   gadgetsmenu.pets.zombievillager
-   gadgetsmenu.pets.babyzombievillager
-   gadgetsmenu.pets.witch
-   gadgetsmenu.pets.evoker
-   gadgetsmenu.pets.vindicator
-   gadgetsmenu.pets.illusioner
-
- gadgetsmenu.pets.spider.*
-   gadgetsmenu.pets.spider
-   gadgetsmenu.pets.cavespider
+   gadgetsmenu.pets.rainbowsheep
    
+ gadgetsmenu.pets.slime.*
+   gadgetsmenu.pets.bigslime
+   gadgetsmenu.pets.smallslime
+   gadgetsmenu.pets.tinyslime
+
+ gadgetsmenu.pets.magmacube.*
+   gadgetsmenu.pets.bigmagmacube
+   gadgetsmenu.pets.smallmagmacube
+   gadgetsmenu.pets.tinymagmacube
+
  gadgetsmenu.pets.skeleton.*
    gadgetsmenu.pets.skeleton
    gadgetsmenu.pets.witherskeleton
    gadgetsmenu.pets.strayskeleton
-
- gadgetsmenu.pets.blaze.*
-   gadgetsmenu.pets.blaze
-
- gadgetsmenu.pets.creeper.*
-   gadgetsmenu.pets.creeper
-   gadgetsmenu.pets.poweredcreeper
-
- gadgetsmenu.pets.golem.*
-   gadgetsmenu.pets.golem
-
- gadgetsmenu.pets.snowman.*
-   gadgetsmenu.pets.snowman
 
  gadgetsmenu.pets.polarbear.*
    gadgetsmenu.pets.polarbear
