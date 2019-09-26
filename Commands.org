@@ -117,10 +117,17 @@
 
 *Usable in Console:* Yes
 
-*Usage:* =/gmenu petitems add <item> <player> <amount>=, =/gmenu petitems check <player>=, =/gmenu petitems remove <item> <player> <amount>=, =/gmenu petitems set <item> <player> <amount>=
+*Usage:* 
+  - =/gmenu petitems add <item> <player> <amount>=
+  - =/gmenu petitems check <player>=
+  - =/gmenu petitems remove <item> <player> <amount>=
+  - =/gmenu petitems set <item> <player> <amount>=
 
-*Example:* =/gmenu petitems add Apple Notch 10, 
-           =/gmenu petitems check Notch=, =/gmenu petitems remove Water Notch 3=, =/gmenu petitems set Stick Notch 25=
+*Example:* 
+  - =/gmenu petitems add Apple Notch 10=
+  - =/gmenu petitems check Notch=
+  - =/gmenu petitems remove Water Notch 3=
+  - =/gmenu petitems set Stick Notch 25=
 
 [[#gadgetsmenu-commands][(Back to Top)]]
 
