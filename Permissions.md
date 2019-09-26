@@ -32,6 +32,7 @@ A player might need these permissions to use GadgetsMenu smoothly.
  - gadgetsmenu.menuselector
  - gadgetsmenu.mysteryboxes.open.*
  - gadgetsmenu.animations.normal
+ - gadgetsmenu.summonpet (Optional)
 
 </p>
 
@@ -40,6 +41,10 @@ A player might need these permissions to use GadgetsMenu smoothly.
 * **gadgetsmenu.commands.*** - Access to all commands.
 * **gadgetsmenu.menuselector** - Give player's menu selector on join.
 * **gadgetsmenu.cooldown.bypass** - Allows to toggle cooldown timer bypass option.
+* **gadgetsmenu.bypassregion** - Player can bypass blacklisted regions and able to access cosmetic items in blacklisted regions.
+* **gadgetsmenu.ridepet** - Allows the player to ride its pet.
+* **gadgetsmenu.summonpet** - Allows the player to summon pet.
+* **gadgetsmenu.discount.*** - Granted player to have the highest discount rate.
 
 ### Cosmetics (gadgetsmenu.cosmetics.*) ([top](#gadgetsmenu-permissions))
 ```
@@ -59,6 +64,7 @@ A player might need these permissions to use GadgetsMenu smoothly.
 ### Commands (gadgetsmenu.commands.*) ([top](#gadgetsmenu-permissions))
 ```
  gadgetsmenu.commands.about
+ gadgetsmenu.commands.addpermission
  gadgetsmenu.commands.admin
  gadgetsmenu.commands.checkupdate
  gadgetsmenu.commands.equip
@@ -67,8 +73,10 @@ A player might need these permissions to use GadgetsMenu smoothly.
  gadgetsmenu.commands.permission
  gadgetsmenu.commands.purge
  gadgetsmenu.commands.reload
+ gadgetsmenu.commands.removepermission
  gadgetsmenu.commands.reset
  gadgetsmenu.commands.settings
+ gadgetsmenu.commands.status
  gadgetsmenu.mysterydust.add
  gadgetsmenu.mysterydust.check
  gadgetsmenu.mysterydust.pay
@@ -429,6 +437,12 @@ Crafted Mystery Box will not be affected by these permissions.
    gadgetsmenu.suits.bumblebee.leggings
    gadgetsmenu.suits.bumblebee.boots
 
+ gadgetsmenu.suits.firefighter.*
+   gadgetsmenu.suits.firefighter.helmet
+   gadgetsmenu.suits.firefighter.chestplate
+   gadgetsmenu.suits.firefighter.leggings
+   gadgetsmenu.suits.firefighter.boots
+
  gadgetsmenu.suits.plumber.*
    gadgetsmenu.suits.plumber.helmet
    gadgetsmenu.suits.plumber.chestplate
@@ -464,6 +478,7 @@ Fun and Games
  gadgetsmenu.gadgets.tictactoe
 
 Mobs and NPCs
+ gadgetsmenu.gadgets.piggybank
  gadgetsmenu.gadgets.catapult
  gadgetsmenu.gadgets.whenpigsfly
  gadgetsmenu.gadgets.explodingsheep
