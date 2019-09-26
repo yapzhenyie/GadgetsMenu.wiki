@@ -37,14 +37,14 @@ A player might need these permissions to use GadgetsMenu smoothly.
 </p>
 
 ### GadgetsMenu (gadgetsmenu.*) ([top](#gadgetsmenu-permissions))
-* **gadgetsmenu.cosmetics.*** - Access to all cosmetics items.
-* **gadgetsmenu.commands.*** - Access to all commands.
-* **gadgetsmenu.menuselector** - Give player's menu selector on join.
-* **gadgetsmenu.cooldown.bypass** - Allows to toggle cooldown timer bypass option.
-* **gadgetsmenu.bypassregion** - Player can bypass blacklisted regions and able to access cosmetic items in blacklisted regions.
-* **gadgetsmenu.ridepet** - Allows the player to ride its pet.
-* **gadgetsmenu.summonpet** - Allows the player to summon pet.
-* **gadgetsmenu.discount.*** - Granted player to have the highest discount rate.
+* `gadgetsmenu.cosmetics.*` - Granted permission to access to all cosmetics items.
+* `gadgetsmenu.commands.*` - Granted permission to access to all commands.
+* `gadgetsmenu.menuselector` - Give player's menu selector on join.
+* `gadgetsmenu.cooldown.bypass` - Allows to toggle cooldown timer bypass option.
+* `gadgetsmenu.bypassregion` - Player can bypass blacklisted regions and able to access cosmetic items in blacklisted regions.
+* `gadgetsmenu.ridepet` - Allows the player to ride its pet.
+* `gadgetsmenu.summonpet` - Allows the player to summon pet.
+* `gadgetsmenu.discount.*` - Granted player to have the highest discount rate.
 
 ### Cosmetics (gadgetsmenu.cosmetics.*) ([top](#gadgetsmenu-permissions))
 ```
@@ -89,12 +89,12 @@ A player might need these permissions to use GadgetsMenu smoothly.
  gadgetsmenu.mysteryboxes.mode
 ```
 ### Auto Equip Cosmetic (gadgetsmenu.autoequip.*) ([top](#gadgetsmenu-permissions))
-* **gadgetsmenu.autoequip.purchase** - Equip purchased cosmetic item automatically.
-* **gadgetsmenu.autoequip.foundloot** - Equip cosmetic item found from mystery boxes.
+* `gadgetsmenu.autoequip.purchase` - Equip purchased cosmetic item automatically.
+* `gadgetsmenu.autoequip.foundloot` - Equip cosmetic item found from mystery boxes.
 
 ### Bypass Duration (gadgetsmenu.bypassduration.*) ([top](#gadgetsmenu-permissions))
-* **gadgetsmenu.bypassduration.discoball** - Bypass the duration of Disco Ball Gadget.
-* **gadgetsmenu.bypassduration.djbooth** - Bypass the duration of DJBooth Gadget.
+* `gadgetsmenu.bypassduration.discoball` - Bypass the duration of Disco Ball Gadget.
+* `gadgetsmenu.bypassduration.djbooth` - Bypass the duration of DJBooth Gadget.
 
 ### Mystery Boxes (gadgetsmenu.mysteryboxes.open.*) ([top](#gadgetsmenu-permissions))
 Allows a player to open specified mystery boxes.
