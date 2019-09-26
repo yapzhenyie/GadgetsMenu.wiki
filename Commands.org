@@ -110,6 +110,20 @@
 
 [[#gadgetsmenu-commands][(Back to Top)]]
 
+*** /gmenu petitems
+*Description:* Manage player's pet items.
+
+*Permission:* =gadgetsmenu.commands.petitems=
+
+*Usable in Console:* Yes
+
+*Usage:* =/gmenu petitems add <item> <player> <amount>=, =/gmenu petitems check <player>=, =/gmenu petitems remove <item> <player> <amount>=, =/gmenu petitems set <item> <player> <amount>=
+
+*Example:* =/gmenu petitems add Apple Notch 10, 
+           =/gmenu petitems check Notch=, =/gmenu petitems remove Water Notch 3=, =/gmenu petitems set Stick Notch 25=
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu purge t:<1d|1w|1m|1y>
 (deprecated)\\
 *Description:* Remove inactive player data files.
