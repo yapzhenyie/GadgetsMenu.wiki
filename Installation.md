@@ -4,3 +4,5 @@
 1. Stop & start your server, and allow the configuration to be generated.
 1. Stop your server, and configure whatever you want.
 1. Start your server again.
+
+For better user experience, it's not recommended to update GadgetsMenu [Premium] from the Free version. The configurations are different and you may get deprecated settings that no longer use in the premium version.
