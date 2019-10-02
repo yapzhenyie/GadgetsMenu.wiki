@@ -1,0 +1,33 @@
+You can feed your pet, ride your pet and give a different name to each of them.
+
+Pet attribute level will decrease by 1 every 5 minutes no matter it's moving or sleeping. You can increase your pet's attribute by feeding them with food, drinking water or playing with toys. You can gain pet items by opening Mystery Boxes. You will receive random pet items once you open a Mystery Box. Every pet has their favourite, most liked or disliked item.
+{|
+!colspan="3"|Pet Attributes
+|-
+|Hunger
+|Thirst
+|Exercise
+|}
+
+
+{|
+|-
+! Pet Happiness
+! Requirement
+|-
+| Super Happy
+| All attributes level greater than or equal to 75
+|-
+| Very Happy
+| Two attributes level greater than or equal to 75
+|-
+| Happy
+| Two attributes level greater than or equal to 25<br/>Either One attributes level greater than or equal to 75
+|-
+| Okay
+| All attributes level less than 25
+|}
+
+
+With the new pet system, each pet has its level, attributes(Hunger, Thirst, Exercise) and unique name. Every pet can level up to lvl 100 by sending them for missions. Moreover, player can now ride their own pet(Soon will be remove)
+(More detail soon)
