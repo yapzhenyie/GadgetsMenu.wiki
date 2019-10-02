@@ -22,7 +22,7 @@ Theses're the common questions asked by players. If you still have issue after l
 
 
 *** Q: Why GadgetsMenu not working for me?
- - If you received this message =You don't have permission to do that on this world!=.
+ - If you received this message =You don't have permission to do that in this world!=.
  - What you need to do is just to setup the worlds you want to enable GadgetsMenu.
  - Look for =Enabled-Worlds= in =config.yml=
 
