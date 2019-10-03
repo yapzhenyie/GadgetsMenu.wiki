@@ -1,12 +1,33 @@
 You can feed your pet, ride your pet and give a different name to each of them.
 
-Pet attribute level will decrease by 1 every 5 minutes no matter it's moving or sleeping. You can increase your pet's attribute by feeding them with food, drinking water or playing with toys. You can gain pet items by opening Mystery Boxes. You will receive random pet items once you open a Mystery Box. Every pet has their favourite, most liked or disliked item.
+Pet attribute level will decrease by 1 every 5 minutes no matter it's moving or sleeping. You can increase your pet's attribute by feeding them with food, drinking water or playing with toys. You can gain pet items by opening Mystery Boxes. You will receive random pet items once you open a Mystery Box. Every pet has their favourite, most liked or disliked item. 
+When they ate their favourite food, their hunger bar will increase even more.
 {|
-!colspan="3"|Pet Attributes
+!colspan="5"|Pet Attributes
 |-
-|Hunger
-|Thirst
-|Exercise
+|
+! Dislike
+! Like
+! Very Like
+! Favourite
+|-
+! Hunger
+| 30
+| 35
+| 40
+| 50
+|-
+! Thirst
+| 30
+| 35
+| 40
+| 50
+|-
+! Exercise
+| 30
+| 35
+| 40
+| 50
 |}
 
 {| class="wikitable"
@@ -47,7 +68,7 @@ Pet attribute level will decrease by 1 every 5 minutes no matter it's moving or 
 | Frisbee
 | Sparring Sword
 |}
-
+[[https://imgur.com/FBifaPw.jpg|alt=consumables]]
 
 {|
 |-
