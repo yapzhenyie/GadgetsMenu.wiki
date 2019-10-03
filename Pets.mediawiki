@@ -12,24 +12,26 @@ When they ate their favourite food, their hunger bar will increase even more.
 ! Favourite
 |-
 ! Hunger
-| 30
-| 35
-| 40
-| 50
+| +30
+| +35
+| +40
+| +50
 |-
 ! Thirst
-| 30
-| 35
-| 40
-| 50
+| +30
+| +35
+| +40
+| +50
 |-
 ! Exercise
-| 30
-| 35
-| 40
-| 50
+| +30
+| +35
+| +40
+| +50
 |}
+<br/>
 
+There're the pet items available. Pet's favourite items can be changed in '''pets.yml''' file. A Wolf pet might likes to eat Bone and dislike Hay. You can give player pet items thru '''[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands#gmenu-petitems /gmenu petitems]''' command or they can gain it from Mystery Box.
 {| class="wikitable"
 !colspan="7"|Pet Items
 |-
@@ -70,24 +72,36 @@ When they ate their favourite food, their hunger bar will increase even more.
 |}
 [[https://imgur.com/FBifaPw.jpg|alt=consumables]]
 
+<br/>
+
+Moreover, you can level up your pet by sending them for mission. When your pet has at least '''Happy''' status, it will be able to go for a mission to earn experiences. The Happier your pet is, the higher experiences your pet will get. Each pet's level starts from level 1 and able to level up to level 100 MAX.
 {|
 |-
 ! Pet Happiness
 ! Requirement
+! Experiences
 |-
 | Super Happy
 | All attributes level greater than or equal to 75
+| 800 EXP
 |-
 | Very Happy
 | Two attributes level greater than or equal to 75
+| 600 EXP
 |-
 | Happy
 | Two attributes level greater than or equal to 25<br/>Either One attributes level greater than or equal to 75
+| 400 EXP
 |-
 | Okay
 | All attributes level less than 25
+| 0 EXP
 |}
 
+<br/>
 
-With the new pet system, each pet has its level, attributes(Hunger, Thirst, Exercise) and unique name. Every pet can level up to lvl 100 by sending them for missions. Moreover, player can now ride their own pet(Soon will be remove)
+What you can do with pet level?
+Currently pet level doesn't give anything. We will add some rewards later on. The rewards might be particle effects, throwing items or animations.
+
+unique name. Moreover, player can now ride their own pet(Soon will be remove)
 (More detail soon)
