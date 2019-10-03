@@ -9,6 +9,45 @@ Pet attribute level will decrease by 1 every 5 minutes no matter it's moving or 
 |Exercise
 |}
 
+{| class="wikitable"
+!colspan="7"|Pet Items
+|-
+!rowspan="3"|Food
+| Apple
+| Melon
+| Pumpkin Pie
+| Carrot
+| Baked Potato
+| Mushroom Soup
+|-
+| Flower
+| Hay
+| Wheat
+| Bread
+| Cookie
+| Cake
+|-
+| Raw Fish
+| Raw Porkchop
+| Angus Steak
+| Bone
+| Rotten Flesh
+| Magma Cream
+|-
+!rowspan="1"| Water
+|colspan="2"| Water
+|colspan="2"| Milk
+|colspan="2"| Lava
+|-
+!rowspan="1"| Toy
+| Stick
+| Ball
+| Leash
+| Feather
+| Frisbee
+| Sparring Sword
+|}
+
 
 {|
 |-
