@@ -56,4 +56,4 @@ To open a Mystery Box, you need to find a Mystery Vault. Mystery Vault can be cr
 
 After creating a Mystery Vault, there is some '''[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Frequently-Asked-Questions#q-player-had-purchased-a-cosmetic-item-or-gain-from-mystery-boxes-but-they-still-cant-use-that-item setup]''' need to be done inside mysteryboxes.yml file in order to save unlocked cosmetic items in permission plugin. Unlocked cosmetic items were saved inside permission plugin instead of built-in database if you're using the Free version.
 
-Now you can open Mystery Box at a Mystery Vault. 
+Now you can open Mystery Box thru a Mystery Vault. 
