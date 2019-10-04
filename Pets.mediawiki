@@ -31,7 +31,7 @@ When they ate their favourite food, their hunger bar will increase even more.
 |}
 <br/>
 
-There're the pet items available. Pet's favourite items can be changed in '''pets.yml''' file. A Wolf pet might likes to eat Bone and dislike Hay. You can give player pet items thru '''[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands#gmenu-petitems /gmenu petitems]''' command or they can gain it from Mystery Box.
+There're the pet items available. Pet's favourite items can be changed in '''pets.yml''' file. A Wolf pet might likes to eat Bone and dislike Hay. You can give player pet items by using '''[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands#gmenu-petitems /gmenu petitems]''' command or they can gain it from Mystery Box.
 {| class="wikitable"
 !colspan="7"|Pet Items
 |-
