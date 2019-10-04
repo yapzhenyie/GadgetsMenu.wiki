@@ -1,7 +1,6 @@
-You can feed your pet, ride your pet and give a different name to each of them.
+Pet system has been redesigned with adding more features to make the pet become more functional. You can feed your pet with pet items to increase their attribute level and make them Happier. You will be able to ride your pet to go everywhere, set a special name for your every pet.
 
-Pet attribute level will decrease by 1 every 5 minutes no matter it's moving or sleeping. You can increase your pet's attribute by feeding them with food, drinking water or playing with toys. You can gain pet items by opening Mystery Boxes. You will receive random pet items once you open a Mystery Box. Every pet has their favourite, most liked or disliked item. 
-When they ate their favourite food, their hunger bar will increase even more.
+Pet attribute level will decrease by '''1''' every '''5 minutes''' no matter it's moving or sleeping. You can increase your pet's attribute by feeding them with food, drinking water or playing with toys. You can gain pet items by opening Mystery Boxes. You will receive random pet items once you open a Mystery Box. Every pet has their favourite, most liked or disliked item. When they ate their favourite food, their attribute level will increase even more than normal.
 {|
 !colspan="5"|Pet Attributes
 |-
@@ -31,7 +30,7 @@ When they ate their favourite food, their hunger bar will increase even more.
 |}
 <br/>
 
-There're the pet items available. Pet's favourite items can be changed in '''pets.yml''' file. A Wolf pet might likes to eat Bone and dislike Hay. You can give player pet items by using '''[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands#gmenu-petitems /gmenu petitems]''' command or they can gain it from Mystery Box.
+These're the pet items available. Pet's favourite items can be changed in '''pets.yml''' file. A Wolf pet might likes to eat '''Bone''' and dislike '''Hay'''. You can give player pet items by using '''[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Commands#gmenu-petitems /gmenu petitems]''' command or they can gain it from Mystery Box. Most settings can be changed in '''pet system.yml''' file.
 {| class="wikitable"
 !colspan="7"|Pet Items
 |-
@@ -74,7 +73,7 @@ There're the pet items available. Pet's favourite items can be changed in '''pet
 
 <br/>
 
-Moreover, you can level up your pet by sending them for mission. When your pet has at least '''Happy''' status, it will be able to go for a mission to earn experiences. The Happier your pet is, the higher experiences your pet will get. Each pet's level starts from level 1 and able to level up to level 100 MAX.
+Moreover, you can level up your pet by sending them on pet mission. When your pet has at least '''Happy''' status, it will be able to go for a mission to earn experiences. The Happier your pet is, the higher experiences your pet will get. Each pet's level starts from level 1 and able to level up to level 100 MAX. You can only send your pets on a mission once every 60 minutes by default.
 {|
 |-
 ! Pet Happiness
@@ -102,6 +101,3 @@ Moreover, you can level up your pet by sending them for mission. When your pet h
 
 What you can do with pet level?
 Currently pet level doesn't give anything. We will add some rewards later on. The rewards might be particle effects, throwing items or animations.
-
-unique name. Moreover, player can now ride their own pet(Soon will be remove)
-(More detail soon)
