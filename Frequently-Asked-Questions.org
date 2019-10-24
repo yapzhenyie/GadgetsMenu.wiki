@@ -2,18 +2,18 @@
 #+HTML: <br>
 
 Theses're the common questions asked by players. If you still have issue after looking for it, you can join our [[https://discord.gg/6dEB9RZ][Discord]] server.
-1. [[#q-why-gadgetsmenu-not-working-for-me][Why GadgetsMenu not working for me?]]
-1. [[#q-why-morphs-is-not-working][Why Morphs is not working?]]
+1. [[#q-why--isgadgetsmenu-not-working-for-me][Why is GadgetsMenu not working for me?]]
+1. [[#q-why-are-morphs-not-working][Why are Morphs not working?]]
 1. [[#q-why-player-doesnt-get-menu-selector-on-join][Why player doesn't get menu selector on join?]]
 1. [[#q-how-can-i-enable-mysql-database][How can I enable MySQL database?]]
 1. [[#q-player-had-purchased-a-cosmetic-item-or-gain-from-mystery-boxes-but-they-still-cant-use-that-item][Player had purchased a cosmetic item or gain from mystery boxes but they still can't use that item?]]
 1. [[#q-how-can-i-change-the-mystery-dust-storage][How can I change the mystery dust storage?]]
 1. [[#q-how-to-create-a-mystery-vault][How to create a Mystery Vault?]]
-1. [[#q-how-to-remove-mystery-vault][How to remove Mystery Vault?]]
+1. [[#q-how-to-remove-a-mystery-vault][How to remove a Mystery Vault?]]
 1. [[#q-how-to-give-a-player-mystery-boxes][How to give a player Mystery Boxes?]]
 1. [[#q-how-to-give-a-player-random-quality-mystery-boxes][How to give a player random quality Mystery Boxes?]]
 1. [[#q-how-to-give-a-player-mystery-gifts][How to give a player mystery gifts?]]
-1. [[#q-why-non-op-players-cant-open-mystery-vault][Why non-op players can't open Mystery Vault?]]
+1. [[#q-why-can-non-op-players-not-open-the-mystery-vault][Why can non-op players not open the Mystery Vault?]]
 1. [[#q-why-are-the-players-unable-to-open-mystery-boxes][Why are the players unable to open Mystery Boxes?]]
 1. [[#q-why-do-players-get-mystery-boxes-randomly][Why do players get Mystery Boxes randomly?]]
 
@@ -21,12 +21,12 @@ Theses're the common questions asked by players. If you still have issue after l
 -----
 
 
-*** Q: Why GadgetsMenu not working for me?
+*** Q: Why is GadgetsMenu not working for me?
  - If you received this message =You don't have permission to do that in this world!=.
- - What you need to do is just to setup the worlds you want to enable GadgetsMenu.
+ - What you need to do is just to setup the worlds in which you want to enable GadgetsMenu.
  - Look for =Enabled-Worlds= in =config.yml=
 
-*** Q: Why Morphs is not working?
+*** Q: Why are Morphs not working?
  - See the article [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs][Morphs]]
 
 *** Q: Why player doesn't get menu selector on join?
@@ -70,7 +70,7 @@ Player-Data:
  - For CloudNet permissions plugin: =cperms user {PLAYER} add permission {PERMISSION}=
 
 *** Q: How can I change the mystery dust storage?
- - Look for =Mystery-Dust-Storage= in =config.yml= file. Set the storage you like to use.
+ - Look for =Mystery-Dust-Storage= in =config.yml= file. Set the storage you would like to use.
 ```
 Cosmetic-Item-Purchase:
   # Set the storage where do you want to save mystery dust.
@@ -83,8 +83,8 @@ Link: [[https://www.spigotmc.org/resources/coinsapi-1-8-1-9-1-10-1-11-1-12.35150
  - Look at a block that you want be a Mystery Vault and run this command. 
  Command: =/gmysteryboxes mode add-vault <name>=
 
-*** Q: How to remove Mystery Vault?
- - Look at the block that you have created and run this command.
+*** Q: How to remove a Mystery Vault?
+ - Look at the block that you have created as a vault and run this command.
  Command: =/gmysteryboxes mode remove-vault [vaultName|r={radius}]=
 
 *** Q: How to give a player Mystery Boxes?
@@ -104,12 +104,12 @@ Note that you must fill up all the quality which is 1 to 5. Missing any of it wi
  - Each pack contains 5 mystery boxes.
 =/gmysteryboxes gift <player> <pack>=
 
-*** Q: Why non-op players can't open Mystery Vault?
+*** Q: Why can non-op players not open the Mystery Vault?
  - Set =spawn-protection= to =0= in your server.properties file.
 
 *** Q: Why are the players unable to open Mystery Boxes?
- - Situation 1: Player do not have the permission to open that box. [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-boxes-gadgetsmenumysteryboxesopen-top][Permissions]]
- - Situation 2: Player do not have the permission to use that mystery vault animation. [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-vault-animations-gadgetsmenuanimations-top][Permissions]]
+ - Situation 1: Player does not have the permission to open that box. [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-boxes-gadgetsmenumysteryboxesopen-top][Permissions]]
+ - Situation 2: Player does not have the permission to use the mystery vault animation they have selected. [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Permissions#mystery-vault-animations-gadgetsmenuanimations-top][Permissions]]
 
 *** Q: Why do players get Mystery Boxes randomly?
  - There's a mystery box reward system which give player mystery boxes each hour by default.
