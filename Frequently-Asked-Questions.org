@@ -2,7 +2,7 @@
 #+HTML: <br>
 
 Theses're the common questions asked by players. If you still have issue after looking for it, you can join our [[https://discord.gg/6dEB9RZ][Discord]] server.
-1. [[#q-why--isgadgetsmenu-not-working-for-me][Why is GadgetsMenu not working for me?]]
+1. [[#q-why-is-gadgetsmenu-not-working-for-me][Why is GadgetsMenu not working for me?]]
 1. [[#q-why-are-morphs-not-working][Why are Morphs not working?]]
 1. [[#q-why-player-doesnt-get-menu-selector-on-join][Why player doesn't get menu selector on join?]]
 1. [[#q-how-can-i-enable-mysql-database][How can I enable MySQL database?]]
