@@ -1,6 +1,8 @@
-GadgetsMenu does not have built-in Morphs, 3rd plugin is required to enable Morphs.
+GadgetsMenu does not have built-in Morph feature and is required disguise plugin to enable Morphs.
 
-To enable Morphs, you need to install the plugins Lib's Disguises and ProtocolLib! If you have installed the wrong version of the plugins on your server, you will get errors.
+To enable Morphs, you need to download disguise plugin in your server. Currently, GadgetsMenu only supported Lib’s Disguises plugin and iDisguise plugin for Morphs. Lib's Disguises is a premium plugin and it does support self morph view but iDisguise does not support self morph view.
+
+If you choose to use Lib's Disguises plugin, you need to download ProtocolLib plugin too. If you have downloaded the wrong version of the plugins on your server, you will get errors when using Morphs.
 
 ## Plugin Page:
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.81/)
