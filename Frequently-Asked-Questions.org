@@ -2,6 +2,8 @@
 #+HTML: <br>
 
 Theses're the common questions asked by players. If you still have issue after looking for it, you can join our [[https://discord.gg/6dEB9RZ][Discord]] server.
+
+[[https://www.dropbox.com/s/2i6l1rm989rbwau/GadgetsMenu%20FAQs.pdf?dl=0][GadgetsMenu FAQs]]
 1. [[#q-why-is-gadgetsmenu-not-working-for-me][Why is GadgetsMenu not working for me?]]
 1. [[#q-why-are-morphs-not-working][Why are Morphs not working?]]
 1. [[#q-why-player-doesnt-get-menu-selector-on-join][Why player doesn't get menu selector on join?]]
