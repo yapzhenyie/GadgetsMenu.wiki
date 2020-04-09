@@ -43,11 +43,6 @@ public class Economy_CustomEconomy extends GEconomyProvider {
 	public void removeMysteryDust(OfflinePlayerManager pManager, int amount) {
                // Add your code here.
 	}
-
-	@Override
-	public int syncMysteryDust(OfflinePlayerManager pManager) {
-		return 0;
-	}
 }
 
 ```
