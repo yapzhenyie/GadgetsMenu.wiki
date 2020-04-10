@@ -32,4 +32,4 @@ If you choose to use Lib's Disguises plugin, you need to download ProtocolLib pl
 
 ## 1.8:
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.81/download?version=69816)
- - ProtocolLib: [LINK](http://ci.dmulloy2.net/job/ProtocolLib/222/artifact/target/ProtocolLib.jar)
+ - ProtocolLib: [LINK](https://dev.bukkit.org/projects/protocollib/files/910338)
