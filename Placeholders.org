@@ -1,6 +1,6 @@
 * GadgetsMenu Placeholders
 
-Required [[https://www.spigotmc.org/resources/placeholderapi.6245/][PlaceholderAPI]] plugin.
+Requires [[https://www.spigotmc.org/resources/placeholderapi.6245/][PlaceholderAPI]] plugin.
 
 These placeholders only available for those plugins who are supported PlaceholderAPI for placeholders, like Featherboard plugin.
 
