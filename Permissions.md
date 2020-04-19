@@ -42,8 +42,8 @@ A player might need these permissions to use GadgetsMenu smoothly.
 * `gadgetsmenu.menuselector` - Give player's menu selector on join.
 * `gadgetsmenu.cooldown.bypass` - Allows to toggle cooldown timer bypass option.
 * `gadgetsmenu.bypassregion` - Player can bypass blacklisted regions and able to access cosmetic items in blacklisted regions.
-* `gadgetsmenu.ridepet` - Allows the player to ride its pet.
-* `gadgetsmenu.summonpet` - Allows the player to summon pet.
+* `gadgetsmenu.ridepet` - Allows the player to ride its pet. (Premium Only)
+* `gadgetsmenu.summonpet` - Allows the player to summon pet. (Premium Only)
 * `gadgetsmenu.discount.*` - Granted player to have the highest discount rate.
 
 [(Back to Top)](#gadgetsmenu-permissions)
