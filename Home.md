@@ -44,11 +44,11 @@ Welcome to the GadgetsMenu Wiki. You can find all information about the plugin h
 - Supported for [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders). (Required [PlaceholderAPI](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders) installed)
 - Automatically check for new updates.
 - Provide developer [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API).
-- Supported spigot version 1.8.x, 1.9.x, 1.10.x, 1.11.x, 1.12.x, 1.13.x & 1.14.x.
-- Provide [FREE](https://www.spigotmc.org/resources/gadgetsmenu-1-8-1-13.10885/) & [PREMIUM](https://www.spigotmc.org/resources/gadgetsmenu-1-8-1-13-2-premium.62831/) version.
+- Supported spigot version 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14 & 1.5.
+- Provide [FREE](https://www.spigotmc.org/resources/10885/) & [PREMIUM](https://www.spigotmc.org/resources/62831/) version.
 
 ## Download
-Check the latest updates [here](https://www.spigotmc.org/resources/gadgetsmenu-1-8-1-13.10885/history).
+Check the latest updates [here](https://www.spigotmc.org/resources/10885/history).
 
 ## Suggestions
 Do you think we're missing something? Suggest a new feature [here](https://github.com/OnlyNoobDied/GadgetsMenu/issues).
