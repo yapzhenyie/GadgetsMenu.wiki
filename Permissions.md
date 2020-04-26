@@ -851,6 +851,8 @@ Visual
  gadgetsmenu.cloaks.firerings
  gadgetsmenu.cloaks.scanner
  gadgetsmenu.cloaks.archangel
+ gadgetsmenu.cloaks.yinandyang
+ gadgetsmenu.cloaks.flameofthetitans
 ```
 
 [(Back to Top)](#gadgetsmenu-permissions)
