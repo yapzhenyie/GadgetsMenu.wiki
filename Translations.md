@@ -8,6 +8,10 @@ These're some of the translations which translated by other people. If you think
 
      [LINK](https://www.dropbox.com/s/2ex3j3l3bt7bknf/GadgetsMenu%20German.zip?dl=0)
 
+* Spanish (Made by JhordanPG) (Premium version 4.5.20)
+
+     [LINK](https://www.dropbox.com/s/cxr4t7ohw90nsia/GadgetsMenu-Spanish.zip?dl=0)
+
 
 
 If you have translated a different translations that is not in the list or not up-to-date and you would like to share it, please let us know.
