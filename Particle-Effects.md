@@ -7,6 +7,7 @@ These are the particle effects supported in GadgetsMenu.</p>
 - [1.11 Particle Effects](#111-particle-effects)
 - [1.13 Particle Effects](#113-particle-effects)
 - [1.14 Particle Effects](#114-particle-effects)
+- [1.15 Particle Effects](#115-particle-effects)
 
 ---
 
@@ -88,5 +89,13 @@ FALLING_LAVA
 FALLING_WATER
 LANDING_LAVA
 SNEEZE
+```
+
+## 1.15 Particle Effects
+```
+DRIPPING_HONEY
+FALLING_HONEY
+FALLING_NECTAR
+LANDING_HONEY
 ```
 Go to the [top](#gadgetsmenu-particle-effects) of the page
