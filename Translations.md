@@ -16,4 +16,4 @@ These're some of the translations which translated by other people. If you think
 
 
 
-If you have translated a different translations that is not in the list or not up-to-date and you would like to share it, please let us know.
+If you have translated GadgetsMenu to a different language that is not in the list or not up-to-date and you would like to share it, please let me know. Creating a issue on github or share it on discord, I will add yours onto the list.
