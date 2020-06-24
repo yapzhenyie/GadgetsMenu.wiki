@@ -4,13 +4,13 @@ These're some of the translations which translated by other people. If you think
 
      [LINK](https://www.dropbox.com/s/j6n9j91hbplp0wa/GadgetsMenu-Chinese.zip?dl=0)
 
-* German (Made by xXSchrandXx)
+* German (Made by xXSchrandXx) (Premium version 4.5.23)
 
-     [LINK](https://www.dropbox.com/s/2ex3j3l3bt7bknf/GadgetsMenu%20German.zip?dl=0)
+     [LINK](https://www.dropbox.com/s/e1pqcr8e11kej8d/GadgetsMenu-German.zip?dl=0)
 
 * Spanish
 
-     * Translated by MiguelitoGaiming (Free version 4.3.40) : [LINK](https://www.dropbox.com/s/jrbdb4hrk8b4jtd/GadgetsMenu-Spanish-%20Free.zip?dl=0)
+     * Translated by MiguelitoGaiming (Free version 4.3.40) : [LINK](https://www.dropbox.com/s/jrbdb4hrk8b4jtd/GadgetsMenu-Spanish-Free.zip?dl=0)
 
      * Translated by JhordanPG (Premium version 4.5.20) : [LINK](https://www.dropbox.com/s/cxr4t7ohw90nsia/GadgetsMenu-Spanish.zip?dl=0)
 
