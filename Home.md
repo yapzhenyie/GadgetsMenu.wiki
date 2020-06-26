@@ -44,7 +44,7 @@ Welcome to the GadgetsMenu Wiki. You can find all information about the plugin h
 - Supported for [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders). (Required [PlaceholderAPI](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders) installed)
 - Automatically check for new updates.
 - Provide developer [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API).
-- Supported spigot version 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14 & 1.5.
+- Supported spigot version 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.15 & 16.
 - Provide [FREE](https://www.spigotmc.org/resources/10885/) & [PREMIUM](https://www.spigotmc.org/resources/62831/) version.
 
 ## Download
@@ -66,7 +66,7 @@ To handle morph disguise.
 To handle Mystery Dust.
  - **[Vault](https://www.spigotmc.org/resources/vault.41918/)**
  - **[PlayerPoints](https://dev.bukkit.org/projects/playerpoints)**
- - **[CoinsAPI](https://www.spigotmc.org/resources/coinsapi-1-8-1-9-1-10-1-11.35150/)**
+ - **[CoinsAPI](https://www.spigotmc.org/resources/coinsapi.35150/)**
 
 Placeholders - Shows information of GadgetsMenu.
  - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
