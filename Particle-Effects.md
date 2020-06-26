@@ -8,6 +8,7 @@ These are the particle effects supported in GadgetsMenu.</p>
 - [1.13 Particle Effects](#113-particle-effects)
 - [1.14 Particle Effects](#114-particle-effects)
 - [1.15 Particle Effects](#115-particle-effects)
+- [1.16 Particle Effects](#115-particle-effects)
 
 ---
 
@@ -98,4 +99,18 @@ FALLING_HONEY
 FALLING_NECTAR
 LANDING_HONEY
 ```
+
+## 1.16 Particle Effects
+```
+ASH
+CRIMSON_SPORE
+DRIPPING_OBSIDIAN_TEAR
+FALLING_OBSIDIAN_TEAR
+LANDING_OBSIDIAN_TEAR
+SOUL
+SOUL_FIRE_FLAME
+WARPED_SPORE
+WHITE_ASH
+```
+
 Go to the [top](#gadgetsmenu-particle-effects) of the page
