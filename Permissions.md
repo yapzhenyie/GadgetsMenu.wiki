@@ -739,6 +739,22 @@ Visual
    gadgetsmenu.pets.babygrayllama
    gadgetsmenu.pets.whitellama
    gadgetsmenu.pets.babywhitellama
+
+ gadgetsmenu.pets.panda.*
+   gadgetsmenu.pets.normalpanda
+   gadgetsmenu.pets.babynormalpanda
+   gadgetsmenu.pets.lazypanda
+   gadgetsmenu.pets.babylazypanda
+   gadgetsmenu.pets.worriedpanda
+   gadgetsmenu.pets.babyworriedpanda
+   gadgetsmenu.pets.playfulpanda
+   gadgetsmenu.pets.babyplayfulpanda
+   gadgetsmenu.pets.brownpanda
+   gadgetsmenu.pets.babybrownpanda
+   gadgetsmenu.pets.weakpanda
+   gadgetsmenu.pets.babyweakpanda
+   gadgetsmenu.pets.aggressivepanda
+   gadgetsmenu.pets.babyaggressivepanda
 ```
 
 [(Back to Top)](#gadgetsmenu-permissions)
