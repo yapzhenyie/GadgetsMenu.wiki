@@ -17,7 +17,7 @@ Here you can find the default config of GadgetsMenu.
 * item purchase settings
 * discount rate settings
 
-[config.yml](https://pastebin.com/5cFmWJxQ)
+[config.yml](https://pastebin.com/n45gp7Pj)
 
 
 ### messages.yml
