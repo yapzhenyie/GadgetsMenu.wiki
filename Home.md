@@ -21,7 +21,7 @@ Welcome to the GadgetsMenu Wiki. You can find all information about the plugin h
 - You can create your **own cosmetic items**! ([Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats), [Animated Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Animated-Hats), [Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles), [Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners) & [Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes))
 - Cosmetic items have 4 different types of rarity: **Common**, **Rare**, **Epic**, **Legendary**.
 - Included a great **purchase system**, able to unlock cosmetic items with **Mystery Dust**.
-- Unlocked cosmetic item will be saved in MySQL/File. (Highly recommended use MySQL to store player data)
+- Unlocked cosmetic item will be saved in MySQL/SQLite. (MySQL is highly recommended)
 - **Auto equip** cosmetic item after purchased.
 - Display custom item if player do not have permission.
 - **Item cost discount** with specific permission.
@@ -38,13 +38,13 @@ Welcome to the GadgetsMenu Wiki. You can find all information about the plugin h
 - All messages can be customized.
 - Supported **3rd currency system**. (Vault, PlayerPoints, CoinsAPI) You can create your own custom currency system via [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Economy-Storage) too.
 - Supported for **multi-worlds**. (Can be modify in config)
-- Cosmetics can be disable in certain regions. (Can be modify in config)
+- Cosmetic usage can be disabled in certain regions. (Requires [WorldGuard](https://dev.bukkit.org/projects/worldguard))
 - Automatically **sync selected cosmetics** when player log into the server. Supported for multiple servers too. (Required MySQL enabled)
-- 2 different ways to store player data. (File & MySQL)
-- Supported for [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders). (Required [PlaceholderAPI](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders) installed)
+- 2 different ways to store player data. (SQLite & MySQL)
+- Supported [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders) for plugins that supports PlaceholderAPI placeholders. (Requires [PlaceholderAPI](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders))
 - Automatically check for new updates.
 - Provide developer [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API).
-- Supported spigot version 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.15 & 16.
+- Supported spigot version 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14, 1.15 & 1.16.
 - Provide [FREE](https://www.spigotmc.org/resources/10885/) & [PREMIUM](https://www.spigotmc.org/resources/62831/) version.
 
 ## Download
@@ -78,8 +78,6 @@ WorldGuard - To block player accessing cosmetics in certain region.
 If you like this plugin, please consider giving us a donation to help keep the project alive. </p>
 
 **[Donate](https://paypal.me/zhenyie)**
-
-or send money(Pay for goods or services) via paypal to this email: yapzhenyie2014@gmail.com
 
 
 
