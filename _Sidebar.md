@@ -39,4 +39,4 @@
 * [Potions](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Potions)  
 
 **Discord** </p>
-[![Discord](https://discordapp.com/api/guilds/352732697971654657/widget.png)](https://discord.gg/ZgWS43V)  
+[![Discord](https://discordapp.com/api/guilds/352732697971654657/widget.png)](https://discord.gg/sF6zxp6)  
