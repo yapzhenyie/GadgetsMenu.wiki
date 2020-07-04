@@ -43,6 +43,7 @@ Material: 'LEATHER_HELMET:#FF0000'
 
 ### Materials ([top](#material-syntax))
 [Material List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+
 You can only use the material without the LEGACY string.
 
 Go to the [top](#material-syntax) of the page
