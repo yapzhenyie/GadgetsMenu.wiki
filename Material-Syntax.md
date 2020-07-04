@@ -46,4 +46,5 @@ Material: 'LEATHER_HELMET:#FF0000'
 
 You can only use the material without the LEGACY string.
 
+
 Go to the [top](#material-syntax) of the page
