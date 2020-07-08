@@ -8,7 +8,7 @@ If you choose to use Lib's Disguises plugin, you need to download ProtocolLib pl
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises.81/)
  - ProtocolLib: [LINK](https://www.spigotmc.org/resources/protocollib.1997/)
 
-## 1.12, 1.13, 1.14 & 1.15:
+## 1.12, 1.13, 1.14, 1.15 & 1.16:
  - Lib's Disguises: [LINK](https://www.spigotmc.org/resources/libs-disguises-api.81/)
  - ProtocolLib: [LINK](http://ci.dmulloy2.net/job/ProtocolLib/lastStableBuild/)
 
