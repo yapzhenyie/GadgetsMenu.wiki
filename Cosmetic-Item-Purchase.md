@@ -16,7 +16,8 @@ Cosmetic-Item-Purchase:
 
   # Set the storage where do you want to save mystery dust.
   # Available storages: 'default', 'coinsapi', 'playerpoints', 'vault'.
-  Mystery-Dust-Storage: file
+  # 'default' represent follow player data storage.
+  Mystery-Dust-Storage: default
 
   # Set to true will allows player to purchase specified cosmetic.
   Enabled-Cosmetics:
