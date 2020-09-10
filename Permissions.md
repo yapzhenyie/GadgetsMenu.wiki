@@ -39,9 +39,9 @@ A player might need these permissions to use GadgetsMenu smoothly.
 ### GadgetsMenu (gadgetsmenu.*)
 * `gadgetsmenu.cosmetics.*` - Granted permission to access to all cosmetics items.
 * `gadgetsmenu.commands.*` - Granted permission to access to all commands.
-* `gadgetsmenu.menuselector` - Give player's menu selector on join.
+* `gadgetsmenu.menuselector` - Give player a menu selector when they join/respawn/switching world.
 * `gadgetsmenu.cooldown.bypass` - Allows to toggle cooldown timer bypass option.
-* `gadgetsmenu.bypassregion` - Player can bypass blacklisted regions and able to access cosmetic items in blacklisted regions.
+* `gadgetsmenu.bypassregion` - Player can bypass blacklisted regions and able to access cosmetic items in blacklisted regions. (Premium Only)
 * `gadgetsmenu.ridepet` - Allows the player to ride its pet. (Premium Only)
 * `gadgetsmenu.summonpet` - Allows the player to summon pet. (Premium Only)
 * `gadgetsmenu.discount.*` - Granted player to have the highest discount rate.
@@ -102,13 +102,14 @@ A player might need these permissions to use GadgetsMenu smoothly.
 [(Back to Top)](#gadgetsmenu-permissions)
 
 ### Bypass Duration (gadgetsmenu.bypassduration.*)
+The bypass the default song duration of the specific gadget. Having this permission will play the song until it ends.
 * `gadgetsmenu.bypassduration.discoball` - Bypass the duration of Disco Ball Gadget.
 * `gadgetsmenu.bypassduration.djbooth` - Bypass the duration of DJBooth Gadget.
 
 [(Back to Top)](#gadgetsmenu-permissions)
 
 ### Mystery Boxes (gadgetsmenu.mysteryboxes.open.*)
-Allows a player to open specified mystery boxes.
+Allows a player to open specified quality of Mystery Boxes. (1-5) is the quality of the Mystery Box.
 Crafted Mystery Box will not be affected by these permissions.
 ```
  gadgetsmenu.mysteryboxes.open.1
@@ -121,6 +122,7 @@ Crafted Mystery Box will not be affected by these permissions.
 [(Back to Top)](#gadgetsmenu-permissions)
 
 ### Mystery Vault Animations (gadgetsmenu.animations.*)
+The permission to set the Mystery Vault animations when open Mystery Box.
 ```
  gadgetsmenu.animations.random
  gadgetsmenu.animations.none
@@ -136,6 +138,7 @@ Crafted Mystery Box will not be affected by these permissions.
 [(Back to Top)](#gadgetsmenu-permissions)
 
 ### Open Multiple Mystery Boxes (gadgetsmenu.multipleboxes.*)
+The permission to access Open Multiple Mystery Boxes option.
 ```
  gadgetsmenu.multipleboxes.20
  gadgetsmenu.multipleboxes.50
