@@ -271,12 +271,22 @@
 
 [[#gadgetsmenu-commands][(Back to Top)]]
 
-*** /gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false] [reqperm=false]
+*** /gmysteryboxes give <player> <amount> [quality] [ex=7h/d/m/false] [reqperm=false] c:(<quality>:<chances>)
 *Description:* Give mystery boxes to a player.
 
 *Permission:* =gadgetsmenu.mysteryboxes.give=
 
 *Usable in Console:* Yes
+
+*Syntax:*
+
+=Quality:= Acceptable value 1 to 5.
+
+=Expiry Date(ex):= ‘h’ for hours, ‘d’ for days, ‘m’ for months, ‘false’ means the mystery box has no expiry date.
+
+=Require Permission(reqperm):= ‘true’ or ‘false’. Set to true will check player’s permission before open the Mystery Box. If you leave this field empty, the default value is false.
+
+=Chances:= The quality of the Mystery Box followed by the chances to get it. Noted that you must fill up all qualities available which are 1 until 5. Missing one will throw an error. The total chances among all the boxes can be more than 100 or less than 100.
 
 *Example:* 
 
@@ -287,6 +297,8 @@
 =/gmysteryboxes give Notch 1 5 ex=1d= Give player a 5-star Mystery Box with 1 day expiration.
 
 =/gmysteryboxes give Notch 1 5 ex=1d redperm=false= Give player a 5-star Mystery Box with 1 day expiration and doesn't required permission to open the box.
+
+=/gmysteryboxes give Notch 1 c:(1:40,2:30,3:25,4:15,5:10)=
 
 [[#gadgetsmenu-commands][(Back to Top)]]
 
