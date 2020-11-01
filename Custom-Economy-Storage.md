@@ -30,18 +30,21 @@ public class Economy_CustomEconomy extends GEconomyProvider {
 	}
 
 	@Override
-	public void addMysteryDust(OfflinePlayerManager pManager, int amount) {
+	public boolean addMysteryDust(OfflinePlayerManager pManager, int amount) {
                // Add your code here.
+               return true; // Return true when the transaction is successful, otherwise return false.
 	}
 
 	@Override
-	public void setMysteryDust(OfflinePlayerManager pManager, int amount) {
+	public boolean setMysteryDust(OfflinePlayerManager pManager, int amount) {
                // Add your code here.
+               return true; // Return true when the transaction is successful, otherwise return false.
 	}
 
 	@Override
-	public void removeMysteryDust(OfflinePlayerManager pManager, int amount) {
+	public boolean removeMysteryDust(OfflinePlayerManager pManager, int amount) {
                // Add your code here.
+               return true; // Return true when the transaction is successful, otherwise return false.
 	}
 }
 
