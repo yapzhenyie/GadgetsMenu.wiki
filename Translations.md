@@ -3,6 +3,7 @@ These're some of the translations which translated by other people. If you think
 * Simplified Chinese (Made by 爱国民主) (Free version 4.3.40)
 
      [LINK](https://www.dropbox.com/s/j6n9j91hbplp0wa/GadgetsMenu-Chinese.zip?dl=0)
+
      [Original Link](https://www.mcbbs.net/thread-681663-1-1.html)
 
 * German (Made by xXSchrandXx) (Premium version 4.5.23)
