@@ -59,8 +59,8 @@ Do you think we're missing something? Suggest a new feature [here](https://githu
 
 ## Dependencies
 
-To handle morph disguise.
- - **[Lib's Disguise](https://www.spigotmc.org/resources/libs-disguises.81/)**
+To handle morph disguise. (Either one)
+ - **[Lib's Disguise](https://www.spigotmc.org/resources/libs-disguises.81/)** (Recommended)
  - **[iDisguise](https://www.spigotmc.org/resources/idisguise.5509/)**
 
 To handle Mystery Dust.
@@ -68,7 +68,7 @@ To handle Mystery Dust.
  - **[PlayerPoints](https://dev.bukkit.org/projects/playerpoints)**
  - **[CoinsAPI](https://www.spigotmc.org/resources/coinsapi.35150/)**
 
-Placeholders - Shows information of GadgetsMenu.
+Placeholders - Shows information of GadgetsMenu in scoreboard etc.
  - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
 
 WorldGuard - To block player accessing cosmetics in certain region.
