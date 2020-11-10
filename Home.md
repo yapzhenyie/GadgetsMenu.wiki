@@ -109,7 +109,7 @@ Gadgets: </p>
 <p> </p>
 
 Pets: </p>
-![Pets](https://i.imgur.com/3fbKAZI.png)
+![Pets](https://i.imgur.com/ZOgvULv.png)
 <p> </p>
 
 Miniatures [PREMIUM] </p>
@@ -129,6 +129,6 @@ Emotes: </p>
 <p> </p>
 
 Cloaks: </p>
-![Cloaks](https://i.imgur.com/mSrUlCl.png)
+![Cloaks](https://i.imgur.com/5QVpIn4.png)
 
 Go to the [top](#gadgetsmenu-wiki) of the page
