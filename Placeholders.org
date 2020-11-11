@@ -11,8 +11,7 @@ Example: =%gadgetsmenu_mystery_dust%=, =%gadgetsmenu_mystery_boxes%=
 If you using FeatherBoard, you have different placeholder syntax for its config.
 
 ```
-{placeholderapi_*}
-(* = placeholder without %%)
+{placeholderapi_*} - (* = placeholder without %%)
 ex: {placeholderapi_gadgetsmenu_mystery_dust}
 ```
 
