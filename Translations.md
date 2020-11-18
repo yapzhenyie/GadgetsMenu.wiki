@@ -30,7 +30,7 @@ These're some of the translations which translated by other people. If you think
 ## Installation
 1. Download the zip file from the given link.
 2. Unzip the folder and rename the folder to `GadgetsMenu` if the original folder name is not `GadgetsMenu`.
-3. Delete the old `GadgetsMenu` folder inside `plugins/` folder and replace with the folder you have unzipped.
+3. Delete the old `GadgetsMenu` folder inside `plugins/` folder and replace with the new folder you have unzipped.
 4. Make sure that the `config.yml` file inside unzipped folder is also replaced otherwise some of the files will corrupted.
 
 <p> </p>
