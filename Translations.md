@@ -31,7 +31,7 @@ These're some of the translations which translated by other people. If you think
 1. Download the zip file from the given link.
 2. Unzip the folder and rename the folder to `GadgetsMenu` if the original folder name is not `GadgetsMenu`.
 3. Delete the old `GadgetsMenu` folder inside `plugins/` folder and replace with the new folder you have unzipped.
-4. Make sure that the `config.yml` file inside unzipped folder is also replaced otherwise some of the files will corrupted.
+4. Make sure that the `config.yml` file inside the unzipped folder is also replaced otherwise some of the files will corrupted.
 
 <p> </p>
 If you have translated GadgetsMenu configurations to a different language that is not on the list or not up-to-date and you would like to share it, please let me know. Creating a issue on github issue tracker or share it on GadgetsMenu discord server, I will add yours onto the list.
