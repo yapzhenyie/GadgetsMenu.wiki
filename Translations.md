@@ -34,4 +34,4 @@ These're some of the translations which translated by other people. If you think
 4. Make sure that the `config.yml` file inside unzipped folder is also replaced otherwise some of the files will corrupted.
 
 <p> </p>
-If you have translated GadgetsMenu to a different language that is not in the list or not up-to-date and you would like to share it, please let me know. Creating a issue on github or share it on discord, I will add yours onto the list.
+If you have translated GadgetsMenu configurations to a different language that is not on the list or not up-to-date and you would like to share it, please let me know. Creating a issue on github issue tracker or share it on GadgetsMenu discord server, I will add yours onto the list.
