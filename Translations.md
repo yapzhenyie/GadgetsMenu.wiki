@@ -26,4 +26,12 @@ These're some of the translations which translated by other people. If you think
 
     - [Link](https://www.dropbox.com/s/cxr4t7ohw90nsia/GadgetsMenu-Spanish.zip?dl=0) - Translated by JhordanPG (Premium version 4.5.20)
 
+
+### Installation
+1. Download the zip file from the given link.
+2. Unzip the folder and rename the folder to `GadgetsMenu` if the original folder name is not `GadgetsMenu`.
+3. Delete the old `GadgetsMenu` folder inside `plugins/` folder and replace with the folder you have unzipped.
+4. Make sure that the `config.yml` file inside unzipped folder is also replaced otherwise some of the files will corrupted.
+
+<p> </p>
 If you have translated GadgetsMenu to a different language that is not in the list or not up-to-date and you would like to share it, please let me know. Creating a issue on github or share it on discord, I will add yours onto the list.
