@@ -1,4 +1,4 @@
-GadgetsMenu has built-in Mystery Boxes System. Player can find cosmetic items in Mystery Boxes.
+GadgetsMenu has built-in Mystery Boxes System. Player can find cosmetic items by opening Mystery Boxes.
 
 Currently, only three type of Mystery Box available:<br/>
 #'''Crafted Mystery Box''' - Mystery Box that craft with Mystery Dust.<br/>
