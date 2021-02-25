@@ -12,6 +12,7 @@ These're some of the translations which translated by other people. If you think
 * Polish
 
     - [Link](https://www.dropbox.com/s/d1hw0k3sgmvtjh7/GadgetsMenu-Polish.zip?dl=0) - (v4.4.3) (About 20% translated)
+    - [Link](https://www.dropbox.com/s/uwpbzuj0vq6q6x2/GadgetsMenu-Polish%20%28By%20Aleong%29.zip?dl=0) - Translated by Aleong (v4.4.7)
 
 * Czech
 
