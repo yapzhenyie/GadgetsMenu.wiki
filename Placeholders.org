@@ -26,25 +26,25 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 
 
 ** Placeholders
-*** mystery_dust
+*** %gadgetsmenu_mystery_dust%
 *Description:* Gets the player's mystery dust.
 
-*** mystery_boxes
+*** %gadgetsmenu_mystery_boxes%
 *Description:* Gets the player's mystery boxes.
 
-*** <type>_pet_name
+*** %gadgetsmenu_<type>_pet_name%
 (Required v4.5.0+)
 
 *Description:* Gets the name of the pet.
 
 *Example:* =baby_pig_pet_name=, =wolf_pet_name=
 
-*** current_pet_name
+*** %gadgetsmenu_current_pet_name%
 (Required v4.5.0+)
 
 *Description:* Gets the name of current spawned pet.
 
-*** pet_name
+*** %gadgetsmenu_pet_name%
 (Deprecated)
 
 *Description:* Gets the name of the pet.
@@ -52,10 +52,10 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 [[#gadgetsmenu-placeholders][(Back to Top)]]
 
 ** Unlocked cosmetic items
-*** unlocked_total
+*** %gadgetsmenu_unlocked_total%
 *Description:* Gets the total amount of cosmetics that player has unlocked.
 
-*** unlocked_<cosmetic>
+*** %gadgetsmenu_unlocked_<cosmetic>%
 *Description:* Gets the amount of specific cosmetic that player has unlocked.
 
 *Example:* =unlocked_hats=, =unlocked_animated_hats=, =unlocked_particles=, =unlocked_suits=, =unlocked_gadgets=, =unlocked_pets=, =unlocked_miniatures=, =unlocked_morphs=, =unlocked_banners=, =unlocked_emotes=, =unlocked_cloaks=
@@ -65,10 +65,10 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 [[#gadgetsmenu-placeholders][(Back to Top)]]
 
 ** Locked cosmetic items
-*** locked_total
+*** %gadgetsmenu_locked_total%
 *Description:* Gets the total amount of cosmetics that player hasn't unlocked.
 
-*** locked_<cosmetic>
+*** %gadgetsmenu_locked_<cosmetic>%
 *Description:* Gets the amount of specific cosmetic that player hasn't unlocked.
 
 *Example:* =locked_hats=, =locked_animated_hats=, =locked_particles=, =locked_suits=, =locked_gadgets=, =locked_pets=, =locked_miniatures=, =locked_morphs=, =locked_banners=, =locked_emotes=, =locked_cloaks=
@@ -78,10 +78,10 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 [[#gadgetsmenu-placeholders][(Back to Top)]]
 
 ** Total cosmetic items available
-*** total_size
+*** %gadgetsmenu_total_size%
 *Description:* Get the total amount of cosmetic items available.
 
-*** <cosmetic>_size
+*** %gadgetsmenu_<cosmetic>_size%
 *Description:* Get the total amount of specific cosmetic available.
 
 *Example:* =hats_size=, =animated_hats_size=, =particles_size=, =suits_size=, =gadgets_size=, =pets_size=, =miniatures_size=, =morphs_size=, =banners_size=, =emotes_size=, =cloaks_size=
@@ -91,10 +91,10 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 [[#gadgetsmenu-placeholders][(Back to Top)]]
 
 ** Unlocked cosmetic items percentages
-*** unlocked_total_percentages
+*** %gadgetsmenu_unlocked_total_percentages%
 *Description:* Get the percentages of cosmetics that player has unlocked.
 
-*** unlocked_<cosmetic>_percentages
+*** %gadgetsmenu_unlocked_<cosmetic>_percentages%
 *Description:* Get the percentages of specific cosmetic that player has unlocked.
 
 *Example:* =unlocked_hats_percentages=, =unlocked_animated_hats_percentages=, =unlocked_particles_percentages=, =unlocked_suits_percentages=, =unlocked_gadgets_percentages=, =unlocked_pets_percentages=, =unlocked_miniatures_percentages=, =unlocked_morphs_percentages=, =unlocked_banners_percentages=, =unlocked_emotes_percentages=, =unlocked_cloaks_percentages=
@@ -104,10 +104,10 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 [[#gadgetsmenu-placeholders][(Back to Top)]]
 
 ** Equipped cosmetics
-*** equipped_cosmetics
+*** %gadgetsmenu_equipped_cosmetics%
 *Description:* Get the cosmetics that player equipped.
 
-*** equipped_<cosmetic>
+*** %gadgetsmenu_equipped_<cosmetic>%
 *Description:* Get the specific cosmetic that player equipped.
 
 *Example:* =equipped_hat=, =equipped_animated_hat=, =equipped_particle=, =equipped_suit_helmet=, =equipped_suit_chestplate=, =equipped_suit_leggings=, =equipped_suit_boots=, =equipped_gadget=, =equipped_pet=, =equipped_miniature=, =equipped_morph=, =equipped_banner=, =equipped_emote=, =equipped_cloak=
