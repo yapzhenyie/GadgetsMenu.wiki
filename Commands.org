@@ -296,7 +296,7 @@
 
 =/gmysteryboxes give Notch 1 5 ex=1d= Give player a 5-star Mystery Box with 1 day expiration.
 
-=/gmysteryboxes give Notch 1 5 ex=1d redperm=false= Give player a 5-star Mystery Box with 1 day expiration and doesn't required permission to open the box.
+=/gmysteryboxes give Notch 1 5 ex=1d reqperm=false= Give player a 5-star Mystery Box with 1 day expiration and doesn't required permission to open the box.
 
 =/gmysteryboxes give Notch 1 c:(1:40,2:30,3:25,4:15,5:10)=
 
