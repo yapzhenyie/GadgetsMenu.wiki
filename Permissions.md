@@ -32,7 +32,8 @@ A player might need these permissions to use GadgetsMenu smoothly.
  - `gadgetsmenu.menuselector`
  - `gadgetsmenu.mysteryboxes.open.*`
  - `gadgetsmenu.animations.normal`
- - `gadgetsmenu.summonpet` (Optional)
+ - `gadgetsmenu.summonpet` (Optional) - for premium version only
+ - `gadgetsmenu.discount.default` (Optional) 
 
 </p>
 
