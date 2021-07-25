@@ -33,14 +33,14 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 *Description:* Gets the player's mystery boxes.
 
 *** %gadgetsmenu_<type>_pet_name%
-(Required v4.5.0+)
+(Requires Premium version 4.5.0+)
 
 *Description:* Gets the name of the pet.
 
 *Example:* =baby_pig_pet_name=, =wolf_pet_name=
 
 *** %gadgetsmenu_current_pet_name%
-(Required v4.5.0+)
+(Requires Premium version 4.5.0+)
 
 *Description:* Gets the name of current spawned pet.
 
