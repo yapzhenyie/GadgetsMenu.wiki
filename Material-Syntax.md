@@ -39,6 +39,13 @@ https://htmlcolorcodes.com/
 Material: 'LEATHER_HELMET:#FF0000'
 ```
 
+- Custom Model Data (Premium Only)
+```
+# Material Format: [custommodeldata]:<material>:<modeldata>
+# https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Texture-Head
+Material: 'custommodeldata:IRON_INGOT:123456'
+```
+
 
 
 ### Materials ([top](#material-syntax))
