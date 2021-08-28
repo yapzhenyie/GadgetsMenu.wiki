@@ -760,6 +760,20 @@ Visual
    gadgetsmenu.pets.babyweakpanda
    gadgetsmenu.pets.aggressivepanda
    gadgetsmenu.pets.babyaggressivepanda
+
+ gadgetsmenu.pets.turtle.*
+   gadgetsmenu.pets.turtle
+   gadgetsmenu.pets.babyturtle
+  
+ gadgetsmenu.pets.fox.*
+   gadgetsmenu.pets.redfox
+   gadgetsmenu.pets.babyredfox
+   gadgetsmenu.pets.snowfox
+   gadgetsmenu.pets.babysnowfox
+  
+ gadgetsmenu.pets.goat.*
+   gadgetsmenu.pets.goat
+   gadgetsmenu.pets.babygoat
 ```
 
 [(Back to Top)](#gadgetsmenu-permissions)
