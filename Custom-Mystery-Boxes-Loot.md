@@ -1,5 +1,6 @@
-Custom Loots only available for premium version. With premium version, you will be able to create custom mystery boxes loot.
+With Premium version, you will be able to create custom mystery boxes loot in `custom loots.yml` file where the file located in `mystery boxes` folder.
 
+Sample of `custom loots.yml` file:
 ```
 Custom-Loots:
   # The name that saved in database.
@@ -32,3 +33,5 @@ Custom-Loots:
       - give {PLAYER} minecraft:diamond_leggings 1
       - give {PLAYER} minecraft:diamond_boots 1
 ```
+
+## How to create custom mystery box loot?
