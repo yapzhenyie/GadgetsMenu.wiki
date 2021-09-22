@@ -35,3 +35,20 @@ Custom-Loots:
 ```
 
 ## How to create custom mystery box loot?
+1. Use an unique name for your custom loot. For example, `Custom-Loot1`.
+2. Make sure you copy all the attribute from the below sample, otherwise it will not work properly.
+3. Set `CanBeFound` to `true` if you want to enable the custom loot.
+4. Set the commands you want to execute when player get this loot.
+
+Sample
+```
+Custom-Loot1:
+    Name: '&aCustom Loot 1'
+    Rarity: Common
+    Category: '&cLoot'
+    CanBeFound: true
+    Execute-Command:
+      Enabled: true
+      Commands:
+      - eco give {PLAYER} 10
+```
