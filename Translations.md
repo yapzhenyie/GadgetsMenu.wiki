@@ -3,7 +3,8 @@ These're some of the translations which translated by other people. If you think
 ### Free version (Compatible with premium version)
 * Simplified Chinese
 
-    - [Link](https://www.dropbox.com/s/j6n9j91hbplp0wa/GadgetsMenu-Chinese.zip?dl=0) - Made by 爱国民主 (v4.3.40) [Original Link](https://www.mcbbs.net/thread-681663-1-1.html)
+    - [Link](https://www.dropbox.com/s/j6n9j91hbplp0wa/GadgetsMenu-Chinese.zip?dl=0) - Translated by 爱国民主 (v4.3.40) [Original Link](https://www.mcbbs.net/thread-681663-1-1.html)
+    - [Link](https://www.dropbox.com/s/kgwkthi5814x59d/GadgetsMenu-Chinese-%28ShallowAi%29.zip?dl=0) - Translated by ShallowAi (v5.0.4)
 
 * Spanish
 
