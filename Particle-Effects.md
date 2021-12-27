@@ -8,8 +8,8 @@ These are the particle effects supported in GadgetsMenu.</p>
 - [1.13 Particle Effects](#113-particle-effects)
 - [1.14 Particle Effects](#114-particle-effects)
 - [1.15 Particle Effects](#115-particle-effects)
-- [1.16 Particle Effects](#115-particle-effects)
-- [1.17 Particle Effects](#115-particle-effects)
+- [1.16 Particle Effects](#116-particle-effects)
+- [1.17 Particle Effects](#117-particle-effects)
 
 ---
 
