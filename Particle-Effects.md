@@ -9,6 +9,7 @@ These are the particle effects supported in GadgetsMenu.</p>
 - [1.14 Particle Effects](#114-particle-effects)
 - [1.15 Particle Effects](#115-particle-effects)
 - [1.16 Particle Effects](#115-particle-effects)
+- [1.17 Particle Effects](#115-particle-effects)
 
 ---
 
@@ -111,6 +112,24 @@ SOUL
 SOUL_FIRE_FLAME
 WARPED_SPORE
 WHITE_ASH
+```
+
+## 1.17 Particle Effects
+```
+DRIPPING_DRIPSTONE_LAVA
+DRIPPING_DRIPSTONE_WATER
+ELECTRIC_SPARK
+FALLING_DRIPSTONE_LAVA
+FALLING_DRIPSTONE_WATER
+FALLING_SPORE_BLOSSOM
+GLOW
+GLOW_SQUID_INK
+SCRAPE
+SMALL_FLAME
+SNOWFLAKE
+SPORE_BLOSSOM_AIR
+WAX_OFF
+WAX_ON
 ```
 
 Go to the [top](#gadgetsmenu-particle-effects) of the page
