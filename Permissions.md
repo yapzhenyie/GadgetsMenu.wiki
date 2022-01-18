@@ -521,6 +521,7 @@ Movement
  gadgetsmenu.gadgets.teleportstick
  gadgetsmenu.gadgets.firetrail
  gadgetsmenu.gadgets.painttrail
+ gadgetsmenu.gadgets.grapplinghook
  gadgetsmenu.gadgets.parachute
  gadgetsmenu.gadgets.teleporter
  gadgetsmenu.gadgets.rocket
