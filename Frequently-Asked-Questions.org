@@ -52,9 +52,9 @@ Player-Data:
  - Here is the list of [[https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders][Placeholders]]
 
 *** Q: Player had purchased a cosmetic item or gain from mystery boxes but they still can't use that item?
- - GadgetsMenu Free version does not save unlocked cosmetic items in it's database. It only runs a command to add permission to that particular player. In order to do that, you need to change the command which depends on your permission plugin.
- - If you're using premium version, you will not face this issue.
- - There's two parts of the command you need to change.
+ - GadgetsMenu Free version does not save unlocked cosmetic items in it's database. It only runs a command to add permission to that particular player. In order to do that, you need to change the command according to your server permission plugin.
+ - If you're using premium version, you will not face this issue and you may ignore the solution below.
+ - There are two files you need to make the changes. (=config.yml= & =mystery boxes.yml=)
 ```
 1) Cosmetic-Item-Purchase:(Can be found in 'config.yml' file)
      # This is the command when player purchase cosmetic items.
@@ -65,11 +65,12 @@ Player-Data:
      Execute-Command: pex user {PLAYER} add {PERMISSION}
 ```
 
- - For GroupManager plugin: =manuaddp {PLAYER} {PERMISSION}=
- - For PermissionsEx plugin: =pex user {PLAYER} add {PERMISSION}=
- - For PowerfulPerms plugin: =pp user {PLAYER} add {PERMISSION}=
- - For LuckPerms plugin: =lp user {PLAYER} permission set {PERMISSION}=
- - For CloudNet permissions plugin: =cperms user {PLAYER} add permission {PERMISSION}=
+ - For GroupManager: =manuaddp {PLAYER} {PERMISSION}=
+ - For PermissionsEx: =pex user {PLAYER} add {PERMISSION}=
+ - For PowerfulPerms: =pp user {PLAYER} add {PERMISSION}=
+ - For LuckPerms: =lp user {PLAYER} permission set {PERMISSION}=
+ - For CloudNet permissions: =cperms user {PLAYER} add permission {PERMISSION}=
+ - For PowerRanks: =pr addplayerperm {PLAYER} {PERMISSION}=
 
 *** Q: How can I change the mystery dust storage?
  - Look for =Mystery-Dust-Storage= in =config.yml= file. Set the storage you would like to use.
