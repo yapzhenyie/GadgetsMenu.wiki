@@ -71,6 +71,9 @@ To handle Mystery Dust.
 Placeholders - Shows information of GadgetsMenu in scoreboard etc.
  - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
 
+ProtocolLib - To display the individual hologram on top of Mystery Vault
+ - **[ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/)**
+
 WorldGuard - To block player accessing cosmetics in certain region.
  - **[WorldGuard](https://dev.bukkit.org/projects/worldguard)**
 
