@@ -15,7 +15,7 @@ Theses're the common questions asked by players. If you still have issue after l
 1. [[#q-how-to-give-a-player-mystery-boxes][How to give a player Mystery Boxes?]]
 1. [[#q-how-to-give-a-player-random-quality-mystery-boxes][How to give a player random quality Mystery Boxes?]]
 1. [[#q-how-to-give-a-player-mystery-gifts][How to give a player mystery gifts?]]
-1. [[#q-why-can-non-op-players-not-open-the-mystery-vault][Why can non-op players not open the Mystery Vault?]]
+1. [[#q-why-non-op-players-cannot-open-the-mystery-vault][Why can non-op players not open the Mystery Vault?]]
 1. [[#q-why-are-the-players-unable-to-open-mystery-boxes][Why are the players unable to open Mystery Boxes?]]
 1. [[#q-why-do-players-get-mystery-boxes-randomly][Why do players get Mystery Boxes randomly?]]
 
@@ -107,7 +107,7 @@ Note that you must fill up all the quality which is 1 to 5. Missing any of it wi
  - Each pack contains 5 mystery boxes.
 =/gmysteryboxes gift <player> <pack>=
 
-*** Q: Why can non-op players not open the Mystery Vault?
+*** Q: Why non-op players cannot open the Mystery Vault?
  - Set =spawn-protection= to =0= in your server.properties file.
 
 *** Q: Why are the players unable to open Mystery Boxes?
