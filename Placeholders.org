@@ -45,6 +45,21 @@ ex: {placeholderapi_gadgetsmenu_mystery_dust}
 
 *Description:* Gets the name of current spawned pet.
 
+*** %gadgetsmenu_current_pet_level%
+(Requires Premium version 5.2.0+)
+
+*Description:* Gets the current level of the spawned pet.
+
+*** %gadgetsmenu_current_pet_exp_obtained%
+(Requires Premium version 5.2.0+)
+
+*Description:* Gets the experience obtained of the current level of the spawned pet.
+
+*** %gadgetsmenu_current_pet_exp_max%
+(Requires Premium version 5.2.0+)
+
+*Description:* Gets the maximum experience of the current level of the spawned pet.
+
 *** %gadgetsmenu_pet_name%
 (Deprecated)
 
