@@ -6,6 +6,7 @@ Here you can find the default config of GadgetsMenu.
 - [Mystery Boxes.yml file](#mystery-boxesyml)
 - [Cosmetic item settings](#how-to-edit-cosmetic-item-settings)
 - [Sounds](#sounds)
+- [Hex Color](#hex-color)
 
 
 ----
@@ -80,6 +81,18 @@ You can find a list with all the sound names [here](https://github.com/OnlyNoobD
 Play-Sound:
   Enabled: true
   Sound: ENTITY_ENDERMAN_TELEPORT
+```
+
+
+
+### Hex Color
+You can implement hex color for display names and holograms in server versions 1.16 and later.<br>
+**Syntax**: `{#<hex color>}`<br>
+<br>
+**Examples**<br>
+`{#FFFFFF}`, `{#000000}`
+```
+Name: '{#FC5383}GadgetsMenu'
 ```
 
 Go to the [top](#gadgetsmenu-configuration) of the page
