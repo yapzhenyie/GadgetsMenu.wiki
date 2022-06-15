@@ -10,6 +10,7 @@ These are the particle effects supported in GadgetsMenu.</p>
 - [1.15 Particle Effects](#115-particle-effects)
 - [1.16 Particle Effects](#116-particle-effects)
 - [1.17 Particle Effects](#117-particle-effects)
+- [1.19 Particle Effects](#119-particle-effects)
 
 ---
 
@@ -130,6 +131,15 @@ SNOWFLAKE
 SPORE_BLOSSOM_AIR
 WAX_OFF
 WAX_ON
+```
+
+## 1.19 Particle Effects
+```
+SONIC_BOOM
+SCULK_SOUL
+SCULK_CHARGE
+SCULK_CHARGE_POP
+SHRIEK
 ```
 
 Go to the [top](#gadgetsmenu-particle-effects) of the page
