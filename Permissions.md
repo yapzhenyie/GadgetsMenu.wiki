@@ -775,6 +775,20 @@ Visual
  gadgetsmenu.pets.goat.*
    gadgetsmenu.pets.goat
    gadgetsmenu.pets.babygoat
+
+ gadgetsmenu.pets.allay.*
+   gadgetsmenu.pets.allay
+
+ gadgetsmenu.pets.frog.*
+   gadgetsmenu.pets.temperatefrog
+   gadgetsmenu.pets.warmfrog
+   gadgetsmenu.pets.coldfrog
+
+ gadgetsmenu.pets.tadpole.*
+   gadgetsmenu.pets.tadpole
+
+ gadgetsmenu.pets.warden.*
+   gadgetsmenu.pets.warden
 ```
 
 [(Back to Top)](#gadgetsmenu-permissions)
