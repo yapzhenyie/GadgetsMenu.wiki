@@ -772,7 +772,7 @@ Visual
    gadgetsmenu.pets.snowfox
    gadgetsmenu.pets.babysnowfox
 
- gadgetsmenu.pets.axoloyl.*
+ gadgetsmenu.pets.axolotl.*
    gadgetsmenu.pets.leucisticaxolotl
    gadgetsmenu.pets.babyleucisticaxolotl
    gadgetsmenu.pets.brownaxolotl
