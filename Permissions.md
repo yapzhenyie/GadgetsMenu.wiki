@@ -771,6 +771,18 @@ Visual
    gadgetsmenu.pets.babyredfox
    gadgetsmenu.pets.snowfox
    gadgetsmenu.pets.babysnowfox
+
+ gadgetsmenu.pets.axoloyl.*
+   gadgetsmenu.pets.leucisticaxolotl
+   gadgetsmenu.pets.babyleucisticaxolotl
+   gadgetsmenu.pets.brownaxolotl
+   gadgetsmenu.pets.babybrownaxolotl
+   gadgetsmenu.pets.goldaxolotl
+   gadgetsmenu.pets.babygoldaxolotl
+   gadgetsmenu.pets.cyanaxolotl
+   gadgetsmenu.pets.babycyanaxolotl
+   gadgetsmenu.pets.blueaxolotl
+   gadgetsmenu.pets.babyblueaxolotl
   
  gadgetsmenu.pets.goat.*
    gadgetsmenu.pets.goat
