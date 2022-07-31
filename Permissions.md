@@ -773,10 +773,10 @@ Visual
    gadgetsmenu.pets.babysnowfox
 
  gadgetsmenu.pets.axolotl.*
-   gadgetsmenu.pets.leucisticaxolotl
-   gadgetsmenu.pets.babyleucisticaxolotl
-   gadgetsmenu.pets.brownaxolotl
-   gadgetsmenu.pets.babybrownaxolotl
+   gadgetsmenu.pets.lucyaxolotl
+   gadgetsmenu.pets.babylucyaxolotl
+   gadgetsmenu.pets.wildaxolotl
+   gadgetsmenu.pets.babywildaxolotl
    gadgetsmenu.pets.goldaxolotl
    gadgetsmenu.pets.babygoldaxolotl
    gadgetsmenu.pets.cyanaxolotl
