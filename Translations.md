@@ -1,4 +1,4 @@
-These're some of the translations which translated by other people. If you think that it is useful for you, you may download it from here and use it in your server. 
+These're some of the translations which translated by other people. If you think that it is useful for you, you may download it from here and use it in your server. GadgetsMenu Team only shares the translations and we do not own any of the translations. Please be aware that there might be mistakes or missing translations.
 
 ### Free version (Compatible with premium version)
 * Simplified Chinese
@@ -18,6 +18,11 @@ These're some of the translations which translated by other people. If you think
 * Czech
 
     - [Link](https://www.dropbox.com/s/kfz285wt12uqt7e/GadgetsMenu-Czech.zip?dl=0) - Translated by Renzotoms (v4.4.3)
+
+* Turkic
+
+    - [Link](https://www.dropbox.com/s/hp6a5vk2k4j6ek0/GadgetsMenu%20-%20Turkic.zip?dl=0) - Translated by Proomp (v4.7.3) [Discord: Proomp#9980]
+
 
 ### Premium version
 * German
