@@ -44,7 +44,7 @@ Welcome to the GadgetsMenu Wiki. You can find all information about the plugin h
 - Supported [Placeholders](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders) for plugins that supports PlaceholderAPI placeholders. (Requires [PlaceholderAPI](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Placeholders))
 - Automatically check for new updates.
 - Provide developer [API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/API).
-- Supported spigot version 1.8.8, 1.9.4, 1.10, 1.11, 1.12, 1.13.2, 1.14, 1.15, 1.16, 1.17 & 1.18.
+- Supported spigot version 1.8.8, 1.12, 1.13.2, 1.14, 1.15, 1.16, 1.17, 1.18 & 1.19.
 - Provide [FREE](https://www.spigotmc.org/resources/10885/) & [PREMIUM](https://www.spigotmc.org/resources/62831/) version.
 
 ## Download
