@@ -17,7 +17,7 @@
 * [Custom Mystery Boxes Loot](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Mystery-Boxes-Loot)
 * [Pets **New**](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Pets)
 * [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
-* [Data Migration (From SQLite to MySQL)](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
+* [Data Migration (From SQLite to MySQL)](https://github.com/yapzhenyie/GadgetsMenu/wiki/Data-Migration-(From-SQLite-to-MySQL))
 
 **Custom Cosmetic Items**  
 * [Custom Hats](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Hats)
