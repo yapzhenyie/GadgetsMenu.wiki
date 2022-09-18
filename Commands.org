@@ -87,6 +87,15 @@
 
 [[#gadgetsmenu-commands][(Back to Top)]]
 
+*** /gmenu migrate <confirm>
+*Description:* Migrate SQLite data to the current connected MySQL database.
+
+*Permission:* =gadgetsmenu.commands.migrate=
+
+*Usable in Console:* Yes
+
+[[#gadgetsmenu-commands][(Back to Top)]]
+
 *** /gmenu namepet <name>
 *Description:* Name your pet.
 
@@ -143,7 +152,7 @@
 
 [[#gadgetsmenu-commands][(Back to Top)]]
 
-*** /gmenu reload
+*** /gmenu reload <confirm>
 *Description:* Reload the plugin.
 
 *Permission:* =gadgetsmenu.commands.reload=
