@@ -76,6 +76,7 @@ A player might need these permissions to use GadgetsMenu smoothly.
  gadgetsmenu.commands.equip
  gadgetsmenu.commands.help
  gadgetsmenu.commands.namepet
+ gadgetsmenu.commands.migrate
  gadgetsmenu.commands.permission
  gadgetsmenu.commands.purge
  gadgetsmenu.commands.reload
