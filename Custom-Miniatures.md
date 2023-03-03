@@ -1,14 +1,49 @@
+# Custom Miniatures
 
+You are able to create your own miniaturesin `custom-miniatures.yml` file.
+
+Make sure you have read the whole page before creating your own miniatures.
+
+
+- [Example](#example)
+- [How to get a player's skin texture?](#how-to-get-a-players-skin-texture)
+
+----
+
+
+
+## Example
 ```
+# Please do not change this.
 Custom-Miniatures:
+  # This name will store in GadgetsMenu cache and use for mystery boxes, 
+  # so do not use the same name!
+  # The permission of the following miniature is 'gadgetsmenu.miniatures.fisherman'.
   Fisherman:
+
+    # The name of the miniature.
     Name: '&9Fisherman Miniature'
+
+    # The material of the miniature.
     Material: head:528da0e5b26eac1c4fbc562cd7a41bc7a644be00231cd2c23dd278f3c6861ca6
+
+    # The price of the miniature.
     Mystery Dust: 32
+
+    # The rarity of the miniature.
+    # Rarity: Common, Rare, Epic, Legendary
     Rarity: Rare
+
+    # Set to true to show this miniature to player.
     Enabled: false
+
+    # Can this miniature be found in mystery boxes?
     CanBeFound: true
+
+    # Can player get this miniature by purchasing it using mystery dust?
     Purchasable: true
+
+    # The lore of the miniature.
     Lore:
       Locked:
       - '&7Select a Fisherman Miniature'
@@ -16,8 +51,14 @@ Custom-Miniatures:
       Unlocked:
       - '&7Select a Fisherman Miniature'
       - '&7to follow you.'
+
+    # Set to true to hide the armor stand
     Invisible: false
+
+    # 
     Rotate: false
+
+    # Armor stand equipments.
     Equipments:
       Main-Hand:
         Enabled: true
@@ -34,14 +75,35 @@ Custom-Miniatures:
       Boots:
         Enabled: true
         Material: LEATHER_BOOTS:#455B93
+
+  # This name will store in GadgetsMenu cache and use for mystery boxes, 
+  # so do not use the same name!
+  # The permission of the following miniature is 'gadgetsmenu.miniatures.soul-o-lantern'.
   Soul-O-Lantern:
+
+    # The name of the miniature.
     Name: '&5Soul Jack O''Lantern Miniature'
+
+    # The material of the miniature.
     Material: head:b81c14a4df2a65135673211dd55dc9c577b8500143ec1293eda8e05009c851a8
+
+    # The price of the miniature.
     Mystery Dust: 58
+
+    # The rarity of the miniature.
+    # Rarity: Common, Rare, Epic, Legendary
     Rarity: Epic
+
+    # Set to true to show this miniature to player.
     Enabled: false
+
+    # Can this miniature be found in mystery boxes?
     CanBeFound: true
+
+    # Can player get this miniature by purchasing it using mystery dust?
     Purchasable: true
+
+    # The lore of the miniature.
     Lore:
       Locked:
       - '&7Select a Soul Jack O''Lantern'
@@ -55,5 +117,7 @@ Custom-Miniatures:
       Helmet:
         Enabled: true
         Material: head:b81c14a4df2a65135673211dd55dc9c577b8500143ec1293eda8e05009c851a8
-
 ```
+
+## How to get a player's skin texture?
+[Link](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Texture-Head)
