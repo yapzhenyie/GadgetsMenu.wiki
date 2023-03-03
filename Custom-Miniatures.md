@@ -119,5 +119,6 @@ Custom-Miniatures:
         Material: head:b81c14a4df2a65135673211dd55dc9c577b8500143ec1293eda8e05009c851a8
 ```
 
-## How to get a player's skin texture?
-[Link](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Texture-Head)
+## Relevant content
+- [Texture Head](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Texture-Head)
+- [Material Syntax](https://github.com/yapzhenyie/GadgetsMenu/wiki/Material-Syntax)
