@@ -13,7 +13,7 @@ Make sure you have read the whole page before creating your own miniatures.
 
 
 ## Example
-```
+```yaml
 # Please do not change this.
 Custom-Miniatures:
   # This name will store in GadgetsMenu cache and use for mystery boxes, 
