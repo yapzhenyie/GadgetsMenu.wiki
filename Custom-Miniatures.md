@@ -55,7 +55,7 @@ Custom-Miniatures:
     # Set to true to hide the armor stand
     Invisible: false
 
-    # 
+    # Should this miniature be rotated?
     Rotate: false
 
     # Armor stand equipments.
@@ -111,8 +111,14 @@ Custom-Miniatures:
       Unlocked:
       - '&7Select a Soul Jack O''Lantern'
       - '&7Miniature to follow you.'
+
+    # Set to true to hide the armor stand
     Invisible: true
+
+    # Should this miniature be rotated?
     Rotate: true
+
+    # Armor stand equipments.
     Equipments:
       Helmet:
         Enabled: true
