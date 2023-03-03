@@ -25,6 +25,7 @@
 * [Custom Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles)
 * [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)
 * [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)
+* [Custom Miniatures **New**](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Miniatures)
 
 **Developers**  
 * [Developer API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Developer-API)  
