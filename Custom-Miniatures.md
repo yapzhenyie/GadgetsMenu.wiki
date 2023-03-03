@@ -6,7 +6,7 @@ Make sure you have read the whole page before creating your own miniatures.
 
 
 - [Example](#example)
-- [How to get a player's skin texture?](#how-to-get-a-players-skin-texture)
+- [Relevant content](#relevant-content)
 
 ----
 
