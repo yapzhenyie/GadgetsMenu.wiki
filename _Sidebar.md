@@ -15,7 +15,7 @@
 * [Item Cost Discount](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Item-Cost-Discount)
 * [Mystery Boxes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Mystery-Boxes)
 * [Custom Mystery Boxes Loot](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Mystery-Boxes-Loot)
-* [Pets **New**](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Pets)
+* [Pets](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Pets)
 * [Morphs](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Morphs)
 * [Data Migration (From SQLite to MySQL)](https://github.com/yapzhenyie/GadgetsMenu/wiki/Data-Migration-(From-SQLite-to-MySQL))
 
@@ -25,7 +25,7 @@
 * [Custom Particles](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Particles)
 * [Custom Banners](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Banners)
 * [Custom Emotes](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Emotes)
-* [Custom Miniatures **(Coming Soon)**](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Miniatures)
+* [Custom Miniatures **New**](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Custom-Miniatures)
 
 **Developers**  
 * [Developer API](https://github.com/OnlyNoobDied/GadgetsMenu/wiki/Developer-API)  
