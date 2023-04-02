@@ -802,6 +802,10 @@ Visual
 
  gadgetsmenu.pets.warden.*
    gadgetsmenu.pets.warden
+
+ gadgetsmenu.pets.bee.*
+   gadgetsmenu.pets.bee
+   gadgetsmenu.pets.babybee
 ```
 
 [(Back to Top)](#gadgetsmenu-permissions)
